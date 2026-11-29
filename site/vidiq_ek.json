@@ -1,99 +1,6 @@
 {
- "ts": "2026-11-28T16:53:33+00:00",
+ "ts": "2026-11-29T16:56:54+00:00",
  "firsat": {
-  "Industrial Manufacturing": {
-   "seviye": "orta",
-   "pay": 0.26762404456348476,
-   "toplam": 210910795,
-   "video": 25,
-   "buyuk": 7,
-   "yeniler": [
-    {
-     "kanal_id": "UCU_R9AFA6myrGsn7q5r54LA",
-     "kanal": "GENESIS AI-K",
-     "izl": 19719707
-    },
-    {
-     "kanal_id": "UC_wBJE89U8RF2sJpnyVVo2Q",
-     "kanal": "Viral Process",
-     "izl": 11521686
-    },
-    {
-     "kanal_id": "UC8mrWcG0aS7v5wL02aapGcA",
-     "kanal": "Bablo Ki Rasoi",
-     "izl": 7100306
-    },
-    {
-     "kanal_id": "UCeBwzFjKG4aEvVvfBQ_YUlQ",
-     "kanal": "Taste Buddy",
-     "izl": 5747008
-    }
-   ],
-   "sorgu": "Food Processing",
-   "tarih": "2026-11-22T16:17:00+00:00"
-  },
-  "Engineering": {
-   "seviye": "orta",
-   "pay": 0.33667208259406206,
-   "toplam": 155225493,
-   "video": 25,
-   "buyuk": 5,
-   "yeniler": [
-    {
-     "kanal_id": "UCUzsKOln1gQYkcuPFxpN5MA",
-     "kanal": "UltraMinds",
-     "izl": 10074918
-    },
-    {
-     "kanal_id": "UCfM0RwKxj7egEj3_vV1e7ng",
-     "kanal": "OutwardAnimates",
-     "izl": 9035266
-    },
-    {
-     "kanal_id": "UC53xrLGiGydT1g_XJDsKe0A",
-     "kanal": "MR INDIAN YOUTUBER",
-     "izl": 7642025
-    },
-    {
-     "kanal_id": "UC1PIYruijr5jk5k6uyRZ_Lw",
-     "kanal": "Deep Rest Meditation ",
-     "izl": 7207672
-    }
-   ],
-   "sorgu": "Physics",
-   "tarih": "2026-11-22T16:17:00+00:00"
-  },
-  "Funny Kids Content": {
-   "seviye": "doymus",
-   "pay": 0.16458774730543416,
-   "toplam": 210100822,
-   "video": 25,
-   "buyuk": 9,
-   "yeniler": [
-    {
-     "kanal_id": "UCrhniNve1JOB-wgTBvbDi8w",
-     "kanal": "Tiny Giggles USA",
-     "izl": 10057475
-    },
-    {
-     "kanal_id": "UCJjBQtoMUd_OT_0ngv-pvUw",
-     "kanal": "hongyundangtou",
-     "izl": 5937410
-    },
-    {
-     "kanal_id": "UC0A09aBu9R-BY2NetxpdjBA",
-     "kanal": "Levy family",
-     "izl": 5331328
-    },
-    {
-     "kanal_id": "UCaKlhnJGVu1cRLGFNMiu6hg",
-     "kanal": "Related Baby",
-     "izl": 4026624
-    }
-   ],
-   "sorgu": "Parenting Humor",
-   "tarih": "2026-11-22T16:17:00+00:00"
-  },
   "Artificial Intelligence": {
    "seviye": "doymus",
    "pay": 0.0455430494802443,
@@ -575,6 +482,99 @@
    ],
    "sorgu": "Wholesome Content",
    "tarih": "2026-11-28T16:53:33+00:00"
+  },
+  "Industrial Manufacturing": {
+   "seviye": "doymus",
+   "pay": 0.23510087642770908,
+   "toplam": 105775752,
+   "video": 25,
+   "buyuk": 5,
+   "yeniler": [
+    {
+     "kanal_id": "UCU5CP5-CD4vRkSBHAjepblg",
+     "kanal": "Next Generation Factory",
+     "izl": 9425037
+    },
+    {
+     "kanal_id": "UCZyZ1teHsQMYKidrBKWSXvA",
+     "kanal": "SEZTOONS",
+     "izl": 3386091
+    },
+    {
+     "kanal_id": "UClH-Z8dC9-tmhC4700SA3NQ",
+     "kanal": "Food Process",
+     "izl": 2459761
+    },
+    {
+     "kanal_id": "UCubnM2dsR8FPVddnfFqWpXg",
+     "kanal": "Areeba&Arshan ",
+     "izl": 1312975
+    }
+   ],
+   "sorgu": "Food Processing",
+   "tarih": "2026-11-29T16:56:54+00:00"
+  },
+  "Engineering": {
+   "seviye": "orta",
+   "pay": 0.2548941101752532,
+   "toplam": 216119113,
+   "video": 25,
+   "buyuk": 6,
+   "yeniler": [
+    {
+     "kanal_id": "UCUzsKOln1gQYkcuPFxpN5MA",
+     "kanal": "UltraMinds",
+     "izl": 15941634
+    },
+    {
+     "kanal_id": "UC1PIYruijr5jk5k6uyRZ_Lw",
+     "kanal": "How It Works 3D ",
+     "izl": 10486413
+    },
+    {
+     "kanal_id": "UCZe2MMkGy6rlCS12t7IMg0g",
+     "kanal": "BioHost",
+     "izl": 8909615
+    },
+    {
+     "kanal_id": "UC53xrLGiGydT1g_XJDsKe0A",
+     "kanal": "MR INDIAN YOUTUBER",
+     "izl": 7876359
+    }
+   ],
+   "sorgu": "Physics",
+   "tarih": "2026-11-29T16:56:54+00:00"
+  },
+  "AI Animation": {
+   "seviye": "bos",
+   "pay": 0.5754871740318731,
+   "toplam": 213802652,
+   "video": 25,
+   "buyuk": 2,
+   "yeniler": [
+    {
+     "kanal_id": "UCFiIP2Q7r2XSqVxaQZrx-hw",
+     "kanal": "Aoi's Kitchen",
+     "izl": 23264514
+    },
+    {
+     "kanal_id": "UCWBShiNCgiUBYlFj9mZS2TA",
+     "kanal": "Slow Cozy Tales 29",
+     "izl": 16633703
+    },
+    {
+     "kanal_id": "UCc-YV0u393ppQKkRshj9Nrw",
+     "kanal": "Odia Ghibli Studio",
+     "izl": 16430868
+    },
+    {
+     "kanal_id": "UCHuTGUPTwh-kvksjdtE7Zrw",
+     "kanal": "KhataNovo AI",
+     "izl": 14350871
+    }
+   ],
+   "sorgu": "Studio Ghibli Style",
+   "tarih": "2026-11-29T16:56:54+00:00"
   }
  },
  "ceviri": {
