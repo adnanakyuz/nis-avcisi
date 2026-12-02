@@ -1,89 +1,6 @@
 {
- "ts": "2026-11-30T21:25:48+00:00",
+ "ts": "2026-12-02T05:47:37+00:00",
  "firsat": {
-  "Animation": {
-   "seviye": "doymus",
-   "pay": 0.24022768465917935,
-   "toplam": 227932089,
-   "video": 25,
-   "buyuk": 4,
-   "yeniler": [
-    {
-     "kanal_id": "UCFbPsPjAKiEgTbl11fDSiKQ",
-     "kanal": "CoreMine 3D",
-     "izl": 11705927
-    },
-    {
-     "kanal_id": "UC1Rwrv5_K1Epm9KVYvWpXiw",
-     "kanal": "hole story 3d",
-     "izl": 10572846
-    },
-    {
-     "kanal_id": "UCPoixtuFOW-QMQNHkR_OX4w",
-     "kanal": "FTM ",
-     "izl": 6853285
-    },
-    {
-     "kanal_id": "UCfM0RwKxj7egEj3_vV1e7ng",
-     "kanal": "OutwardAnimates",
-     "izl": 6493084
-    }
-   ],
-   "sorgu": "3D Animation",
-   "tarih": "2026-11-24T19:30:20+00:00"
-  },
-  "Family Vlogging": {
-   "seviye": "orta",
-   "pay": 0.4360138401129006,
-   "toplam": 5130883,
-   "video": 25,
-   "buyuk": 2,
-   "yeniler": [
-    {
-     "kanal_id": "UCMfB3Rk0HV3bxSupL8tfkjQ",
-     "kanal": "Tiny Bravo Co.",
-     "izl": 759582
-    },
-    {
-     "kanal_id": "UCC0aCInCbWyhpeUOqYXtDVA",
-     "kanal": "Until Home",
-     "izl": 428804
-    },
-    {
-     "kanal_id": "UCKXOqCapY8F3bCb5HhHQWbQ",
-     "kanal": "Little Base Adventures",
-     "izl": 306914
-    },
-    {
-     "kanal_id": "UCNCeaZzLIg_oAqeozLGb8dQ",
-     "kanal": "USA Family Moments",
-     "izl": 211760
-    }
-   ],
-   "sorgu": "Military Family Life",
-   "tarih": "2026-11-24T19:30:20+00:00"
-  },
-  "Comedy": {
-   "seviye": "doymus",
-   "pay": 0.07438515435269206,
-   "toplam": 634268335,
-   "video": 25,
-   "buyuk": 13,
-   "yeniler": [
-    {
-     "kanal_id": "UCXN_5V1xmVu18hfFADbXxiQ",
-     "kanal": "RankRoyale",
-     "izl": 33055584
-    },
-    {
-     "kanal_id": "UChR2HfBOF4iPCNS7tKNrOlA",
-     "kanal": "ACTION HERO",
-     "izl": 14124564
-    }
-   ],
-   "sorgu": "Pranks",
-   "tarih": "2026-11-24T19:30:20+00:00"
-  },
   "DIY Crafts": {
    "seviye": "doymus",
    "pay": 0.12480787373192552,
@@ -590,6 +507,84 @@
    ],
    "sorgu": "Human Interest Stories",
    "tarih": "2026-11-30T21:25:48+00:00"
+  },
+  "Animation": {
+   "seviye": "doymus",
+   "pay": 0.22970946585828048,
+   "toplam": 159637727,
+   "video": 25,
+   "buyuk": 4,
+   "yeniler": [
+    {
+     "kanal_id": "UC1PIYruijr5jk5k6uyRZ_Lw",
+     "kanal": "How It Works 3D ",
+     "izl": 11373441
+    },
+    {
+     "kanal_id": "UCFbPsPjAKiEgTbl11fDSiKQ",
+     "kanal": "CoreMine 3D",
+     "izl": 6398887
+    },
+    {
+     "kanal_id": "UCCiqkHL1WK5EdsqEnjBSNeQ",
+     "kanal": "The Food File",
+     "izl": 5683569
+    },
+    {
+     "kanal_id": "UCwOEFyx9HH8I69QPIg0iNgA",
+     "kanal": "Andar Se 3D",
+     "izl": 4863759
+    }
+   ],
+   "sorgu": "3D Animation",
+   "tarih": "2026-12-02T05:47:37+00:00"
+  },
+  "Family Vlogging": {
+   "seviye": "orta",
+   "pay": 0.4323149106388905,
+   "toplam": 10311141,
+   "video": 25,
+   "buyuk": 2,
+   "yeniler": [
+    {
+     "kanal_id": "UCKtflse5u9HY65lv0LxFeuw",
+     "kanal": "Op USA Babyy ",
+     "izl": 1720820
+    },
+    {
+     "kanal_id": "UC4NCFsVmiLD-Fd2QqXiYbfA",
+     "kanal": "Mini Heroes USA",
+     "izl": 1280886
+    },
+    {
+     "kanal_id": "UCC0aCInCbWyhpeUOqYXtDVA",
+     "kanal": "Until Home",
+     "izl": 484658
+    },
+    {
+     "kanal_id": "UCCETnq8ywoUs5BpMiQBLt9Q",
+     "kanal": "Sweety Vlog💞",
+     "izl": 297937
+    }
+   ],
+   "sorgu": "Military Family Life",
+   "tarih": "2026-12-02T05:47:37+00:00"
+  },
+  "Comedy": {
+   "seviye": "doymus",
+   "pay": 0.026745776831729882,
+   "toplam": 667594107,
+   "video": 25,
+   "buyuk": 13,
+   "yeniler": [
+    {
+     "kanal_id": "UChR2HfBOF4iPCNS7tKNrOlA",
+     "kanal": "ACTION HERO",
+     "izl": 17855323
+    }
+   ],
+   "sorgu": "Pranks",
+   "tarih": "2026-12-02T05:47:37+00:00"
   }
  },
  "ceviri": {
