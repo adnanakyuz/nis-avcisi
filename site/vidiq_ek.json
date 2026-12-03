@@ -1,99 +1,6 @@
 {
- "ts": "2026-12-02T05:47:37+00:00",
+ "ts": "2026-12-03T10:15:32+00:00",
  "firsat": {
-  "DIY Crafts": {
-   "seviye": "doymus",
-   "pay": 0.12480787373192552,
-   "toplam": 322265277,
-   "video": 25,
-   "buyuk": 7,
-   "yeniler": [
-    {
-     "kanal_id": "UC9eF8k5i14nT0y_D9U-Utiw",
-     "kanal": "Lala DIY",
-     "izl": 10477587
-    },
-    {
-     "kanal_id": "UChCtE69oRnuRiq8zexJZFNA",
-     "kanal": "Thomas markup",
-     "izl": 8131728
-    },
-    {
-     "kanal_id": "UCK-vvNdTrgLNCflHvC8oReQ",
-     "kanal": "Folded Moments",
-     "izl": 6592151
-    },
-    {
-     "kanal_id": "UCqNmmbZguYUHiiYNJsbzkmQ",
-     "kanal": "Ehsan",
-     "izl": 5732467
-    }
-   ],
-   "sorgu": "Paper Crafts",
-   "tarih": "2026-11-25T18:39:06+00:00"
-  },
-  "Kids' Educational Content": {
-   "seviye": "orta",
-   "pay": 0.3139792135892981,
-   "toplam": 393510362,
-   "video": 25,
-   "buyuk": 12,
-   "yeniler": [
-    {
-     "kanal_id": "UCd-l1ST91BJMCB2RxXwmAFA",
-     "kanal": "Golu Tv Rhymes ",
-     "izl": 71512138
-    },
-    {
-     "kanal_id": "UCn1SrgsVonl3OUb9m5oM_vw",
-     "kanal": "Tuki Tales",
-     "izl": 20406023
-    },
-    {
-     "kanal_id": "UC74jk3TGrnHfeI2fh5ITU_g",
-     "kanal": "Milo Kids TV",
-     "izl": 18259630
-    },
-    {
-     "kanal_id": "UC47PkO0afe-9miJwQhIDzPA",
-     "kanal": "Toby - Song & Stories",
-     "izl": 6891253
-    }
-   ],
-   "sorgu": "Nursery Rhymes & Kids' Songs",
-   "tarih": "2026-11-25T18:39:06+00:00"
-  },
-  "Parenting": {
-   "seviye": "bos",
-   "pay": 0.5353085578590832,
-   "toplam": 714431827,
-   "video": 25,
-   "buyuk": 7,
-   "yeniler": [
-    {
-     "kanal_id": "UC1QT-eSm9iOMaUwn6wNhZ2g",
-     "kanal": "Crazy LoLo Ai",
-     "izl": 280002921
-    },
-    {
-     "kanal_id": "UCXLVSygSQSBAIRCGkt14YRw",
-     "kanal": "Baby Bo",
-     "izl": 37811151
-    },
-    {
-     "kanal_id": "UCJXk9wSHSRV50xpKbRRmPcw",
-     "kanal": "Gramps & Giggles",
-     "izl": 16939338
-    },
-    {
-     "kanal_id": "UCnrXhawys1imsdtf0XGxlLA",
-     "kanal": "Baby Boss Leo",
-     "izl": 16222945
-    }
-   ],
-   "sorgu": "Baby Humor",
-   "tarih": "2026-11-25T18:39:06+00:00"
-  },
   "Construction Engineering": {
    "seviye": "orta",
    "pay": 0.4745352673170385,
@@ -585,6 +492,84 @@
    ],
    "sorgu": "Pranks",
    "tarih": "2026-12-02T05:47:37+00:00"
+  },
+  "DIY Crafts": {
+   "seviye": "orta",
+   "pay": 0.29373279698220744,
+   "toplam": 163303470,
+   "video": 25,
+   "buyuk": 8,
+   "yeniler": [
+    {
+     "kanal_id": "UC9eF8k5i14nT0y_D9U-Utiw",
+     "kanal": "Lala DIY",
+     "izl": 13972404
+    },
+    {
+     "kanal_id": "UCqNmmbZguYUHiiYNJsbzkmQ",
+     "kanal": "Ehsan",
+     "izl": 7455275
+    },
+    {
+     "kanal_id": "UCjxN7vECQF-1sXYMJEUGS_w",
+     "kanal": "Tina Tifa DIY",
+     "izl": 7229008
+    },
+    {
+     "kanal_id": "UC_01BmaBXCHPKa9JCF3HGxQ",
+     "kanal": "Giggle Time",
+     "izl": 5496589
+    }
+   ],
+   "sorgu": "Paper Crafts",
+   "tarih": "2026-12-03T10:15:32+00:00"
+  },
+  "Kids' Educational Content": {
+   "seviye": "doymus",
+   "pay": 0.012789024148376012,
+   "toplam": 417986700,
+   "video": 25,
+   "buyuk": 14,
+   "yeniler": [
+    {
+     "kanal_id": "UCpR1AwuIcOF1OCVr32llPeQ",
+     "kanal": "Riki TV (English)",
+     "izl": 5345642
+    }
+   ],
+   "sorgu": "Nursery Rhymes & Kids' Songs",
+   "tarih": "2026-12-03T10:15:32+00:00"
+  },
+  "Parenting": {
+   "seviye": "doymus",
+   "pay": 0.12531174375234344,
+   "toplam": 679281857,
+   "video": 25,
+   "buyuk": 5,
+   "yeniler": [
+    {
+     "kanal_id": "UCnrXhawys1imsdtf0XGxlLA",
+     "kanal": "Baby Boss Leo",
+     "izl": 18382518
+    },
+    {
+     "kanal_id": "UCa9B0WoiRy1Dru9xiAhcywQ",
+     "kanal": "𝗧𝗶𝗻𝘆 𝗙𝗮𝗺𝗶𝗹𝘆 𝗙𝘂𝗻",
+     "izl": 8587116
+    },
+    {
+     "kanal_id": "UCBhEDSwu7IMQvlaMmFzTg0Q",
+     "kanal": "Baby Luna",
+     "izl": 8402314
+    },
+    {
+     "kanal_id": "UCc0zVNHiljE3i-B5Z06V47Q",
+     "kanal": "Family Moments",
+     "izl": 7484344
+    }
+   ],
+   "sorgu": "Baby Humor",
+   "tarih": "2026-12-03T10:15:32+00:00"
   }
  },
  "ceviri": {
