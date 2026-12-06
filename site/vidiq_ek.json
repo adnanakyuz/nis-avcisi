@@ -1,99 +1,6 @@
 {
- "ts": "2026-12-05T17:13:26+00:00",
+ "ts": "2026-12-06T17:09:14+00:00",
  "firsat": {
-  "Industrial Manufacturing": {
-   "seviye": "doymus",
-   "pay": 0.23510087642770908,
-   "toplam": 105775752,
-   "video": 25,
-   "buyuk": 5,
-   "yeniler": [
-    {
-     "kanal_id": "UCU5CP5-CD4vRkSBHAjepblg",
-     "kanal": "Next Generation Factory",
-     "izl": 9425037
-    },
-    {
-     "kanal_id": "UCZyZ1teHsQMYKidrBKWSXvA",
-     "kanal": "SEZTOONS",
-     "izl": 3386091
-    },
-    {
-     "kanal_id": "UClH-Z8dC9-tmhC4700SA3NQ",
-     "kanal": "Food Process",
-     "izl": 2459761
-    },
-    {
-     "kanal_id": "UCubnM2dsR8FPVddnfFqWpXg",
-     "kanal": "Areeba&Arshan ",
-     "izl": 1312975
-    }
-   ],
-   "sorgu": "Food Processing",
-   "tarih": "2026-11-29T16:56:54+00:00"
-  },
-  "Engineering": {
-   "seviye": "orta",
-   "pay": 0.2548941101752532,
-   "toplam": 216119113,
-   "video": 25,
-   "buyuk": 6,
-   "yeniler": [
-    {
-     "kanal_id": "UCUzsKOln1gQYkcuPFxpN5MA",
-     "kanal": "UltraMinds",
-     "izl": 15941634
-    },
-    {
-     "kanal_id": "UC1PIYruijr5jk5k6uyRZ_Lw",
-     "kanal": "How It Works 3D ",
-     "izl": 10486413
-    },
-    {
-     "kanal_id": "UCZe2MMkGy6rlCS12t7IMg0g",
-     "kanal": "BioHost",
-     "izl": 8909615
-    },
-    {
-     "kanal_id": "UC53xrLGiGydT1g_XJDsKe0A",
-     "kanal": "MR INDIAN YOUTUBER",
-     "izl": 7876359
-    }
-   ],
-   "sorgu": "Physics",
-   "tarih": "2026-11-29T16:56:54+00:00"
-  },
-  "AI Animation": {
-   "seviye": "bos",
-   "pay": 0.5754871740318731,
-   "toplam": 213802652,
-   "video": 25,
-   "buyuk": 2,
-   "yeniler": [
-    {
-     "kanal_id": "UCFiIP2Q7r2XSqVxaQZrx-hw",
-     "kanal": "Aoi's Kitchen",
-     "izl": 23264514
-    },
-    {
-     "kanal_id": "UCWBShiNCgiUBYlFj9mZS2TA",
-     "kanal": "Slow Cozy Tales 29",
-     "izl": 16633703
-    },
-    {
-     "kanal_id": "UCc-YV0u393ppQKkRshj9Nrw",
-     "kanal": "Odia Ghibli Studio",
-     "izl": 16430868
-    },
-    {
-     "kanal_id": "UCHuTGUPTwh-kvksjdtE7Zrw",
-     "kanal": "KhataNovo AI",
-     "izl": 14350871
-    }
-   ],
-   "sorgu": "Studio Ghibli Style",
-   "tarih": "2026-11-29T16:56:54+00:00"
-  },
   "Artificial Intelligence": {
    "seviye": "doymus",
    "pay": 0.07161988905065739,
@@ -498,6 +405,99 @@
    ],
    "sorgu": "Football Highlights",
    "tarih": "2026-12-05T17:13:26+00:00"
+  },
+  "Industrial Manufacturing": {
+   "seviye": "orta",
+   "pay": 0.32362984934118183,
+   "toplam": 85352986,
+   "video": 25,
+   "buyuk": 7,
+   "yeniler": [
+    {
+     "kanal_id": "UCU5CP5-CD4vRkSBHAjepblg",
+     "kanal": "Next Generation Factory",
+     "izl": 10634288
+    },
+    {
+     "kanal_id": "UCbKK20bJdl7zhC2fq5MjGQA",
+     "kanal": "sambhai ",
+     "izl": 2634947
+    },
+    {
+     "kanal_id": "UC-XIKh36b9I8Y9X6KqKUYIw",
+     "kanal": "Behind The Things 🔍",
+     "izl": 2027721
+    },
+    {
+     "kanal_id": "UCl9pQTyZcrGFmcL01w1hl1g",
+     "kanal": "Process Hub",
+     "izl": 1344171
+    }
+   ],
+   "sorgu": "Food Processing",
+   "tarih": "2026-12-06T17:09:14+00:00"
+  },
+  "Engineering": {
+   "seviye": "orta",
+   "pay": 0.30244230892265445,
+   "toplam": 234643044,
+   "video": 25,
+   "buyuk": 5,
+   "yeniler": [
+    {
+     "kanal_id": "UCUzsKOln1gQYkcuPFxpN5MA",
+     "kanal": "UltraMinds",
+     "izl": 19428485
+    },
+    {
+     "kanal_id": "UC1PIYruijr5jk5k6uyRZ_Lw",
+     "kanal": "How It Works 3D ",
+     "izl": 14058522
+    },
+    {
+     "kanal_id": "UCWkGk8AGElJUiD3mVtH_6tQ",
+     "kanal": "Manivines97",
+     "izl": 11058340
+    },
+    {
+     "kanal_id": "UCV85jRF-mrDz0s9vHoHTA4A",
+     "kanal": "Wait, Really!?",
+     "izl": 6589497
+    }
+   ],
+   "sorgu": "Physics",
+   "tarih": "2026-12-06T17:09:14+00:00"
+  },
+  "Travel": {
+   "seviye": "doymus",
+   "pay": 0.16709551199940864,
+   "toplam": 145185988,
+   "video": 25,
+   "buyuk": 14,
+   "yeniler": [
+    {
+     "kanal_id": "UC3JLHGX4axuFn1G99S--Nfw",
+     "kanal": "Viral Finds",
+     "izl": 7182245
+    },
+    {
+     "kanal_id": "UCFUYW-MVthXtUZsmH7Ux6uA",
+     "kanal": "liziyin",
+     "izl": 4218845
+    },
+    {
+     "kanal_id": "UCH50hg2oQ9gI4ibqu3BuaKQ",
+     "kanal": "Snuzzo",
+     "izl": 4060882
+    },
+    {
+     "kanal_id": "UCezBYD4TtMfeph3cppY5NKg",
+     "kanal": "Knootie",
+     "izl": 2878989
+    }
+   ],
+   "sorgu": "Road Trips",
+   "tarih": "2026-12-06T17:09:14+00:00"
   }
  },
  "ceviri": {
