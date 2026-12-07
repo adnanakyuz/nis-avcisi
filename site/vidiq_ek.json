@@ -1,89 +1,6 @@
 {
- "ts": "2026-12-06T17:09:14+00:00",
+ "ts": "2026-12-07T21:53:43+00:00",
  "firsat": {
-  "Artificial Intelligence": {
-   "seviye": "doymus",
-   "pay": 0.07161988905065739,
-   "toplam": 31205773,
-   "video": 25,
-   "buyuk": 13,
-   "yeniler": [
-    {
-     "kanal_id": "UCFM1cy1pkCbdp1hAZMb-HvA",
-     "kanal": "Mark Ai Guy",
-     "izl": 1042109
-    },
-    {
-     "kanal_id": "UCir6kdJGoPTPCmvegeyj4OQ",
-     "kanal": "Fresher Ki Naukri",
-     "izl": 848372
-    },
-    {
-     "kanal_id": "UCURmvPJjzv0P_bGe2MpgdrQ",
-     "kanal": "Sneha Unleashed",
-     "izl": 344473
-    }
-   ],
-   "sorgu": "AI Tools",
-   "tarih": "2026-11-30T21:25:48+00:00"
-  },
-  "Industrial Engineering": {
-   "seviye": "doymus",
-   "pay": 0.1038328282415955,
-   "toplam": 115897758,
-   "video": 25,
-   "buyuk": 2,
-   "yeniler": [
-    {
-     "kanal_id": "UCYJ9XuJrX-bUCwsHLAtBqsg",
-     "kanal": "SUPER AXX",
-     "izl": 4462403
-    },
-    {
-     "kanal_id": "UChoEZGbZTqOxD79rB68Z4Ag",
-     "kanal": "Unique Skills Point",
-     "izl": 1789482
-    },
-    {
-     "kanal_id": "UC4yyiNTrAYatJEkHK4pXDXQ",
-     "kanal": "Fact Vlogs ",
-     "izl": 1648683
-    },
-    {
-     "kanal_id": "UC_o5pwihB3eZzOovpwwYzdg",
-     "kanal": "MattersBecome",
-     "izl": 1534354
-    }
-   ],
-   "sorgu": "Manufacturing Processes",
-   "tarih": "2026-11-30T21:25:48+00:00"
-  },
-  "Storytelling": {
-   "seviye": "doymus",
-   "pay": 0.05782532575339138,
-   "toplam": 12457967,
-   "video": 25,
-   "buyuk": 1,
-   "yeniler": [
-    {
-     "kanal_id": "UCa7dea0lK7ohtfL6Df_RbJw",
-     "kanal": "News Room Telugu ",
-     "izl": 460767
-    },
-    {
-     "kanal_id": "UCaeFXnZGZhWEzGLEVyjKNDA",
-     "kanal": "M_keti_fam",
-     "izl": 141238
-    },
-    {
-     "kanal_id": "UCvJwlBFnzgbTs8f-HqSPAZg",
-     "kanal": "RkVM trends",
-     "izl": 118381
-    }
-   ],
-   "sorgu": "Human Interest Stories",
-   "tarih": "2026-11-30T21:25:48+00:00"
-  },
   "Animation": {
    "seviye": "doymus",
    "pay": 0.22970946585828048,
@@ -498,6 +415,63 @@
    ],
    "sorgu": "Road Trips",
    "tarih": "2026-12-06T17:09:14+00:00"
+  },
+  "Artificial Intelligence": {
+   "seviye": "doymus",
+   "pay": 0.014787206767288294,
+   "toplam": 24451271,
+   "video": 25,
+   "buyuk": 11,
+   "yeniler": [
+    {
+     "kanal_id": "UCURmvPJjzv0P_bGe2MpgdrQ",
+     "kanal": "Sneha Unleashed",
+     "izl": 361566
+    }
+   ],
+   "sorgu": "AI Tools",
+   "tarih": "2026-12-07T21:53:43+00:00"
+  },
+  "Comedy Shorts": {
+   "seviye": "doymus",
+   "pay": 0.0,
+   "toplam": 10847988,
+   "video": 25,
+   "buyuk": 2,
+   "yeniler": [],
+   "sorgu": "Family Dynamics",
+   "tarih": "2026-12-07T21:53:43+00:00"
+  },
+  "Industrial Engineering": {
+   "seviye": "orta",
+   "pay": 0.46894879316067495,
+   "toplam": 92282790,
+   "video": 25,
+   "buyuk": 1,
+   "yeniler": [
+    {
+     "kanal_id": "UCA5WfmIwF0-Y2GE1iG5ZwdA",
+     "kanal": "MatièraX",
+     "izl": 9736608
+    },
+    {
+     "kanal_id": "UCNZIj4N2LR9LmCHgoOXH2Dw",
+     "kanal": "EngineerMind",
+     "izl": 7126612
+    },
+    {
+     "kanal_id": "UCYem_KErJlhNrqI6wXqQPGQ",
+     "kanal": "IndustryWorld AI",
+     "izl": 6516218
+    },
+    {
+     "kanal_id": "UC0Q3ZFmGgsuFFbtjUh7JCwQ",
+     "kanal": "IRON TITAN",
+     "izl": 2999409
+    }
+   ],
+   "sorgu": "Manufacturing Processes",
+   "tarih": "2026-12-07T21:53:43+00:00"
   }
  },
  "ceviri": {
