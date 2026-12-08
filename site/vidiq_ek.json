@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-07T21:53:43+00:00",
+ "ts": "2026-12-08T20:26:57+00:00",
  "firsat": {
   "Animation": {
    "seviye": "doymus",
@@ -472,6 +472,94 @@
    ],
    "sorgu": "Manufacturing Processes",
    "tarih": "2026-12-07T21:53:43+00:00"
+  },
+  "Commentary": {
+   "seviye": "doymus",
+   "pay": 0.24231731799150352,
+   "toplam": 4305788,
+   "video": 25,
+   "buyuk": 4,
+   "yeniler": [
+    {
+     "kanal_id": "UCKSRz0GevsN30HDaz-ExKtw",
+     "kanal": "Kryptonian",
+     "izl": 608117
+    },
+    {
+     "kanal_id": "UCOROw1lKu6iQv366TTCp0Ww",
+     "kanal": "Donna Emerson",
+     "izl": 127113
+    },
+    {
+     "kanal_id": "UCqo_h0kUIUWPiqfYjiJjF_g",
+     "kanal": "Gunner",
+     "izl": 39991
+    },
+    {
+     "kanal_id": "UCAZg_TBzhQH52Ze5svV9tsg",
+     "kanal": "Lexi getlexxified",
+     "izl": 37030
+    }
+   ],
+   "sorgu": "Wholesome Content",
+   "tarih": "2026-12-08T20:26:57+00:00"
+  },
+  "AI Animation": {
+   "seviye": "orta",
+   "pay": 0.4562061933702941,
+   "toplam": 165248960,
+   "video": 25,
+   "buyuk": 1,
+   "yeniler": [
+    {
+     "kanal_id": "UCc-YV0u393ppQKkRshj9Nrw",
+     "kanal": "Odia Ghibli Studio",
+     "izl": 18966677
+    },
+    {
+     "kanal_id": "UCWBShiNCgiUBYlFj9mZS2TA",
+     "kanal": "Slow Cozy Tales 29",
+     "izl": 17411729
+    },
+    {
+     "kanal_id": "UCV0y5tOCT99LmJePYOe4qeA",
+     "kanal": "Ghibli Gaon",
+     "izl": 7090930
+    },
+    {
+     "kanal_id": "UCUOdZyQyrQtWgN4YB_eZyaA",
+     "kanal": "Heart & Life Animation ",
+     "izl": 4927668
+    }
+   ],
+   "sorgu": "Studio Ghibli Style",
+   "tarih": "2026-12-08T20:26:57+00:00"
+  },
+  "Storytelling": {
+   "seviye": "doymus",
+   "pay": 0.06966054258267193,
+   "toplam": 12826027,
+   "video": 25,
+   "buyuk": 3,
+   "yeniler": [
+    {
+     "kanal_id": "UC0_CL5qRx5hBQ5w_gUGBtVA",
+     "kanal": "Gwen Cara",
+     "izl": 408282
+    },
+    {
+     "kanal_id": "UCtR2pUZ1NS_4-MNgtUO-OAw",
+     "kanal": "Reel Spark",
+     "izl": 364573
+    },
+    {
+     "kanal_id": "UCvJwlBFnzgbTs8f-HqSPAZg",
+     "kanal": "RkVM trends",
+     "izl": 120613
+    }
+   ],
+   "sorgu": "Human Interest Stories",
+   "tarih": "2026-12-08T20:26:57+00:00"
   }
  },
  "ceviri": {
