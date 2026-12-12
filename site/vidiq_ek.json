@@ -1,89 +1,6 @@
 {
- "ts": "2026-12-11T01:33:49+00:00",
+ "ts": "2026-12-12T01:30:59+00:00",
  "firsat": {
-  "Construction Engineering": {
-   "seviye": "orta",
-   "pay": 0.36642207827005874,
-   "toplam": 89925089,
-   "video": 25,
-   "buyuk": 2,
-   "yeniler": [
-    {
-     "kanal_id": "UCAutLl9WVSIZ7aNtTKyGYNw",
-     "kanal": "Incredible Engineers",
-     "izl": 16953929
-    },
-    {
-     "kanal_id": "UCtVqoZWNxOVDv3s5dLNRbFA",
-     "kanal": "Excavator Toons",
-     "izl": 2883268
-    },
-    {
-     "kanal_id": "UCjaVGuJFxbq5ThKyI5x_9mg",
-     "kanal": "Fangge888",
-     "izl": 2831427
-    },
-    {
-     "kanal_id": "UCbRPVEof7E6Ny95JkQ_Q1jA",
-     "kanal": "Heavy Technology machines ",
-     "izl": 1847318
-    }
-   ],
-   "sorgu": "Heavy Machinery",
-   "tarih": "2026-12-04T17:00:11+00:00"
-  },
-  "Sports": {
-   "seviye": "doymus",
-   "pay": 0.0785822249906104,
-   "toplam": 265301587,
-   "video": 25,
-   "buyuk": 6,
-   "yeniler": [
-    {
-     "kanal_id": "UCPXAhMN0CVSPx5vbHMT8c-Q",
-     "kanal": "Futboll",
-     "izl": 14403786
-    },
-    {
-     "kanal_id": "UC1QhfTrCXdRxxyKHn5W_lew",
-     "kanal": "Legendary Soccer Ranks",
-     "izl": 6444203
-    }
-   ],
-   "sorgu": "Football (Soccer)",
-   "tarih": "2026-12-04T17:00:11+00:00"
-  },
-  "Funny Kids Content": {
-   "seviye": "bos",
-   "pay": 0.8253795676169001,
-   "toplam": 276558959,
-   "video": 25,
-   "buyuk": 7,
-   "yeniler": [
-    {
-     "kanal_id": "UCoLENgpy7QpYVRDrcEsXJpA",
-     "kanal": "Paleaae Faster",
-     "izl": 68908829
-    },
-    {
-     "kanal_id": "UCsoMDcqxzNlJvCHwfs_NVaw",
-     "kanal": "AI Curious ListsAI",
-     "izl": 49622638
-    },
-    {
-     "kanal_id": "UCJUow5rFGI1qqPuRl62o1Yg",
-     "kanal": "Mimibooz",
-     "izl": 25676411
-    },
-    {
-     "kanal_id": "UCa9B0WoiRy1Dru9xiAhcywQ",
-     "kanal": "𝗧𝗶𝗻𝘆 𝗙𝗮𝗺𝗶𝗹𝘆 𝗙𝘂𝗻",
-     "izl": 19688678
-    }
-   ],
-   "sorgu": "Parenting Humor",
-   "tarih": "2026-12-04T17:00:11+00:00"
-  },
   "Sports News": {
    "seviye": "orta",
    "pay": 0.3712567859250879,
@@ -575,6 +492,78 @@
    ],
    "sorgu": "Baby Humor",
    "tarih": "2026-12-11T01:33:49+00:00"
+  },
+  "Construction Engineering": {
+   "seviye": "orta",
+   "pay": 0.42147670760640216,
+   "toplam": 86092805,
+   "video": 25,
+   "buyuk": 4,
+   "yeniler": [
+    {
+     "kanal_id": "UCYk3J7XdJiS_CJxqM7H7QrA",
+     "kanal": "𝐌𝐔𝐊𝐄𝐒𝐇 𝐄𝐗𝐎𝐏𝐑𝐄𝐓𝐎𝐑",
+     "izl": 11195364
+    },
+    {
+     "kanal_id": "UCtVqoZWNxOVDv3s5dLNRbFA",
+     "kanal": "Excavator Toons",
+     "izl": 4514455
+    },
+    {
+     "kanal_id": "UCjaVGuJFxbq5ThKyI5x_9mg",
+     "kanal": "Fangge888",
+     "izl": 4368996
+    },
+    {
+     "kanal_id": "UCzITgS4gDhyXoPHr0cJmUZA",
+     "kanal": "MechWorks 3D",
+     "izl": 2786266
+    }
+   ],
+   "sorgu": "Heavy Machinery",
+   "tarih": "2026-12-12T01:30:59+00:00"
+  },
+  "Sports": {
+   "seviye": "doymus",
+   "pay": 0.0,
+   "toplam": 288298476,
+   "video": 25,
+   "buyuk": 8,
+   "yeniler": [],
+   "sorgu": "Football (Soccer)",
+   "tarih": "2026-12-12T01:30:59+00:00"
+  },
+  "Funny Kids Content": {
+   "seviye": "bos",
+   "pay": 0.6627364661251919,
+   "toplam": 142621221,
+   "video": 25,
+   "buyuk": 4,
+   "yeniler": [
+    {
+     "kanal_id": "UCa9B0WoiRy1Dru9xiAhcywQ",
+     "kanal": "𝗧𝗶𝗻𝘆 𝗙𝗮𝗺𝗶𝗹𝘆 𝗙𝘂𝗻",
+     "izl": 19954357
+    },
+    {
+     "kanal_id": "UCPb1koLFtBBSwX5ZPFN4Yxw",
+     "kanal": "Bubblino Family",
+     "izl": 11608628
+    },
+    {
+     "kanal_id": "UCmVcHkIyotu37VgyPi0W0Fg",
+     "kanal": "Mufflet family",
+     "izl": 8339289
+    },
+    {
+     "kanal_id": "UCKK7ENNx5IDRsKVmT_EDSAg",
+     "kanal": "segreteria scuola",
+     "izl": 8094434
+    }
+   ],
+   "sorgu": "Parenting Humor",
+   "tarih": "2026-12-12T01:30:59+00:00"
   }
  },
  "ceviri": {
