@@ -1,7 +1,7 @@
 {
  "surum": 1,
- "guncelleme": "2026-12-12T09:34:35+00:00",
- "bakiye": 153,
+ "guncelleme": "2026-12-13T09:34:32+00:00",
+ "bakiye": 88,
  "sifirlanma": "2027-01-12T00:27:18.559803Z",
  "nisler": [
   {
@@ -197,6 +197,36 @@
    ]
   },
   {
+   "nis": "History Documentary",
+   "alt": [
+    "Historical Figures",
+    "Native American History",
+    "World War II"
+   ],
+   "kanal_sayisi": 2,
+   "dil": "en",
+   "ilk": "2026-12-13T09:34:32+00:00",
+   "yeni7": 2,
+   "ort_buyume30": 58.8,
+   "ort_izlenme": 694011,
+   "ortak_konu": null,
+   "ortak": false,
+   "ornekler": [
+    {
+     "id": "UCXXf_7Ub1Zzyo_HqCfA088Q",
+     "ad": "History Unfiltered",
+     "abone": 54200,
+     "buyume30": 101.49
+    },
+    {
+     "id": "UCLS5YIfh7dk-oxe3ASd6PpQ",
+     "ad": "RiftRanks",
+     "abone": 9230,
+     "buyume30": 16.1
+    }
+   ]
+  },
+  {
    "nis": "Educational Animation",
    "alt": [
     "Science Explanations",
@@ -223,6 +253,36 @@
      "ad": "Spark Feeder 3D",
      "abone": 7230,
      "buyume30": 40.94
+    }
+   ]
+  },
+  {
+   "nis": "Historical Documentary Shorts",
+   "alt": [
+    "Ancient History",
+    "Roman History",
+    "Ancient Rome"
+   ],
+   "kanal_sayisi": 2,
+   "dil": "en",
+   "ilk": "2026-12-13T09:34:32+00:00",
+   "yeni7": 2,
+   "ort_buyume30": 19.2,
+   "ort_izlenme": 456201,
+   "ortak_konu": null,
+   "ortak": false,
+   "ornekler": [
+    {
+     "id": "UCvsk6CoF1caBgTV2f81Ojlg",
+     "ad": "historicalmiracles",
+     "abone": 8620,
+     "buyume30": 26.76
+    },
+    {
+     "id": "UCWposIAGHtUgYGr7cTgX3vg",
+     "ad": "Map Extra",
+     "abone": 7270,
+     "buyume30": 11.67
     }
    ]
   },
@@ -295,6 +355,30 @@
      "ad": "Fact Vault",
      "abone": 17000,
      "buyume30": 381.59
+    }
+   ]
+  },
+  {
+   "nis": "Educational Documentary",
+   "alt": [
+    "Natural History",
+    "World History",
+    "Animal Behavior"
+   ],
+   "kanal_sayisi": 1,
+   "dil": "en",
+   "ilk": "2026-12-13T09:34:32+00:00",
+   "yeni7": 1,
+   "ort_buyume30": 323.3,
+   "ort_izlenme": 385987,
+   "ortak_konu": null,
+   "ortak": false,
+   "ornekler": [
+    {
+     "id": "UCGdVG3pY-EmWVv_XidM3zuA",
+     "ad": "World & Bytes",
+     "abone": 16000,
+     "buyume30": 323.28
     }
    ]
   },
@@ -645,8 +729,8 @@
    "yeni7": 0,
    "ort_buyume30": 153.2,
    "ort_izlenme": 534862,
-   "ortak_konu": "Mechanical Engineering",
-   "ortak": true,
+   "ortak_konu": null,
+   "ortak": false,
    "ornekler": [
     {
      "id": "UCrFuWYgu5DKIilsftEDDHDQ",
@@ -749,6 +833,30 @@
      "ad": "AUGEN | 3D ART",
      "abone": 5360,
      "buyume30": 131.03
+    }
+   ]
+  },
+  {
+   "nis": "Wildlife & Animal Content",
+   "alt": [
+    "Wild Animals",
+    "Cute Animals",
+    "Animal Behavior"
+   ],
+   "kanal_sayisi": 1,
+   "dil": "en",
+   "ilk": "2026-12-13T09:34:32+00:00",
+   "yeni7": 1,
+   "ort_buyume30": 128.9,
+   "ort_izlenme": 333557,
+   "ortak_konu": null,
+   "ortak": false,
+   "ornekler": [
+    {
+     "id": "UCUdDMIlEFxeUoFqbjFL60AA",
+     "ad": "Animal Vault",
+     "abone": 9110,
+     "buyume30": 128.89
     }
    ]
   },
@@ -940,102 +1048,6 @@
      "buyume30": 103.94
     }
    ]
-  },
-  {
-   "nis": "Manufacturing & DIY Process Tutorials",
-   "alt": [
-    "Plastic Manufacturing",
-    "Woodworking",
-    "Industrial Processes"
-   ],
-   "kanal_sayisi": 1,
-   "dil": "en",
-   "ilk": "2026-11-22T09:45:14+00:00",
-   "yeni7": 0,
-   "ort_buyume30": 98.9,
-   "ort_izlenme": 385843,
-   "ortak_konu": null,
-   "ortak": false,
-   "ornekler": [
-    {
-     "id": "UCtxZok3jXEYidir1U-RQD_Q",
-     "ad": "Hello Raw",
-     "abone": 11200,
-     "buyume30": 98.93
-    }
-   ]
-  },
-  {
-   "nis": "Women's Wellness & Healthy Aging Vlogging",
-   "alt": [
-    "Skincare & Beauty",
-    "Fitness & Exercise",
-    "Personal Development"
-   ],
-   "kanal_sayisi": 1,
-   "dil": "en",
-   "ilk": "2026-11-19T09:44:59+00:00",
-   "yeni7": 0,
-   "ort_buyume30": 87.1,
-   "ort_izlenme": 1284750,
-   "ortak_konu": null,
-   "ortak": false,
-   "ornekler": [
-    {
-     "id": "UCLfLJuCx7xniVBH_sk-ccTg",
-     "ad": "Lena Carver",
-     "abone": 81000,
-     "buyume30": 87.07
-    }
-   ]
-  },
-  {
-   "nis": "Educational Trivia & Science Commentary",
-   "alt": [
-    "Science",
-    "Engineering",
-    "History"
-   ],
-   "kanal_sayisi": 1,
-   "dil": "en",
-   "ilk": "2026-12-12T09:34:35+00:00",
-   "yeni7": 1,
-   "ort_buyume30": 85.0,
-   "ort_izlenme": 1172793,
-   "ortak_konu": "Science",
-   "ortak": true,
-   "ornekler": [
-    {
-     "id": "UCyvCPzaONFvrgp0f2ULyLkw",
-     "ad": "AvoMind",
-     "abone": 39600,
-     "buyume30": 85.05
-    }
-   ]
-  },
-  {
-   "nis": "Manufacturing & Industrial Processes",
-   "alt": [
-    "Industrial Automation",
-    "Heavy Machinery",
-    "Production Line Technology"
-   ],
-   "kanal_sayisi": 1,
-   "dil": "en",
-   "ilk": "2026-11-22T09:45:14+00:00",
-   "yeni7": 0,
-   "ort_buyume30": 82.4,
-   "ort_izlenme": 126680,
-   "ortak_konu": null,
-   "ortak": false,
-   "ornekler": [
-    {
-     "id": "UCuyokLDYq4WJelBnUAKCKSg",
-     "ad": "Factory Production",
-     "abone": 1100,
-     "buyume30": 82.42
-    }
-   ]
   }
  ],
  "kanallar": [
@@ -1147,6 +1159,28 @@
    "kaynak": "MatièraX kanalına benzer",
    "ilk": "2026-11-22T09:45:14+00:00",
    "son": "2026-11-22T09:45:14+00:00",
+   "ortak": false
+  },
+  {
+   "id": "UCGdVG3pY-EmWVv_XidM3zuA",
+   "ad": "World & Bytes",
+   "handle": null,
+   "abone": 16000,
+   "ort_izlenme": 385986.86486486485,
+   "buyume30": 323.28,
+   "izlenme_buyume30": 308.75,
+   "nis": "Educational Documentary, Natural History, World History, Animal Behavior, Geopolitics, Scientific Trivia",
+   "dil": "en",
+   "ulke": "IN",
+   "kazanc": null,
+   "acilis": null,
+   "son_video": null,
+   "video_sayisi": null,
+   "tur": "short",
+   "yuzsuz": null,
+   "kaynak": "Kindly Built kanalına benzer",
+   "ilk": "2026-12-13T09:34:32+00:00",
+   "son": "2026-12-13T09:34:32+00:00",
    "ortak": false
   },
   {
@@ -1612,6 +1646,28 @@
    "ortak": false
   },
   {
+   "id": "UCUdDMIlEFxeUoFqbjFL60AA",
+   "ad": "Animal Vault",
+   "handle": null,
+   "abone": 9110,
+   "ort_izlenme": 333556.9423076923,
+   "buyume30": 128.89,
+   "izlenme_buyume30": 157.53,
+   "nis": "Wildlife & Animal Content, Wild Animals, Cute Animals, Animal Behavior, Nature",
+   "dil": "en",
+   "ulke": null,
+   "kazanc": null,
+   "acilis": null,
+   "son_video": null,
+   "video_sayisi": null,
+   "tur": "short",
+   "yuzsuz": null,
+   "kaynak": "Kindly Built kanalına benzer",
+   "ilk": "2026-12-13T09:34:32+00:00",
+   "son": "2026-12-13T09:34:32+00:00",
+   "ortak": false
+  },
+  {
    "id": "UCEKmUT3HiiodmUK8DSTZ1Aw",
    "ad": "How Building Explained",
    "handle": null,
@@ -1832,6 +1888,28 @@
    "ortak": false
   },
   {
+   "id": "UCXXf_7Ub1Zzyo_HqCfA088Q",
+   "ad": "History Unfiltered",
+   "handle": null,
+   "abone": 54200,
+   "ort_izlenme": 844664.2051282051,
+   "buyume30": 101.49,
+   "izlenme_buyume30": 179.94,
+   "nis": "History Documentary, Native American History, World War II, Historical Figures, Unsolved Mysteries, Historical Photography",
+   "dil": "en",
+   "ulke": "US",
+   "kazanc": null,
+   "acilis": null,
+   "son_video": null,
+   "video_sayisi": null,
+   "tur": "short",
+   "yuzsuz": null,
+   "kaynak": "Kindly Built kanalına benzer",
+   "ilk": "2026-12-13T09:34:32+00:00",
+   "son": "2026-12-13T09:34:32+00:00",
+   "ortak": false
+  },
+  {
    "id": "UCuoDn6r8ZXI7LbcB34gW7Og",
    "ad": "Factory Atlas Studio",
    "handle": null,
@@ -1895,6 +1973,28 @@
    "kaynak": "MatièraX kanalına benzer",
    "ilk": "2026-11-22T09:45:14+00:00",
    "son": "2026-11-22T09:45:14+00:00",
+   "ortak": false
+  },
+  {
+   "id": "UCzbmAB6rfg4CuAqFjwg7oeQ",
+   "ad": "Brain Intelligence",
+   "handle": null,
+   "abone": 16100,
+   "ort_izlenme": 642774.3214285715,
+   "buyume30": 93.05,
+   "izlenme_buyume30": 289.31,
+   "nis": "Historical Engineering & 3D Reconstruction, Ancient Architecture, Historical Reconstruction, DIY Construction, Survival Skills",
+   "dil": "en",
+   "ulke": "US",
+   "kazanc": null,
+   "acilis": null,
+   "son_video": null,
+   "video_sayisi": null,
+   "tur": "short",
+   "yuzsuz": true,
+   "kaynak": "Kindly Built kanalına benzer",
+   "ilk": "2026-12-13T09:34:32+00:00",
+   "son": "2026-12-13T09:34:32+00:00",
    "ortak": false
   },
   {
@@ -1983,6 +2083,72 @@
    "kaynak": "World In A Box kanalına benzer",
    "ilk": "2026-11-19T09:44:59+00:00",
    "son": "2026-11-19T09:44:59+00:00",
+   "ortak": false
+  },
+  {
+   "id": "UCRjAkxgaKK_XUNGBLqCF3tQ",
+   "ad": "Pastifact",
+   "handle": null,
+   "abone": 32900,
+   "ort_izlenme": 2704692.15,
+   "buyume30": 80.77,
+   "izlenme_buyume30": 113.23,
+   "nis": "Historical Animation Educational Shorts, Ancient History, Historical Technology, Historical Daily Life, Military History",
+   "dil": "en",
+   "ulke": null,
+   "kazanc": null,
+   "acilis": null,
+   "son_video": null,
+   "video_sayisi": null,
+   "tur": "short",
+   "yuzsuz": null,
+   "kaynak": "Kindly Built kanalına benzer",
+   "ilk": "2026-12-13T09:34:32+00:00",
+   "son": "2026-12-13T09:34:32+00:00",
+   "ortak": false
+  },
+  {
+   "id": "UCFBE-aa3Iih4L6CIFKnjkjw",
+   "ad": "Little Paws Planet",
+   "handle": null,
+   "abone": 16100,
+   "ort_izlenme": 338712.6590909091,
+   "buyume30": 80.29,
+   "izlenme_buyume30": 112.57,
+   "nis": "Animal Entertainment, Farm Animals, Baby Animals, Animal Friendships, Animal Care",
+   "dil": "en",
+   "ulke": null,
+   "kazanc": null,
+   "acilis": null,
+   "son_video": null,
+   "video_sayisi": null,
+   "tur": "short",
+   "yuzsuz": null,
+   "kaynak": "Kindly Built kanalına benzer",
+   "ilk": "2026-12-13T09:34:32+00:00",
+   "son": "2026-12-13T09:34:32+00:00",
+   "ortak": true
+  },
+  {
+   "id": "UCoxF2tDP6k8xMZhsukqxudQ",
+   "ad": "Mozeus",
+   "handle": null,
+   "abone": 14600,
+   "ort_izlenme": 409437.163963964,
+   "buyume30": 79.14,
+   "izlenme_buyume30": 58.22,
+   "nis": "Animal Documentary Commentary, Wildlife Stories, Animal Behavior Analysis, Nature Rescues, Animal Friendships",
+   "dil": "en",
+   "ulke": "BR",
+   "kazanc": null,
+   "acilis": null,
+   "son_video": null,
+   "video_sayisi": null,
+   "tur": "short",
+   "yuzsuz": true,
+   "kaynak": "Kindly Built kanalına benzer",
+   "ilk": "2026-12-13T09:34:32+00:00",
+   "son": "2026-12-13T09:34:32+00:00",
    "ortak": false
   },
   {
@@ -2184,6 +2350,28 @@
    "ortak": false
   },
   {
+   "id": "UCj-_rv524sZ2s218nSatRbg",
+   "ad": "Mr Barkzy",
+   "handle": null,
+   "abone": 10900,
+   "ort_izlenme": 690887.4772727273,
+   "buyume30": 62.44,
+   "izlenme_buyume30": 64.75,
+   "nis": "Animal Comedy Shorts, Funny Animal Moments, Pet Humor, Viral Animal Clips",
+   "dil": "en",
+   "ulke": "US",
+   "kazanc": null,
+   "acilis": null,
+   "son_video": null,
+   "video_sayisi": null,
+   "tur": "short",
+   "yuzsuz": null,
+   "kaynak": "Kindly Built kanalına benzer",
+   "ilk": "2026-12-13T09:34:32+00:00",
+   "son": "2026-12-13T09:34:32+00:00",
+   "ortak": false
+  },
+  {
    "id": "UCj4zhWD7-v-pSuWSTndXG0g",
    "ad": "Blue Atlas Media",
    "handle": null,
@@ -2294,6 +2482,28 @@
    "ortak": false
   },
   {
+   "id": "UCQ7M7MC3CQq_wzNrPoyrQQw",
+   "ad": "Animal World Moments",
+   "handle": null,
+   "abone": 25500,
+   "ort_izlenme": 836981.6268656716,
+   "buyume30": 57.41,
+   "izlenme_buyume30": 56.88,
+   "nis": "Wildlife & Animal Documentary, Animal Behavior, Wildlife Encounters, Animal Rescues",
+   "dil": "en",
+   "ulke": "US",
+   "kazanc": null,
+   "acilis": null,
+   "son_video": null,
+   "video_sayisi": null,
+   "tur": "short",
+   "yuzsuz": null,
+   "kaynak": "Kindly Built kanalına benzer",
+   "ilk": "2026-12-13T09:34:32+00:00",
+   "son": "2026-12-13T09:34:32+00:00",
+   "ortak": false
+  },
+  {
    "id": "UC2Kjs-bmWyABDZgrbtOP98w",
    "ad": "Crafty Party",
    "handle": null,
@@ -2379,6 +2589,28 @@
    "kaynak": "LittleColor🎨 kanalına benzer",
    "ilk": "2026-11-18T09:44:37+00:00",
    "son": "2026-11-18T09:44:37+00:00",
+   "ortak": false
+  },
+  {
+   "id": "UCH1zQTWUGrYB7TVuAmjGzUQ",
+   "ad": "Past Uncovered TV",
+   "handle": null,
+   "abone": 3280,
+   "ort_izlenme": 315372.9285714286,
+   "buyume30": 53.99,
+   "izlenme_buyume30": 65.41,
+   "nis": "Historical Documentary & Commentary, Ancient Civilizations, History of Food, Historical Mysteries, Human Evolution",
+   "dil": "en",
+   "ulke": "US",
+   "kazanc": null,
+   "acilis": null,
+   "son_video": null,
+   "video_sayisi": null,
+   "tur": "short",
+   "yuzsuz": true,
+   "kaynak": "Kindly Built kanalına benzer",
+   "ilk": "2026-12-13T09:34:32+00:00",
+   "son": "2026-12-13T09:34:32+00:00",
    "ortak": false
   },
   {
@@ -2536,6 +2768,28 @@
    "ortak": false
   },
   {
+   "id": "UCWFH3YHRkZ36kJS6HMMTltg",
+   "ad": "The Forgotten Platoon",
+   "handle": null,
+   "abone": 9910,
+   "ort_izlenme": 346861.55,
+   "buyume30": 46.6,
+   "izlenme_buyume30": 63.89,
+   "nis": "Military History Documentary, Military History, Historical Reenactments, Prison Stories",
+   "dil": "en",
+   "ulke": "US",
+   "kazanc": null,
+   "acilis": null,
+   "son_video": null,
+   "video_sayisi": null,
+   "tur": "short",
+   "yuzsuz": true,
+   "kaynak": "Kindly Built kanalına benzer",
+   "ilk": "2026-12-13T09:34:32+00:00",
+   "son": "2026-12-13T09:34:32+00:00",
+   "ortak": false
+  },
+  {
    "id": "UC0wHHfrnIXvWcdnthU-x6Vw",
    "ad": "Ilnar.ai.v",
    "handle": null,
@@ -2577,6 +2831,28 @@
    "kaynak": "MatièraX kanalına benzer",
    "ilk": "2026-11-22T09:45:14+00:00",
    "son": "2026-11-22T09:45:14+00:00",
+   "ortak": false
+  },
+  {
+   "id": "UCM_nzv0077ywhGs65vpacYg",
+   "ad": "History Window TV",
+   "handle": null,
+   "abone": 62600,
+   "ort_izlenme": 1354876.1398305085,
+   "buyume30": 43.91,
+   "izlenme_buyume30": 56.94,
+   "nis": "Pop Culture & Music History, Music History, Pop Culture History, Historical Storytelling",
+   "dil": "en",
+   "ulke": "US",
+   "kazanc": null,
+   "acilis": null,
+   "son_video": null,
+   "video_sayisi": null,
+   "tur": "short",
+   "yuzsuz": true,
+   "kaynak": "Kindly Built kanalına benzer",
+   "ilk": "2026-12-13T09:34:32+00:00",
+   "son": "2026-12-13T09:34:32+00:00",
    "ortak": false
   },
   {
@@ -2822,6 +3098,28 @@
    "ortak": false
   },
   {
+   "id": "UC1yop3ajKJ_CiifRyv01gCg",
+   "ad": "Peper rec",
+   "handle": null,
+   "abone": 16900,
+   "ort_izlenme": 326949.3409090909,
+   "buyume30": 35.2,
+   "izlenme_buyume30": 16.82,
+   "nis": "General Interest & Fact-Based Content, Automotive Projects, Technology & AI, Association Football, DIY & Transformations, Historical Facts",
+   "dil": "en",
+   "ulke": "GE",
+   "kazanc": null,
+   "acilis": null,
+   "son_video": null,
+   "video_sayisi": null,
+   "tur": "short",
+   "yuzsuz": null,
+   "kaynak": "Kindly Built kanalına benzer",
+   "ilk": "2026-12-13T09:34:32+00:00",
+   "son": "2026-12-13T09:34:32+00:00",
+   "ortak": false
+  },
+  {
    "id": "UC3irRpRKGqQxDZggyQkosFA",
    "ad": "In Plain Motion",
    "handle": null,
@@ -2885,6 +3183,28 @@
    "kaynak": "Bodyology kanalına benzer",
    "ilk": "2026-11-21T09:44:45+00:00",
    "son": "2026-11-21T09:44:45+00:00",
+   "ortak": false
+  },
+  {
+   "id": "UCiX0CNy7kIiNh9Z9mPe4Sbw",
+   "ad": "WILD RANKINGS",
+   "handle": null,
+   "abone": 7120,
+   "ort_izlenme": 314338.8333333333,
+   "buyume30": 30.64,
+   "izlenme_buyume30": 43.3,
+   "nis": "Animal Compilation Rankings, Funny Animal Videos, Cat Videos, Dog Videos, Wildlife Moments",
+   "dil": "en",
+   "ulke": "BD",
+   "kazanc": null,
+   "acilis": null,
+   "son_video": null,
+   "video_sayisi": null,
+   "tur": "short",
+   "yuzsuz": null,
+   "kaynak": "Kindly Built kanalına benzer",
+   "ilk": "2026-12-13T09:34:32+00:00",
+   "son": "2026-12-13T09:34:32+00:00",
    "ortak": false
   },
   {
@@ -3130,6 +3450,94 @@
    "ortak": false
   },
   {
+   "id": "UCvsk6CoF1caBgTV2f81Ojlg",
+   "ad": "historicalmiracles",
+   "handle": null,
+   "abone": 8620,
+   "ort_izlenme": 569931.6153846154,
+   "buyume30": 26.76,
+   "izlenme_buyume30": 35.19,
+   "nis": "Historical Documentary Shorts, Ancient History, Roman History",
+   "dil": "en",
+   "ulke": null,
+   "kazanc": null,
+   "acilis": null,
+   "son_video": null,
+   "video_sayisi": null,
+   "tur": "short",
+   "yuzsuz": null,
+   "kaynak": "Kindly Built kanalına benzer",
+   "ilk": "2026-12-13T09:34:32+00:00",
+   "son": "2026-12-13T09:34:32+00:00",
+   "ortak": false
+  },
+  {
+   "id": "UCooeHzIYUtWgMvwcwm0VNHw",
+   "ad": "dafaq",
+   "handle": null,
+   "abone": 5800,
+   "ort_izlenme": 668052.4444444445,
+   "buyume30": 22.36,
+   "izlenme_buyume30": 28.36,
+   "nis": "History Commentary, Ancient History, Historical Curiosities, Biographical Trivia",
+   "dil": "en",
+   "ulke": "GB",
+   "kazanc": null,
+   "acilis": null,
+   "son_video": null,
+   "video_sayisi": null,
+   "tur": "short",
+   "yuzsuz": true,
+   "kaynak": "Kindly Built kanalına benzer",
+   "ilk": "2026-12-13T09:34:32+00:00",
+   "son": "2026-12-13T09:34:32+00:00",
+   "ortak": false
+  },
+  {
+   "id": "UCnwxOygsTRcoHsRYN1rbjdQ",
+   "ad": "The OpuX",
+   "handle": null,
+   "abone": 10800,
+   "ort_izlenme": 5426247.0,
+   "buyume30": 20.54,
+   "izlenme_buyume30": -5.84,
+   "nis": "Animal Comedy & Prank Videos, Animal Fails, Animal Pranks, Cute Animal Moments, Animal Rescue Stories",
+   "dil": "en",
+   "ulke": "US",
+   "kazanc": null,
+   "acilis": null,
+   "son_video": null,
+   "video_sayisi": null,
+   "tur": "short",
+   "yuzsuz": true,
+   "kaynak": "Kindly Built kanalına benzer",
+   "ilk": "2026-12-13T09:34:32+00:00",
+   "son": "2026-12-13T09:34:32+00:00",
+   "ortak": false
+  },
+  {
+   "id": "UCGrJ0p2pAUCUInWUGrkMs5A",
+   "ad": "Discovery Africa",
+   "handle": null,
+   "abone": 5180,
+   "ort_izlenme": 899898.1428571428,
+   "buyume30": 19.08,
+   "izlenme_buyume30": 17.64,
+   "nis": "African Documentary & Rural Life, African Wildlife, African Culture, Rural Life, DIY Projects",
+   "dil": "en",
+   "ulke": "US",
+   "kazanc": null,
+   "acilis": null,
+   "son_video": null,
+   "video_sayisi": null,
+   "tur": "short",
+   "yuzsuz": null,
+   "kaynak": "Kindly Built kanalına benzer",
+   "ilk": "2026-12-13T09:34:32+00:00",
+   "son": "2026-12-13T09:34:32+00:00",
+   "ortak": false
+  },
+  {
    "id": "UCSoqp5E741gzaehnp80PBag",
    "ad": "Kifleng",
    "handle": null,
@@ -3171,6 +3579,50 @@
    "kaynak": "InventItAgain kanalına benzer",
    "ilk": "2026-12-12T09:34:35+00:00",
    "son": "2026-12-12T09:34:35+00:00",
+   "ortak": false
+  },
+  {
+   "id": "UC9YifCkEZv_W0sdNr3eQJBA",
+   "ad": "Bizarre Chronicles",
+   "handle": null,
+   "abone": 10600,
+   "ort_izlenme": 352366.31707317074,
+   "buyume30": 16.23,
+   "izlenme_buyume30": 19.82,
+   "nis": "History Facts & Trivia, Ancient History, Historical Curiosities, Baby Care",
+   "dil": "en",
+   "ulke": null,
+   "kazanc": null,
+   "acilis": null,
+   "son_video": null,
+   "video_sayisi": null,
+   "tur": "short",
+   "yuzsuz": null,
+   "kaynak": "Kindly Built kanalına benzer",
+   "ilk": "2026-12-13T09:34:32+00:00",
+   "son": "2026-12-13T09:34:32+00:00",
+   "ortak": false
+  },
+  {
+   "id": "UCLS5YIfh7dk-oxe3ASd6PpQ",
+   "ad": "RiftRanks",
+   "handle": null,
+   "abone": 9230,
+   "ort_izlenme": 543356.8709677419,
+   "buyume30": 16.1,
+   "izlenme_buyume30": 21.87,
+   "nis": "History Documentary, Historical Figures, Military History, What If Scenarios, Educational Lists",
+   "dil": "en",
+   "ulke": null,
+   "kazanc": null,
+   "acilis": null,
+   "son_video": null,
+   "video_sayisi": null,
+   "tur": "short",
+   "yuzsuz": null,
+   "kaynak": "Kindly Built kanalına benzer",
+   "ilk": "2026-12-13T09:34:32+00:00",
+   "son": "2026-12-13T09:34:32+00:00",
    "ortak": false
   },
   {
@@ -3218,6 +3670,28 @@
    "ortak": false
   },
   {
+   "id": "UCEx2yJ1mxUk33rZZuRoGmZg",
+   "ad": "Unscripted Seconds",
+   "handle": null,
+   "abone": 12000,
+   "ort_izlenme": 526850.55,
+   "buyume30": 14.29,
+   "izlenme_buyume30": 36.99,
+   "nis": "History Sleep Story Podcast, Ancient History, Medieval History, Historical Mysteries, Relaxation & Sleep",
+   "dil": "en",
+   "ulke": "US",
+   "kazanc": null,
+   "acilis": null,
+   "son_video": null,
+   "video_sayisi": null,
+   "tur": "short",
+   "yuzsuz": null,
+   "kaynak": "Kindly Built kanalına benzer",
+   "ilk": "2026-12-13T09:34:32+00:00",
+   "son": "2026-12-13T09:34:32+00:00",
+   "ortak": false
+  },
+  {
    "id": "UCvbx5X1bY1UWQDvuKk75jtw",
    "ad": "AthleticAnimations",
    "handle": null,
@@ -3259,6 +3733,50 @@
    "kaynak": "InventItAgain kanalına benzer",
    "ilk": "2026-12-12T09:34:35+00:00",
    "son": "2026-12-12T09:34:35+00:00",
+   "ortak": false
+  },
+  {
+   "id": "UCte--kLdM_tOGpXMKKY7e-Q",
+   "ad": "Abid Agro",
+   "handle": null,
+   "abone": 105000,
+   "ort_izlenme": 331721.58526603,
+   "buyume30": 12.78,
+   "izlenme_buyume30": 11.93,
+   "nis": "Homesteading, Pigeon Keeping, Poultry Farming, DIY Animal Housing",
+   "dil": "en",
+   "ulke": "IN",
+   "kazanc": null,
+   "acilis": null,
+   "son_video": null,
+   "video_sayisi": null,
+   "tur": "short",
+   "yuzsuz": null,
+   "kaynak": "Kindly Built kanalına benzer",
+   "ilk": "2026-12-13T09:34:32+00:00",
+   "son": "2026-12-13T09:34:32+00:00",
+   "ortak": false
+  },
+  {
+   "id": "UCWposIAGHtUgYGr7cTgX3vg",
+   "ad": "Map Extra",
+   "handle": null,
+   "abone": 7270,
+   "ort_izlenme": 342471.28571428574,
+   "buyume30": 11.67,
+   "izlenme_buyume30": 10.48,
+   "nis": "Historical Documentary Shorts, Ancient Rome, Military History, Historical Geography",
+   "dil": "en",
+   "ulke": "US",
+   "kazanc": null,
+   "acilis": null,
+   "son_video": null,
+   "video_sayisi": null,
+   "tur": "short",
+   "yuzsuz": null,
+   "kaynak": "Kindly Built kanalına benzer",
+   "ilk": "2026-12-13T09:34:32+00:00",
+   "son": "2026-12-13T09:34:32+00:00",
    "ortak": false
   },
   {
@@ -3340,6 +3858,14 @@
    "ad": "InventItAgain",
    "gelen": 50,
    "alinan": 19
+  },
+  {
+   "tarih": "2026-12-13T09:34:32+00:00",
+   "tip": "benzer",
+   "hedef": "UCHh6F7FIHMIDaEfzHD4wyQQ",
+   "ad": "Kindly Built",
+   "gelen": 50,
+   "alinan": 23
   }
  ]
 }
