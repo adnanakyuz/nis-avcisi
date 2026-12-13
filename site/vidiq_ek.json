@@ -1,99 +1,6 @@
 {
- "ts": "2026-12-13T00:07:47+00:00",
+ "ts": "2026-12-13T23:47:45+00:00",
  "firsat": {
-  "Industrial Manufacturing": {
-   "seviye": "orta",
-   "pay": 0.32362984934118183,
-   "toplam": 85352986,
-   "video": 25,
-   "buyuk": 7,
-   "yeniler": [
-    {
-     "kanal_id": "UCU5CP5-CD4vRkSBHAjepblg",
-     "kanal": "Next Generation Factory",
-     "izl": 10634288
-    },
-    {
-     "kanal_id": "UCbKK20bJdl7zhC2fq5MjGQA",
-     "kanal": "sambhai ",
-     "izl": 2634947
-    },
-    {
-     "kanal_id": "UC-XIKh36b9I8Y9X6KqKUYIw",
-     "kanal": "Behind The Things 🔍",
-     "izl": 2027721
-    },
-    {
-     "kanal_id": "UCl9pQTyZcrGFmcL01w1hl1g",
-     "kanal": "Process Hub",
-     "izl": 1344171
-    }
-   ],
-   "sorgu": "Food Processing",
-   "tarih": "2026-12-06T17:09:14+00:00"
-  },
-  "Engineering": {
-   "seviye": "orta",
-   "pay": 0.30244230892265445,
-   "toplam": 234643044,
-   "video": 25,
-   "buyuk": 5,
-   "yeniler": [
-    {
-     "kanal_id": "UCUzsKOln1gQYkcuPFxpN5MA",
-     "kanal": "UltraMinds",
-     "izl": 19428485
-    },
-    {
-     "kanal_id": "UC1PIYruijr5jk5k6uyRZ_Lw",
-     "kanal": "How It Works 3D ",
-     "izl": 14058522
-    },
-    {
-     "kanal_id": "UCWkGk8AGElJUiD3mVtH_6tQ",
-     "kanal": "Manivines97",
-     "izl": 11058340
-    },
-    {
-     "kanal_id": "UCV85jRF-mrDz0s9vHoHTA4A",
-     "kanal": "Wait, Really!?",
-     "izl": 6589497
-    }
-   ],
-   "sorgu": "Physics",
-   "tarih": "2026-12-06T17:09:14+00:00"
-  },
-  "Travel": {
-   "seviye": "doymus",
-   "pay": 0.16709551199940864,
-   "toplam": 145185988,
-   "video": 25,
-   "buyuk": 14,
-   "yeniler": [
-    {
-     "kanal_id": "UC3JLHGX4axuFn1G99S--Nfw",
-     "kanal": "Viral Finds",
-     "izl": 7182245
-    },
-    {
-     "kanal_id": "UCFUYW-MVthXtUZsmH7Ux6uA",
-     "kanal": "liziyin",
-     "izl": 4218845
-    },
-    {
-     "kanal_id": "UCH50hg2oQ9gI4ibqu3BuaKQ",
-     "kanal": "Snuzzo",
-     "izl": 4060882
-    },
-    {
-     "kanal_id": "UCezBYD4TtMfeph3cppY5NKg",
-     "kanal": "Knootie",
-     "izl": 2878989
-    }
-   ],
-   "sorgu": "Road Trips",
-   "tarih": "2026-12-06T17:09:14+00:00"
-  },
   "Artificial Intelligence": {
    "seviye": "doymus",
    "pay": 0.014787206767288294,
@@ -569,11 +476,103 @@
    ],
    "sorgu": "Science",
    "tarih": "2026-12-13T00:07:47+00:00"
+  },
+  "Industrial Manufacturing": {
+   "seviye": "doymus",
+   "pay": 0.15934468516227526,
+   "toplam": 75557575,
+   "video": 25,
+   "buyuk": 6,
+   "yeniler": [
+    {
+     "kanal_id": "UCe5r5JY9g2DHB8C5qPajRqw",
+     "kanal": "AtlasVicky",
+     "izl": 5445543
+    },
+    {
+     "kanal_id": "UC-XIKh36b9I8Y9X6KqKUYIw",
+     "kanal": "Behind The Things 🔍",
+     "izl": 2437925
+    },
+    {
+     "kanal_id": "UCn0S5Zr3t7Q4uZ2XHzJ7kmw",
+     "kanal": "SHAKIR ASMR",
+     "izl": 2145880
+    },
+    {
+     "kanal_id": "UCl9pQTyZcrGFmcL01w1hl1g",
+     "kanal": "Process Hub",
+     "izl": 1649603
+    }
+   ],
+   "sorgu": "Food Processing",
+   "tarih": "2026-12-13T23:47:45+00:00"
+  },
+  "History Documentary": {
+   "seviye": "doymus",
+   "pay": 0.1925264711256661,
+   "toplam": 12390104,
+   "video": 25,
+   "buyuk": 4,
+   "yeniler": [
+    {
+     "kanal_id": "UClwAHdvmB8Zl8qLT1eCSoQg",
+     "kanal": "Artelic",
+     "izl": 767991
+    },
+    {
+     "kanal_id": "UCPv_S2tPyj8Nr5q-uXAkFJQ",
+     "kanal": "Forgotten Truths ",
+     "izl": 587284
+    },
+    {
+     "kanal_id": "UC177sDVYx0o7MgsZ-CJKIdw",
+     "kanal": "ICONIX",
+     "izl": 508412
+    },
+    {
+     "kanal_id": "UCHaE4WR7T9sDxk0CVq0T7fQ",
+     "kanal": "MUTE",
+     "izl": 268208
+    }
+   ],
+   "sorgu": "Historical Figures",
+   "tarih": "2026-12-13T23:47:45+00:00"
+  },
+  "Historical Documentary Shorts": {
+   "seviye": "orta",
+   "pay": 0.2620167997002797,
+   "toplam": 150035891,
+   "video": 25,
+   "buyuk": 7,
+   "yeniler": [
+    {
+     "kanal_id": "UCPHYLJ0gdwUx6b0-Aj67YIA",
+     "kanal": "MadeMind🧠🏭",
+     "izl": 12966449
+    },
+    {
+     "kanal_id": "UCmLreMvpBkeC36LVU31V9LA",
+     "kanal": "clio",
+     "izl": 8875434
+    },
+    {
+     "kanal_id": "UCfLswfQ2DV09kxiDYsnb08w",
+     "kanal": "Got It",
+     "izl": 5797155
+    },
+    {
+     "kanal_id": "UCmiXnJJE9anrpgQoUMf7WBw",
+     "kanal": "Stories Unarchived",
+     "izl": 2778450
+    }
+   ],
+   "sorgu": "Ancient History",
+   "tarih": "2026-12-13T23:47:45+00:00"
   }
  },
  "ceviri": {
   "Mechanical Engineering": "Makine Mühendisliği",
-  "Engineering": "Mühendislik",
   "Heavy Machinery": "Ağır Makinalar",
   "Physics": "Fizik",
   "Pop Culture": "Popüler Kültür",
@@ -660,10 +659,6 @@
   "Industrial Manufacturing Processes": "Endüstriyel Üretim Süreçleri",
   "Roblox Animation & Gameplay": "Roblox Animasyonu ve Oynanışı",
   "Educational Entertainment for Kids": "Çocuklar için Eğitici Eğlence",
-  "Manufacturing & DIY Process Tutorials": "Üretim ve Kendin Yap Süreç Eğitimleri",
-  "Women's Wellness & Healthy Aging Vlogging": "Kadınlara Yönelik Sağlıklı Yaşam ve Sağlıklı Yaşlanma Vlogu",
-  "Educational Trivia & Science Commentary": "Eğitsel Bilgiler ve Bilim Yorumları",
-  "Manufacturing & Industrial Processes": "Üretim ve Endüstriyel Süreçler",
   "Character Animation": "Karakter Animasyonu",
   "Fan Art": "Hayran Sanatı",
   "Science Explanations": "Bilim Açıklamaları",
@@ -707,13 +702,20 @@
   "Science Experiments for Kids": "Çocuklar İçin Bilim Deneyleri",
   "DIY Kids Crafts": "DIY Çocuk El Sanatları",
   "Children's Educational Activities": "Çocukların Eğitim Faaliyetleri",
-  "Plastic Manufacturing": "Plastik İmalatı",
-  "Woodworking": "Ağaç işleri",
-  "Industrial Processes": "Endüstriyel Süreçler",
-  "Skincare & Beauty": "Cilt Bakımı ve Güzellik",
-  "Fitness & Exercise": "Fitness ve Egzersiz",
-  "Personal Development": "Kişisel Gelişim",
-  "Industrial Automation": "Endüstriyel Otomasyon",
-  "Production Line Technology": "Üretim Hattı Teknolojisi"
+  "History Documentary": "Tarih Belgeseli",
+  "Historical Documentary Shorts": "Tarihi Belgesel Kısalar",
+  "Educational Documentary": "Eğitici Belgesel",
+  "Wildlife & Animal Content": "Yaban Hayatı ve Hayvan İçeriği",
+  "Historical Figures": "Tarihi Şahsiyetler",
+  "Native American History": "Kızılderili Tarihi",
+  "World War II": "İkinci Dünya Savaşı",
+  "Ancient History": "Antik Tarih",
+  "Roman History": "Roma Tarihi",
+  "Ancient Rome": "Antik Roma",
+  "Natural History": "Doğa Tarihi",
+  "World History": "Dünya Tarihi",
+  "Animal Behavior": "Hayvan Davranışı",
+  "Wild Animals": "Vahşi Hayvanlar",
+  "Cute Animals": "Sevimli Hayvanlar"
  }
 }
