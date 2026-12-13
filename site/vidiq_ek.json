@@ -1,89 +1,6 @@
 {
- "ts": "2026-12-12T01:30:59+00:00",
+ "ts": "2026-12-13T00:07:47+00:00",
  "firsat": {
-  "Sports News": {
-   "seviye": "orta",
-   "pay": 0.3712567859250879,
-   "toplam": 129207144,
-   "video": 25,
-   "buyuk": 2,
-   "yeniler": [
-    {
-     "kanal_id": "UCq0_ApcjuX3m_fB-CTr02SA",
-     "kanal": "정금옥",
-     "izl": 17308998
-    },
-    {
-     "kanal_id": "UCxWvhmyON0OEOrcXsc5Z5vA",
-     "kanal": "寫文博說",
-     "izl": 6367916
-    },
-    {
-     "kanal_id": "UC4MswTlFNWCnGBs5pZckxog",
-     "kanal": "Rhett Nicholas Parker",
-     "izl": 5050027
-    },
-    {
-     "kanal_id": "UC6dExvq0DAuNjt5ugkktUaQ",
-     "kanal": "Fullen Zaverl",
-     "izl": 4958642
-    }
-   ],
-   "sorgu": "MLB",
-   "tarih": "2026-12-05T17:13:26+00:00"
-  },
-  "Mechanical Engineering": {
-   "seviye": "doymus",
-   "pay": 0.08177046219686046,
-   "toplam": 21946947,
-   "video": 25,
-   "buyuk": 2,
-   "yeniler": [
-    {
-     "kanal_id": "UCp9FomzQF3XuJ7Z2f8tLR5Q",
-     "kanal": "B2 MC RAFT",
-     "izl": 936891
-    },
-    {
-     "kanal_id": "UCqa6S-0qq1l2acWcPkQcEAA",
-     "kanal": "ORIGINX ",
-     "izl": 216756
-    },
-    {
-     "kanal_id": "UCUIO0_w5IvATzJJ-eJEIngw",
-     "kanal": "Think World",
-     "izl": 181237
-    },
-    {
-     "kanal_id": "UCNS8cnygyiuJkG_gKYUSg2g",
-     "kanal": "The Unseen Archive | Aviation Engineering",
-     "izl": 169482
-    }
-   ],
-   "sorgu": "Aviation Technology",
-   "tarih": "2026-12-05T17:13:26+00:00"
-  },
-  "Football": {
-   "seviye": "doymus",
-   "pay": 0.14611048852323155,
-   "toplam": 139031689,
-   "video": 25,
-   "buyuk": 9,
-   "yeniler": [
-    {
-     "kanal_id": "UCl4alRlgaLA-rl-5J4ZboGQ",
-     "kanal": "Mar",
-     "izl": 16486426
-    },
-    {
-     "kanal_id": "UCEZAbrwK5l1k7AZRdUYrFBg",
-     "kanal": "Sao Bóng Đá",
-     "izl": 3827562
-    }
-   ],
-   "sorgu": "Football Highlights",
-   "tarih": "2026-12-05T17:13:26+00:00"
-  },
   "Industrial Manufacturing": {
    "seviye": "orta",
    "pay": 0.32362984934118183,
@@ -564,89 +481,112 @@
    ],
    "sorgu": "Parenting Humor",
    "tarih": "2026-12-12T01:30:59+00:00"
+  },
+  "Educational Animation": {
+   "seviye": "doymus",
+   "pay": 0.18695180106518003,
+   "toplam": 6823823,
+   "video": 25,
+   "buyuk": 4,
+   "yeniler": [
+    {
+     "kanal_id": "UCUtgu3y0PqQAuvQNADsNszw",
+     "kanal": "Scholvin360",
+     "izl": 530902
+    },
+    {
+     "kanal_id": "UCoyomlMGeT2dQWVveaQ-f5Q",
+     "kanal": "Eeswar Insights",
+     "izl": 195405
+    },
+    {
+     "kanal_id": "UCzVbZO0Vxy7a6RHpG691A_A",
+     "kanal": "Anatomica",
+     "izl": 185698
+    },
+    {
+     "kanal_id": "UCypJQfBRvHLjRr1CifI8L-Q",
+     "kanal": "Gautam's Campus",
+     "izl": 69260
+    }
+   ],
+   "sorgu": "Science Explanations",
+   "tarih": "2026-12-13T00:07:47+00:00"
+  },
+  "General Interest Fact Shorts": {
+   "seviye": "doymus",
+   "pay": 0.1325250924172604,
+   "toplam": 169973660,
+   "video": 25,
+   "buyuk": 3,
+   "yeniler": [
+    {
+     "kanal_id": "UCUaCSdls1K2IYBx-SLMzWTA",
+     "kanal": "Meanwhilefact",
+     "izl": 7252569
+    },
+    {
+     "kanal_id": "UCTbW_SfiOHpvNyrAa-GYgNQ",
+     "kanal": "Zap Facts",
+     "izl": 4614136
+    },
+    {
+     "kanal_id": "UCb2LqGao3_aEOQ9kuMRqIZg",
+     "kanal": "Dharmendra Sir Shorts",
+     "izl": 4104536
+    },
+    {
+     "kanal_id": "UCghljl4Dnu042ZFSUH-zyJw",
+     "kanal": "Earth in Shell",
+     "izl": 3562387
+    }
+   ],
+   "sorgu": "Science Facts",
+   "tarih": "2026-12-13T00:07:47+00:00"
+  },
+  "Educational Facts": {
+   "seviye": "doymus",
+   "pay": 0.13118507644226218,
+   "toplam": 203723432,
+   "video": 25,
+   "buyuk": 10,
+   "yeniler": [
+    {
+     "kanal_id": "UC1PIYruijr5jk5k6uyRZ_Lw",
+     "kanal": "How It Works 3D ",
+     "izl": 16091126
+    },
+    {
+     "kanal_id": "UCrPx1ptP1v1jufvU5LXNbBQ",
+     "kanal": "Timer Yoddha",
+     "izl": 5607016
+    },
+    {
+     "kanal_id": "UCIAJfxxSGtBZ_izj_lBJQ6g",
+     "kanal": "Astravexis",
+     "izl": 5027332
+    }
+   ],
+   "sorgu": "Science",
+   "tarih": "2026-12-13T00:07:47+00:00"
   }
  },
  "ceviri": {
-  "Sports News": "Spor Haberleri",
   "Mechanical Engineering": "Makine Mühendisliği",
   "Engineering": "Mühendislik",
-  "Sports": "Spor",
-  "Industrial Engineering": "Endüstri Mühendisliği",
-  "Celebrity News": "Ünlü Haberleri",
-  "Structural Engineering": "Yapı Mühendisliği",
   "Heavy Machinery": "Ağır Makinalar",
-  "MLB": "",
-  "Philadelphia Phillies": "",
-  "Baseball": "Beyzbol",
-  "Aviation Technology": "Havacılık Teknolojisi",
-  "Machining": "İşleme",
-  "Construction Engineering": "İnşaat Mühendisliği",
   "Physics": "Fizik",
-  "Manufacturing Processes": "Üretim Süreçleri",
   "Pop Culture": "Popüler Kültür",
-  "Entertainment Trivia": "Eğlenceyle ilgili bilgiler",
-  "Luxury Lifestyle": "Lüks Yaşam Tarzı",
-  "Storytelling": "Hikaye Anlatımı",
-  "Construction Technology": "İnşaat Teknolojisi",
-  "Civil Engineering": "İnşaat mühendisliği",
-  "Human Interest Stories": "İnsani İlgi Alan Hikayeler",
-  "Travel": "Seyahat",
-  "Construction & DIY": "İnşaat ve Kendin Yap",
-  "Aviation Drama Storytelling": "Havacılık Draması Hikaye Anlatımı",
-  "Civil Engineering Documentary": "İnşaat Mühendisliği Belgeseli",
-  "DIY": "Kendin Yap",
-  "Animal Rescue Stories": "Hayvan Kurtarma Hikayeleri",
-  "Moral Stories": "Ahlaki Hikayeler",
-  "Road Trips": "Yol Gezileri",
-  "Van Life": "Hayattan",
-  "Accessible Travel": "Erişilebilir Seyahat",
-  "Construction Techniques": "İnşaat Teknikleri",
-  "Tool Hacks": "Araç Hack'leri",
-  "Home Repair": "Ev Onarımı",
-  "Building Techniques": "İnşaat Teknikleri",
-  "Air Travel Conflicts": "Hava Yolculuğu Çatışmaları",
-  "Passenger Stories": "Yolcu Hikayeleri",
-  "Architectural History": "Mimarlık Tarihi",
-  "Infrastructure Analysis": "Altyapı Analizi",
-  "Artificial Intelligence": "Yapay Zeka",
   "Football": "Futbol",
   "Animation": "Animasyon",
-  "Football Puzzle Challenges": "Futbol Bulmaca Mücadeleleri",
-  "Artificial Intelligence Technology Reviews": "Yapay Zeka Teknolojisi İncelemeleri",
   "Comedy": "Komedi",
-  "AI Tools": "Yapay Zeka Araçları",
-  "Future Technology": "Geleceğin Teknolojisi",
-  "Technology News": "Teknoloji Haberleri",
-  "Football (Soccer)": "Futbol (Futbol)",
-  "Football Highlights": "Futbolun Önemli Noktaları",
-  "Football Rankings": "Futbol Sıralaması",
-  "Funny Football Moments": "Komik Futbol Anları",
-  "Parody": "Parodi",
-  "Visual Search Games": "Görsel Arama Oyunları",
-  "Football Trivia": "Futbolla İlgili Bilgiler",
-  "Sports Entertainment": "Spor Eğlencesi",
-  "Software Comparison": "Yazılım Karşılaştırması",
-  "Sports Humor": "Spor Mizahı",
-  "Family Vlogging": "Aile Vlogu",
-  "Parenting": "Ebeveynlik",
-  "Family Comedy": "Aile Komedisi",
-  "Comedy Shorts": "Komedi Kısaları",
-  "Pranks": "Şakalar",
-  "Parenting Moments": "Ebeveynlik Anları",
-  "Child Development": "Çocuk Gelişimi",
   "Parenting Humor": "Ebeveynlik Mizahı",
-  "Baby Humor": "Bebek Mizahı",
-  "Parenting Lifestyle": "Ebeveynlik Yaşam Tarzı",
-  "Family Dynamics": "Aile Dinamikleri",
-  "Relatable Humor": "Bağlanabilir Mizah",
   "Student Life": "Öğrenci Hayatı",
-  "Military Family Life": "Askerlik Aile Hayatı",
   "Cannabis Cultivation Tutorials": "Esrar Yetiştirme Dersleri",
   "Home Decor & Indoor Plant Styling": "Ev Dekorasyonu ve İç Mekan Bitki Şekillendirme",
   "Plant Grafting": "Bitki Aşılama",
   "Plant Propagation": "Bitki Yayılımı",
   "Plant Care": "Bitki Bakımı",
-  "Product Design": "Ürün Tasarımı",
   "Cannabis Grow Guides": "Esrar Yetiştirme Kılavuzları",
   "Seed Germination": "Tohum Çimlenmesi",
   "Interior Design": "İç Tasarım",
@@ -668,10 +608,6 @@
   "Wholesome Content": "",
   "Animal Compilation": "",
   "Influencer Commentary": "",
-  "AI Animation": "Yapay Zeka Animasyonu",
-  "Studio Ghibli Style": "Stüdyo Ghibli Tarzı",
-  "Slice of Life": "Hayat Dilim",
-  "Cozy Cooking": "Rahat Yemek Pişirme",
   "Children's 3D Animal Animation": "",
   "Science Education": "",
   "Roblox Animation Shorts": "",
@@ -679,8 +615,6 @@
   "Historical City Development Documentaries": "",
   "Kids Education": "",
   "3D Animation": "",
-  "Football Player Highlights": "",
-  "Sports Editing": "",
   "Educational Animal Content": "",
   "Human Anatomy": "",
   "Biology": "",
@@ -697,7 +631,6 @@
   "Nursery Rhymes": "",
   "Industrial Manufacturing": "",
   "Manufacturing": "",
-  "Football Entertainment": "",
   "Reaction Commentary": "",
   "Manufacturing & Industrial Processes Documentary": "",
   "Food Processing": "",
@@ -705,11 +638,82 @@
   "Industrial Process": "",
   "Factory Production": "",
   "Pipe Manufacturing": "",
-  "Football Comedy": "",
-  "Memorable Football Moments": "",
   "Viral Trends": "",
   "Factory Tours": "",
   "Industrial Machinery": "",
-  "Product Manufacturing": ""
+  "Product Manufacturing": "",
+  "Educational Animation": "Eğitici Animasyon",
+  "General Interest Fact Shorts": "Genel İlgiyle İlgili Gerçekler Kısalar",
+  "Educational Facts": "Eğitici Gerçekler",
+  "Educational Commentary & Trivia": "Eğitici Yorumlar ve Bilgiler",
+  "Roblox Animations": "Roblox Animasyonları",
+  "Industrial Manufacturing & Repair Tutorials": "Endüstriyel Üretim ve Onarım Eğitimleri",
+  "Tax Preparation & Dance Vlogging": "Vergi Hazırlama ve Dans Vlogu",
+  "Aesthetic POV Shorts": "Estetik POV Şort",
+  "Viral Entertainment": "Viral Eğlence",
+  "3D Animation Tutorials & Showcases": "3D Animasyon Eğitimleri ve Vitrinler",
+  "Educational Commentary & Hypothetical Scenarios": "Eğitimsel Yorumlar ve Varsayımsal Senaryolar",
+  "3D Printing Art & Kinetic Sculpture": "3D Baskı Sanatı ve Kinetik Heykel",
+  "Minecraft Animation": "Minecraft Animasyonu",
+  "3D Printing": "3D Baskı",
+  "Educational Commentary": "Eğitici Yorum",
+  "Industrial Manufacturing Processes": "Endüstriyel Üretim Süreçleri",
+  "Roblox Animation & Gameplay": "Roblox Animasyonu ve Oynanışı",
+  "Educational Entertainment for Kids": "Çocuklar için Eğitici Eğlence",
+  "Manufacturing & DIY Process Tutorials": "Üretim ve Kendin Yap Süreç Eğitimleri",
+  "Women's Wellness & Healthy Aging Vlogging": "Kadınlara Yönelik Sağlıklı Yaşam ve Sağlıklı Yaşlanma Vlogu",
+  "Educational Trivia & Science Commentary": "Eğitsel Bilgiler ve Bilim Yorumları",
+  "Manufacturing & Industrial Processes": "Üretim ve Endüstriyel Süreçler",
+  "Character Animation": "Karakter Animasyonu",
+  "Fan Art": "Hayran Sanatı",
+  "Science Explanations": "Bilim Açıklamaları",
+  "Everyday Objects": "Günlük Nesneler",
+  "Engineering & Technology": "Mühendislik ve Teknoloji",
+  "Science Facts": "Bilim Gerçekleri",
+  "Historical Trivia": "Tarihsel bilgiler",
+  "Curiosities": "merak edilenler",
+  "Science": "Bilim",
+  "History": "Tarih",
+  "Technology": "Teknoloji",
+  "Social Experiments": "Sosyal Deneyler",
+  "Survival Skills": "Hayatta Kalma Becerileri",
+  "Roblox": "",
+  "Metalworking": "Metal işleme",
+  "Factory Processes": "Fabrika Süreçleri",
+  "Tax Advice": "Vergi Danışmanlığı",
+  "Dance Performances": "Dans Gösterileri",
+  "Personal Vlogging": "Kişisel Vlog",
+  "Personal Opinions": "Kişisel Görüşler",
+  "Aesthetic Edits": "Estetik Düzenlemeler",
+  "Extreme Sports": "Ekstrem Sporlar",
+  "Senior Citizens": "Yaşlılar",
+  "Short-form Video": "Kısa Biçimli Video",
+  "Blender 3D": "Karıştırıcı 3D",
+  "Surreal Digital Art": "Gerçeküstü Dijital Sanat",
+  "Survival Guides": "Hayatta Kalma Rehberleri",
+  "Engineering Explanations": "Mühendislik Açıklamaları",
+  "Construction Science": "İnşaat Bilimi",
+  "Kinetic Art": "Kinetik Sanat",
+  "Timelapse Animation": "Hızlandırılmış Animasyon",
+  "3D Design": "3D Tasarım",
+  "3D Printing Projects": "3D Baskı Projeleri",
+  "Science & Engineering Explanations": "Bilim ve Mühendislik Açıklamaları",
+  "Curiosity & Trivia": "Merak ve Diğer Bilgiler",
+  "Technology & Innovation": "Teknoloji ve İnovasyon",
+  "Food Production": "Gıda Üretimi",
+  "Product Assembly & Manufacturing": "Ürün Montajı ve İmalatı",
+  "Sustainable Material Recycling": "Sürdürülebilir Malzeme Geri Dönüşümü",
+  "Roblox Challenges": "Roblox Mücadeleleri",
+  "Science Experiments for Kids": "Çocuklar İçin Bilim Deneyleri",
+  "DIY Kids Crafts": "DIY Çocuk El Sanatları",
+  "Children's Educational Activities": "Çocukların Eğitim Faaliyetleri",
+  "Plastic Manufacturing": "Plastik İmalatı",
+  "Woodworking": "Ağaç işleri",
+  "Industrial Processes": "Endüstriyel Süreçler",
+  "Skincare & Beauty": "Cilt Bakımı ve Güzellik",
+  "Fitness & Exercise": "Fitness ve Egzersiz",
+  "Personal Development": "Kişisel Gelişim",
+  "Industrial Automation": "Endüstriyel Otomasyon",
+  "Production Line Technology": "Üretim Hattı Teknolojisi"
  }
 }
