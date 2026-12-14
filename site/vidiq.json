@@ -1,7 +1,7 @@
 {
  "surum": 1,
- "guncelleme": "2026-12-13T09:34:32+00:00",
- "bakiye": 88,
+ "guncelleme": "2026-12-14T09:34:43+00:00",
+ "bakiye": 8,
  "sifirlanma": "2027-01-12T00:27:18.559803Z",
  "nisler": [
   {
@@ -43,6 +43,48 @@
      "ad": "Factory Atlas Studio",
      "abone": 1820,
      "buyume30": 100
+    }
+   ]
+  },
+  {
+   "nis": "Science Education",
+   "alt": [
+    "Physics",
+    "Biology",
+    "Human Anatomy"
+   ],
+   "kanal_sayisi": 4,
+   "dil": "en",
+   "ilk": "2026-11-21T09:44:45+00:00",
+   "yeni7": 3,
+   "ort_buyume30": 85.1,
+   "ort_izlenme": 179918,
+   "ortak_konu": null,
+   "ortak": false,
+   "ornekler": [
+    {
+     "id": "UCqOQZgRICOKhF8MO0_8nlXA",
+     "ad": "Facto Nerd",
+     "abone": 13100,
+     "buyume30": 213.4
+    },
+    {
+     "id": "UCjft95Nro66m1KpyAdi8xKQ",
+     "ad": "Science Aura",
+     "abone": 3480,
+     "buyume30": 95.51
+    },
+    {
+     "id": "UCmObJoOsoy37-S-xCS39Lnw",
+     "ad": "Susil Explains",
+     "abone": 16300,
+     "buyume30": 18.98
+    },
+    {
+     "id": "UC43oGIRMd-A8adDQ9XvlBRQ",
+     "ad": "Lens Scientific",
+     "abone": 20800,
+     "buyume30": 12.43
     }
    ]
   },
@@ -167,6 +209,72 @@
    ]
   },
   {
+   "nis": "Educational Animation",
+   "alt": [
+    "Science Explanations",
+    "Everyday Objects",
+    "Engineering & Technology"
+   ],
+   "kanal_sayisi": 3,
+   "dil": "en",
+   "ilk": "2026-10-24T09:45:17+00:00",
+   "yeni7": 2,
+   "ort_buyume30": 54.5,
+   "ort_izlenme": 721613,
+   "ortak_konu": null,
+   "ortak": false,
+   "ornekler": [
+    {
+     "id": "UCjFTPUCLQucNHkHSTuGxraw",
+     "ad": "The Why Side",
+     "abone": 88900,
+     "buyume30": 63.42
+    },
+    {
+     "id": "UCgt78WSyUD-WU-Jl0nk-Lhw",
+     "ad": "Blink Animated",
+     "abone": 3200,
+     "buyume30": 59.2
+    },
+    {
+     "id": "UCmj6PDhLSwQgJHCvple8jmA",
+     "ad": "Spark Feeder 3D",
+     "abone": 7230,
+     "buyume30": 40.94
+    }
+   ]
+  },
+  {
+   "nis": "Science Education Shorts",
+   "alt": [
+    "Space Science",
+    "Physics Thought Experiments",
+    "Hypothetical Scenarios"
+   ],
+   "kanal_sayisi": 2,
+   "dil": "en",
+   "ilk": "2026-12-14T09:34:43+00:00",
+   "yeni7": 2,
+   "ort_buyume30": 117.9,
+   "ort_izlenme": 150726,
+   "ortak_konu": null,
+   "ortak": false,
+   "ornekler": [
+    {
+     "id": "UCn_Mvx8N5xz_Q42WH9hdI1g",
+     "ad": "Happens To You",
+     "abone": 6200,
+     "buyume30": 180.54
+    },
+    {
+     "id": "UCyKF3heRkvnc77G9eQQoJDw",
+     "ad": "BroWait",
+     "abone": 2780,
+     "buyume30": 55.31
+    }
+   ]
+  },
+  {
    "nis": "Commentary",
    "alt": [
     "Wholesome Content",
@@ -223,36 +331,6 @@
      "ad": "RiftRanks",
      "abone": 9230,
      "buyume30": 16.1
-    }
-   ]
-  },
-  {
-   "nis": "Educational Animation",
-   "alt": [
-    "Science Explanations",
-    "Everyday Objects",
-    "Engineering & Technology"
-   ],
-   "kanal_sayisi": 2,
-   "dil": "en",
-   "ilk": "2026-10-24T09:45:17+00:00",
-   "yeni7": 1,
-   "ort_buyume30": 52.2,
-   "ort_izlenme": 1049430,
-   "ortak_konu": null,
-   "ortak": false,
-   "ornekler": [
-    {
-     "id": "UCjFTPUCLQucNHkHSTuGxraw",
-     "ad": "The Why Side",
-     "abone": 88900,
-     "buyume30": 63.42
-    },
-    {
-     "id": "UCmj6PDhLSwQgJHCvple8jmA",
-     "ad": "Spark Feeder 3D",
-     "abone": 7230,
-     "buyume30": 40.94
     }
    ]
   },
@@ -335,6 +413,30 @@
    ]
   },
   {
+   "nis": "Science & Psychology Shorts",
+   "alt": [
+    "Psychological Phenomena",
+    "Science Education",
+    "Hypothetical Scenarios"
+   ],
+   "kanal_sayisi": 1,
+   "dil": "en",
+   "ilk": "2026-12-14T09:34:43+00:00",
+   "yeni7": 1,
+   "ort_buyume30": 391.8,
+   "ort_izlenme": 72239,
+   "ortak_konu": null,
+   "ortak": false,
+   "ornekler": [
+    {
+     "id": "UCfzfYcagwx_TdufH2q1sz7g",
+     "ad": "Noxit",
+     "abone": 2390,
+     "buyume30": 391.77
+    }
+   ]
+  },
+  {
    "nis": "Educational Facts",
    "alt": [
     "Science",
@@ -406,6 +508,30 @@
    ]
   },
   {
+   "nis": "Educational Explainer Videos",
+   "alt": [
+    "General Knowledge",
+    "History Facts",
+    "Science & Technology Explained"
+   ],
+   "kanal_sayisi": 1,
+   "dil": "en",
+   "ilk": "2026-12-14T09:34:43+00:00",
+   "yeni7": 1,
+   "ort_buyume30": 276.1,
+   "ort_izlenme": 841818,
+   "ortak_konu": null,
+   "ortak": false,
+   "ornekler": [
+    {
+     "id": "UCqHk5bKmLvnrpBGcJbihxjQ",
+     "ad": "Oughta Know",
+     "abone": 12600,
+     "buyume30": 276.12
+    }
+   ]
+  },
+  {
    "nis": "Cannabis Cultivation Tutorials",
    "alt": [
     "Cannabis Grow Guides",
@@ -426,30 +552,6 @@
      "ad": "Marijuana Seeds Channel",
      "abone": 1740,
      "buyume30": 236.56
-    }
-   ]
-  },
-  {
-   "nis": "Science Education",
-   "alt": [
-    "Human Anatomy",
-    "Physics",
-    "Biology"
-   ],
-   "kanal_sayisi": 1,
-   "dil": "en",
-   "ilk": "2026-11-21T09:44:45+00:00",
-   "yeni7": 0,
-   "ort_buyume30": 213.4,
-   "ort_izlenme": 209031,
-   "ortak_konu": null,
-   "ortak": false,
-   "ornekler": [
-    {
-     "id": "UCqOQZgRICOKhF8MO0_8nlXA",
-     "ad": "Facto Nerd",
-     "abone": 13100,
-     "buyume30": 213.4
     }
    ]
   },
@@ -813,6 +915,30 @@
    ]
   },
   {
+   "nis": "Educational Explainer",
+   "alt": [
+    "Science Facts",
+    "General Knowledge",
+    "Technology Explained"
+   ],
+   "kanal_sayisi": 1,
+   "dil": "en",
+   "ilk": "2026-12-14T09:34:43+00:00",
+   "yeni7": 1,
+   "ort_buyume30": 134.5,
+   "ort_izlenme": 165420,
+   "ortak_konu": null,
+   "ortak": false,
+   "ornekler": [
+    {
+     "id": "UCOvgRQjn1Ot-TwWqmkCBoOg",
+     "ad": "Sw00sh",
+     "abone": 13600,
+     "buyume30": 134.48
+    }
+   ]
+  },
+  {
    "nis": "3D Animation Tutorials & Showcases",
    "alt": [
     "Blender 3D",
@@ -952,102 +1078,6 @@
      "buyume30": 114.44
     }
    ]
-  },
-  {
-   "nis": "Educational Commentary",
-   "alt": [
-    "Science & Engineering Explanations",
-    "Curiosity & Trivia",
-    "Technology & Innovation"
-   ],
-   "kanal_sayisi": 1,
-   "dil": "en",
-   "ilk": "2026-12-12T09:34:35+00:00",
-   "yeni7": 1,
-   "ort_buyume30": 110.3,
-   "ort_izlenme": 336561,
-   "ortak_konu": null,
-   "ortak": false,
-   "ornekler": [
-    {
-     "id": "UCdJTMimKRgh4AFzsYA4ZiJA",
-     "ad": "ZenPOV",
-     "abone": 14700,
-     "buyume30": 110.3
-    }
-   ]
-  },
-  {
-   "nis": "Industrial Manufacturing Processes",
-   "alt": [
-    "Food Production",
-    "Product Assembly & Manufacturing",
-    "Sustainable Material Recycling"
-   ],
-   "kanal_sayisi": 1,
-   "dil": "en",
-   "ilk": "2026-11-22T09:45:14+00:00",
-   "yeni7": 0,
-   "ort_buyume30": 110.0,
-   "ort_izlenme": 314175,
-   "ortak_konu": null,
-   "ortak": false,
-   "ornekler": [
-    {
-     "id": "UC_wBJE89U8RF2sJpnyVVo2Q",
-     "ad": "Viral Process",
-     "abone": 52700,
-     "buyume30": 109.96
-    }
-   ]
-  },
-  {
-   "nis": "Roblox Animation & Gameplay",
-   "alt": [
-    "3D Animation",
-    "Roblox Challenges",
-    "Comedy"
-   ],
-   "kanal_sayisi": 1,
-   "dil": "en",
-   "ilk": "2026-11-21T09:44:45+00:00",
-   "yeni7": 0,
-   "ort_buyume30": 109.6,
-   "ort_izlenme": 283199,
-   "ortak_konu": "3D Animation",
-   "ortak": true,
-   "ornekler": [
-    {
-     "id": "UCPsSd9lajCOaE-IX7jXaQEA",
-     "ad": "ShreeBlox 3D ⭐",
-     "abone": 11800,
-     "buyume30": 109.59
-    }
-   ]
-  },
-  {
-   "nis": "Educational Entertainment for Kids",
-   "alt": [
-    "Science Experiments for Kids",
-    "DIY Kids Crafts",
-    "Children's Educational Activities"
-   ],
-   "kanal_sayisi": 1,
-   "dil": "en",
-   "ilk": "2026-11-18T09:44:37+00:00",
-   "yeni7": 0,
-   "ort_buyume30": 103.9,
-   "ort_izlenme": 1892867,
-   "ortak_konu": null,
-   "ortak": false,
-   "ornekler": [
-    {
-     "id": "UCKSZDAlfKyPqUbIXzbUFf0Q",
-     "ad": "RN PLAY",
-     "abone": 114000,
-     "buyume30": 103.94
-    }
-   ]
   }
  ],
  "kanallar": [
@@ -1115,6 +1145,28 @@
    "kaynak": "LittleColor🎨 kanalına benzer",
    "ilk": "2026-11-18T09:44:37+00:00",
    "son": "2026-11-18T09:44:37+00:00",
+   "ortak": false
+  },
+  {
+   "id": "UCfzfYcagwx_TdufH2q1sz7g",
+   "ad": "Noxit",
+   "handle": null,
+   "abone": 2390,
+   "ort_izlenme": 72239.35555555555,
+   "buyume30": 391.77,
+   "izlenme_buyume30": 428.19,
+   "nis": "Science & Psychology Shorts, Psychological Phenomena, Science Education, Hypothetical Scenarios, Visual Storytelling",
+   "dil": "en",
+   "ulke": "US",
+   "kazanc": null,
+   "acilis": null,
+   "son_video": null,
+   "video_sayisi": null,
+   "tur": "short",
+   "yuzsuz": null,
+   "kaynak": "Curious Q  kanalına benzer",
+   "ilk": "2026-12-14T09:34:43+00:00",
+   "son": "2026-12-14T09:34:43+00:00",
    "ortak": false
   },
   {
@@ -1203,6 +1255,28 @@
    "kaynak": "Bodyology kanalına benzer",
    "ilk": "2026-11-21T09:44:45+00:00",
    "son": "2026-11-21T09:44:45+00:00",
+   "ortak": false
+  },
+  {
+   "id": "UCqHk5bKmLvnrpBGcJbihxjQ",
+   "ad": "Oughta Know",
+   "handle": null,
+   "abone": 12600,
+   "ort_izlenme": 841818.2857142857,
+   "buyume30": 276.12,
+   "izlenme_buyume30": 355.67,
+   "nis": "Educational Explainer Videos, General Knowledge, History Facts, Science & Technology Explained, Life Hacks, Trivia",
+   "dil": "en",
+   "ulke": null,
+   "kazanc": null,
+   "acilis": null,
+   "son_video": null,
+   "video_sayisi": null,
+   "tur": "short",
+   "yuzsuz": null,
+   "kaynak": "Curious Q  kanalına benzer",
+   "ilk": "2026-12-14T09:34:43+00:00",
+   "son": "2026-12-14T09:34:43+00:00",
    "ortak": false
   },
   {
@@ -1335,6 +1409,28 @@
    "kaynak": "The Fluff Index kanalına benzer",
    "ilk": "2026-11-14T09:45:00+00:00",
    "son": "2026-11-14T09:45:00+00:00",
+   "ortak": false
+  },
+  {
+   "id": "UCn_Mvx8N5xz_Q42WH9hdI1g",
+   "ad": "Happens To You",
+   "handle": null,
+   "abone": 6200,
+   "ort_izlenme": 168959.8,
+   "buyume30": 180.54,
+   "izlenme_buyume30": 306.45,
+   "nis": "Science Education Shorts, Space Science, Physics Thought Experiments, Hypothetical Scenarios, Astronomy",
+   "dil": "en",
+   "ulke": null,
+   "kazanc": null,
+   "acilis": null,
+   "son_video": null,
+   "video_sayisi": null,
+   "tur": "short",
+   "yuzsuz": null,
+   "kaynak": "Curious Q  kanalına benzer",
+   "ilk": "2026-12-14T09:34:43+00:00",
+   "son": "2026-12-14T09:34:43+00:00",
    "ortak": false
   },
   {
@@ -1602,6 +1698,28 @@
    "ortak": false
   },
   {
+   "id": "UCOvgRQjn1Ot-TwWqmkCBoOg",
+   "ad": "Sw00sh",
+   "handle": null,
+   "abone": 13600,
+   "ort_izlenme": 165419.96103896105,
+   "buyume30": 134.48,
+   "izlenme_buyume30": 128.52,
+   "nis": "Educational Explainer, Science Facts, General Knowledge, Technology Explained, Geography Facts, Human Biology",
+   "dil": "en",
+   "ulke": null,
+   "kazanc": null,
+   "acilis": null,
+   "son_video": null,
+   "video_sayisi": null,
+   "tur": "short",
+   "yuzsuz": null,
+   "kaynak": "Curious Q  kanalına benzer",
+   "ilk": "2026-12-14T09:34:43+00:00",
+   "son": "2026-12-14T09:34:43+00:00",
+   "ortak": false
+  },
+  {
    "id": "UCWmSGv_vA2yQpVqm1hPyi_A",
    "ad": "AUGEN | 3D ART",
    "handle": null,
@@ -1866,6 +1984,28 @@
    "ortak": false
   },
   {
+   "id": "UClbX9U7AmRKL1tZhohRKYUg",
+   "ad": "Hidden Mechanics",
+   "handle": null,
+   "abone": 4590,
+   "ort_izlenme": 113257.96923076923,
+   "buyume30": 104.91,
+   "izlenme_buyume30": 83.44,
+   "nis": "Engineering & Physics Explainer, Everyday Science, Technology Explained, Physics Concepts, Engineering Principles, Educational Shorts",
+   "dil": "en",
+   "ulke": null,
+   "kazanc": null,
+   "acilis": null,
+   "son_video": null,
+   "video_sayisi": null,
+   "tur": "short",
+   "yuzsuz": null,
+   "kaynak": "Curious Q  kanalına benzer",
+   "ilk": "2026-12-14T09:34:43+00:00",
+   "son": "2026-12-14T09:34:43+00:00",
+   "ortak": false
+  },
+  {
    "id": "UCKSZDAlfKyPqUbIXzbUFf0Q",
    "ad": "RN PLAY",
    "handle": null,
@@ -1976,6 +2116,28 @@
    "ortak": false
   },
   {
+   "id": "UCjft95Nro66m1KpyAdi8xKQ",
+   "ad": "Science Aura",
+   "handle": null,
+   "abone": 3480,
+   "ort_izlenme": 118936.74683544303,
+   "buyume30": 95.51,
+   "izlenme_buyume30": 105.25,
+   "nis": "Science Education, Physics, Space, Biology, Chemistry, Technology",
+   "dil": "en",
+   "ulke": "BD",
+   "kazanc": null,
+   "acilis": null,
+   "son_video": null,
+   "video_sayisi": null,
+   "tur": "short",
+   "yuzsuz": null,
+   "kaynak": "Curious Q  kanalına benzer",
+   "ilk": "2026-12-14T09:34:43+00:00",
+   "son": "2026-12-14T09:34:43+00:00",
+   "ortak": false
+  },
+  {
    "id": "UCzbmAB6rfg4CuAqFjwg7oeQ",
    "ad": "Brain Intelligence",
    "handle": null,
@@ -1995,6 +2157,28 @@
    "kaynak": "Kindly Built kanalına benzer",
    "ilk": "2026-12-13T09:34:32+00:00",
    "son": "2026-12-13T09:34:32+00:00",
+   "ortak": false
+  },
+  {
+   "id": "UCQRm6lmrC8TYFWO2W_UqD7w",
+   "ad": "Main Street Animations",
+   "handle": null,
+   "abone": 10900,
+   "ort_izlenme": 188650.44642857142,
+   "buyume30": 88.91,
+   "izlenme_buyume30": 153.56,
+   "nis": "Animated Explainer & Curiosity Shorts, Science & Trivia, Hypothetical Scenarios, Life Hacks, History",
+   "dil": "en",
+   "ulke": "US",
+   "kazanc": null,
+   "acilis": null,
+   "son_video": null,
+   "video_sayisi": null,
+   "tur": "short",
+   "yuzsuz": true,
+   "kaynak": "Curious Q  kanalına benzer",
+   "ilk": "2026-12-14T09:34:43+00:00",
+   "son": "2026-12-14T09:34:43+00:00",
    "ortak": false
   },
   {
@@ -2196,6 +2380,28 @@
    "ortak": false
   },
   {
+   "id": "UCg6B-bamvXHwRMQcjrYaH4g",
+   "ad": "Five Second What If",
+   "handle": null,
+   "abone": 1380,
+   "ort_izlenme": 75686.7,
+   "buyume30": 72.28,
+   "izlenme_buyume30": 57.66,
+   "nis": "Science & Hypothetical Scenarios Shorts, Physics, Science Education, Thought Experiments, 3D Animation",
+   "dil": "en",
+   "ulke": null,
+   "kazanc": null,
+   "acilis": null,
+   "son_video": null,
+   "video_sayisi": null,
+   "tur": "short",
+   "yuzsuz": null,
+   "kaynak": "Curious Q  kanalına benzer",
+   "ilk": "2026-12-14T09:34:43+00:00",
+   "son": "2026-12-14T09:34:43+00:00",
+   "ortak": false
+  },
+  {
    "id": "UCxfd1eJ-8ylATalPTwq-Mxw",
    "ad": "RUA TALKS",
    "handle": null,
@@ -2259,6 +2465,28 @@
    "kaynak": "LittleColor🎨 kanalına benzer",
    "ilk": "2026-11-18T09:44:37+00:00",
    "son": "2026-11-18T09:44:37+00:00",
+   "ortak": false
+  },
+  {
+   "id": "UCty2rYrUWFgDia-Iu2pMvAQ",
+   "ad": "Lowly Explains",
+   "handle": null,
+   "abone": 3180,
+   "ort_izlenme": 84733.58695652174,
+   "buyume30": 66.49,
+   "izlenme_buyume30": 158.65,
+   "nis": "Scientific Hypothetical Commentary, Space Science, Physics, Astronomy, Educational Explanations",
+   "dil": "en",
+   "ulke": "IN",
+   "kazanc": null,
+   "acilis": null,
+   "son_video": null,
+   "video_sayisi": null,
+   "tur": "short",
+   "yuzsuz": null,
+   "kaynak": "Curious Q  kanalına benzer",
+   "ilk": "2026-12-14T09:34:43+00:00",
+   "son": "2026-12-14T09:34:43+00:00",
    "ortak": false
   },
   {
@@ -2372,6 +2600,28 @@
    "ortak": false
   },
   {
+   "id": "UCwr_IgjA08oz3afYyYYQD0A",
+   "ad": "Δ Delta",
+   "handle": null,
+   "abone": 7440,
+   "ort_izlenme": 109437.07692307692,
+   "buyume30": 61.39,
+   "izlenme_buyume30": 106.66,
+   "nis": "Science & Physics Thought Experiments, Physics, Hypothetical Scenarios, Science Education",
+   "dil": "en",
+   "ulke": "US",
+   "kazanc": null,
+   "acilis": null,
+   "son_video": null,
+   "video_sayisi": null,
+   "tur": "long",
+   "yuzsuz": true,
+   "kaynak": "Curious Q  kanalına benzer",
+   "ilk": "2026-12-14T09:34:43+00:00",
+   "son": "2026-12-14T09:34:43+00:00",
+   "ortak": false
+  },
+  {
    "id": "UCj4zhWD7-v-pSuWSTndXG0g",
    "ad": "Blue Atlas Media",
    "handle": null,
@@ -2391,6 +2641,28 @@
    "kaynak": "InventItAgain kanalına benzer",
    "ilk": "2026-12-12T09:34:35+00:00",
    "son": "2026-12-12T09:34:35+00:00",
+   "ortak": false
+  },
+  {
+   "id": "UCR_nO1w2qlNrgdYTndJUN7g",
+   "ad": "Bolt's Big Questions",
+   "handle": null,
+   "abone": 6100,
+   "ort_izlenme": 70677.95384615385,
+   "buyume30": 60.1,
+   "izlenme_buyume30": 53.7,
+   "nis": "Children's Science & Technology Educational Series, Human Biology, Physics for Kids, Technology Explained, Educational Experiments",
+   "dil": "en",
+   "ulke": "JO",
+   "kazanc": null,
+   "acilis": null,
+   "son_video": null,
+   "video_sayisi": null,
+   "tur": "short",
+   "yuzsuz": null,
+   "kaynak": "Curious Q  kanalına benzer",
+   "ilk": "2026-12-14T09:34:43+00:00",
+   "son": "2026-12-14T09:34:43+00:00",
    "ortak": false
   },
   {
@@ -2435,6 +2707,28 @@
    "kaynak": "MatièraX kanalına benzer",
    "ilk": "2026-11-22T09:45:14+00:00",
    "son": "2026-11-22T09:45:14+00:00",
+   "ortak": false
+  },
+  {
+   "id": "UCgt78WSyUD-WU-Jl0nk-Lhw",
+   "ad": "Blink Animated",
+   "handle": null,
+   "abone": 3200,
+   "ort_izlenme": 65980.14197530864,
+   "buyume30": 59.2,
+   "izlenme_buyume30": 102.19,
+   "nis": "Educational Animation, Science Explainer, Hypothetical Scenarios, General Knowledge",
+   "dil": "en",
+   "ulke": "US",
+   "kazanc": null,
+   "acilis": null,
+   "son_video": null,
+   "video_sayisi": null,
+   "tur": "short",
+   "yuzsuz": null,
+   "kaynak": "Curious Q  kanalına benzer",
+   "ilk": "2026-12-14T09:34:43+00:00",
+   "son": "2026-12-14T09:34:43+00:00",
    "ortak": false
   },
   {
@@ -2589,6 +2883,28 @@
    "kaynak": "LittleColor🎨 kanalına benzer",
    "ilk": "2026-11-18T09:44:37+00:00",
    "son": "2026-11-18T09:44:37+00:00",
+   "ortak": false
+  },
+  {
+   "id": "UCyKF3heRkvnc77G9eQQoJDw",
+   "ad": "BroWait",
+   "handle": null,
+   "abone": 2780,
+   "ort_izlenme": 132491.5625,
+   "buyume30": 55.31,
+   "izlenme_buyume30": 63.95,
+   "nis": "Science Education Shorts, Human Biology, Everyday Mechanics, Survival Scenarios, Science Myths, Natural Phenomena",
+   "dil": "en",
+   "ulke": "IN",
+   "kazanc": null,
+   "acilis": null,
+   "son_video": null,
+   "video_sayisi": null,
+   "tur": "short",
+   "yuzsuz": null,
+   "kaynak": "Curious Q  kanalına benzer",
+   "ilk": "2026-12-14T09:34:43+00:00",
+   "son": "2026-12-14T09:34:43+00:00",
    "ortak": false
   },
   {
@@ -2790,25 +3106,25 @@
    "ortak": false
   },
   {
-   "id": "UC0wHHfrnIXvWcdnthU-x6Vw",
-   "ad": "Ilnar.ai.v",
+   "id": "UCMwMz4goKKQa_WSGWvvFJ9A",
+   "ad": "WHAT IF? | 3D SIMULATIONS",
    "handle": null,
-   "abone": 71800,
-   "ort_izlenme": 635375.052173913,
-   "buyume30": 44.76,
-   "izlenme_buyume30": 80.69,
-   "nis": "Science & Engineering Education, Inventions, Engineering, Technology Explained, Physics",
+   "abone": 3870,
+   "ort_izlenme": 77109.54545454546,
+   "buyume30": 45.49,
+   "izlenme_buyume30": 74.65,
+   "nis": "Science & Hypothetical Scenarios, Space Exploration, Physics, Astronomy, 3D Animation",
    "dil": "en",
-   "ulke": "US",
+   "ulke": null,
    "kazanc": null,
    "acilis": null,
    "son_video": null,
    "video_sayisi": null,
    "tur": "short",
-   "yuzsuz": false,
-   "kaynak": "InventItAgain kanalına benzer",
-   "ilk": "2026-12-12T09:34:35+00:00",
-   "son": "2026-12-12T09:34:35+00:00",
+   "yuzsuz": null,
+   "kaynak": "Curious Q  kanalına benzer",
+   "ilk": "2026-12-14T09:34:43+00:00",
+   "son": "2026-12-14T09:34:43+00:00",
    "ortak": false
   },
   {
@@ -3098,6 +3414,28 @@
    "ortak": false
   },
   {
+   "id": "UC0wHHfrnIXvWcdnthU-x6Vw",
+   "ad": "Ilnar.ai.v",
+   "handle": null,
+   "abone": 72700,
+   "ort_izlenme": 636662.7264957265,
+   "buyume30": 35.89,
+   "izlenme_buyume30": 69.93,
+   "nis": "Science & Engineering Education, Inventions, Engineering, Technology Explained, Physics",
+   "dil": "en",
+   "ulke": "US",
+   "kazanc": null,
+   "acilis": null,
+   "son_video": null,
+   "video_sayisi": null,
+   "tur": "short",
+   "yuzsuz": false,
+   "kaynak": "InventItAgain kanalına benzer",
+   "ilk": "2026-12-12T09:34:35+00:00",
+   "son": "2026-12-14T09:34:43+00:00",
+   "ortak": false
+  },
+  {
    "id": "UC1yop3ajKJ_CiifRyv01gCg",
    "ad": "Peper rec",
    "handle": null,
@@ -3161,6 +3499,28 @@
    "kaynak": "Bodyology kanalına benzer",
    "ilk": "2026-11-21T09:44:45+00:00",
    "son": "2026-11-21T09:44:45+00:00",
+   "ortak": false
+  },
+  {
+   "id": "UCX82WWFd6YNZBtT_-iT0MiQ",
+   "ad": "Glythify",
+   "handle": null,
+   "abone": 14400,
+   "ort_izlenme": 129463.29268292683,
+   "buyume30": 32.11,
+   "izlenme_buyume30": 92.62,
+   "nis": "Science and Engineering Education, Mathematics Education, Physics and Mechanics Explained, General Science Explanations",
+   "dil": "en",
+   "ulke": "US",
+   "kazanc": null,
+   "acilis": null,
+   "son_video": null,
+   "video_sayisi": null,
+   "tur": "short",
+   "yuzsuz": true,
+   "kaynak": "Curious Q  kanalına benzer",
+   "ilk": "2026-12-14T09:34:43+00:00",
+   "son": "2026-12-14T09:34:43+00:00",
    "ortak": false
   },
   {
@@ -3340,6 +3700,28 @@
    "ortak": false
   },
   {
+   "id": "UChUtW0RbpgImwFng-cDoIiw",
+   "ad": "ClearTier",
+   "handle": null,
+   "abone": 14500,
+   "ort_izlenme": 107443.34210526316,
+   "buyume30": 28.32,
+   "izlenme_buyume30": 81.65,
+   "nis": "Science Education Animated Shorts, Hypothetical Science Scenarios, Physics, Earth Science, Natural Disasters, Thought Experiments",
+   "dil": "en",
+   "ulke": null,
+   "kazanc": null,
+   "acilis": null,
+   "son_video": null,
+   "video_sayisi": null,
+   "tur": "short",
+   "yuzsuz": null,
+   "kaynak": "Curious Q  kanalına benzer",
+   "ilk": "2026-12-14T09:34:43+00:00",
+   "son": "2026-12-14T09:34:43+00:00",
+   "ortak": false
+  },
+  {
    "id": "UC0Is-VTfIxxnQ3u1RxVFCYw",
    "ad": "Exposr Scan",
    "handle": null,
@@ -3472,6 +3854,28 @@
    "ortak": false
   },
   {
+   "id": "UC00SzOyVmrgzUvIxOGUJaRg",
+   "ad": "Algo Facts",
+   "handle": null,
+   "abone": 1260,
+   "ort_izlenme": 96563,
+   "buyume30": 26,
+   "izlenme_buyume30": 14.06,
+   "nis": "Science & Education, Human Biology, General Facts, Hypothetical Scenarios",
+   "dil": "en",
+   "ulke": "US",
+   "kazanc": null,
+   "acilis": null,
+   "son_video": null,
+   "video_sayisi": null,
+   "tur": "short",
+   "yuzsuz": true,
+   "kaynak": "Curious Q  kanalına benzer",
+   "ilk": "2026-12-14T09:34:43+00:00",
+   "son": "2026-12-14T09:34:43+00:00",
+   "ortak": false
+  },
+  {
    "id": "UCooeHzIYUtWgMvwcwm0VNHw",
    "ad": "dafaq",
    "handle": null,
@@ -3491,6 +3895,28 @@
    "kaynak": "Kindly Built kanalına benzer",
    "ilk": "2026-12-13T09:34:32+00:00",
    "son": "2026-12-13T09:34:32+00:00",
+   "ortak": false
+  },
+  {
+   "id": "UC1lfPTL-8NdK0a3EI-OGgdA",
+   "ad": "What If Makes",
+   "handle": null,
+   "abone": 3770,
+   "ort_izlenme": 78625.96666666666,
+   "buyume30": 22.01,
+   "izlenme_buyume30": 33.52,
+   "nis": "Science Animation Shorts, Physics Thought Experiments, Educational Humor, Hypothetical Scenarios",
+   "dil": "en",
+   "ulke": null,
+   "kazanc": null,
+   "acilis": null,
+   "son_video": null,
+   "video_sayisi": null,
+   "tur": "short",
+   "yuzsuz": null,
+   "kaynak": "Curious Q  kanalına benzer",
+   "ilk": "2026-12-14T09:34:43+00:00",
+   "son": "2026-12-14T09:34:43+00:00",
    "ortak": false
   },
   {
@@ -3538,6 +3964,28 @@
    "ortak": false
   },
   {
+   "id": "UCmObJoOsoy37-S-xCS39Lnw",
+   "ad": "Susil Explains",
+   "handle": null,
+   "abone": 16300,
+   "ort_izlenme": 195778.95833333334,
+   "buyume30": 18.98,
+   "izlenme_buyume30": 216.83,
+   "nis": "Science Education, Physics & Engineering Explained, Everyday Science & Phenomena",
+   "dil": "en",
+   "ulke": "IN",
+   "kazanc": null,
+   "acilis": null,
+   "son_video": null,
+   "video_sayisi": null,
+   "tur": "short",
+   "yuzsuz": null,
+   "kaynak": "Curious Q  kanalına benzer",
+   "ilk": "2026-12-14T09:34:43+00:00",
+   "son": "2026-12-14T09:34:43+00:00",
+   "ortak": false
+  },
+  {
    "id": "UCSoqp5E741gzaehnp80PBag",
    "ad": "Kifleng",
    "handle": null,
@@ -3557,6 +4005,50 @@
    "kaynak": "InventItAgain kanalına benzer",
    "ilk": "2026-12-12T09:34:35+00:00",
    "son": "2026-12-12T09:34:35+00:00",
+   "ortak": false
+  },
+  {
+   "id": "UCz2eR2pts7QATVAfz3CRE0A",
+   "ad": "Elsewhere Lab",
+   "handle": null,
+   "abone": 6220,
+   "ort_izlenme": 71722.33552631579,
+   "buyume30": 18.03,
+   "izlenme_buyume30": 48.8,
+   "nis": "Science Explanation Videos, Physics, Technology Explained, Engineering, Scientific Phenomena",
+   "dil": "en",
+   "ulke": null,
+   "kazanc": null,
+   "acilis": null,
+   "son_video": null,
+   "video_sayisi": null,
+   "tur": "short",
+   "yuzsuz": null,
+   "kaynak": "Curious Q  kanalına benzer",
+   "ilk": "2026-12-14T09:34:43+00:00",
+   "son": "2026-12-14T09:34:43+00:00",
+   "ortak": false
+  },
+  {
+   "id": "UCMM5uKqfyuWIBgy809u0BDw",
+   "ad": "Mr Decode",
+   "handle": null,
+   "abone": 118000,
+   "ort_izlenme": 341877.66,
+   "buyume30": 18,
+   "izlenme_buyume30": 10.47,
+   "nis": "Engineering & Science Explainer, Engineering Explained, Science Facts, Oceanography, Astronomy, Human Biology",
+   "dil": "en",
+   "ulke": "IN",
+   "kazanc": null,
+   "acilis": null,
+   "son_video": null,
+   "video_sayisi": null,
+   "tur": "short",
+   "yuzsuz": null,
+   "kaynak": "Curious Q  kanalına benzer",
+   "ilk": "2026-12-14T09:34:43+00:00",
+   "son": "2026-12-14T09:34:43+00:00",
    "ortak": false
   },
   {
@@ -3758,6 +4250,50 @@
    "ortak": false
   },
   {
+   "id": "UC43oGIRMd-A8adDQ9XvlBRQ",
+   "ad": "Lens Scientific",
+   "handle": null,
+   "abone": 20800,
+   "ort_izlenme": 195926.05095541402,
+   "buyume30": 12.43,
+   "izlenme_buyume30": 16.14,
+   "nis": "Science Education, Astronomy, Physics, Astrophysics, Scientific Visualization",
+   "dil": "en",
+   "ulke": null,
+   "kazanc": null,
+   "acilis": null,
+   "son_video": null,
+   "video_sayisi": null,
+   "tur": "short",
+   "yuzsuz": null,
+   "kaynak": "Curious Q  kanalına benzer",
+   "ilk": "2026-12-14T09:34:43+00:00",
+   "son": "2026-12-14T09:34:43+00:00",
+   "ortak": false
+  },
+  {
+   "id": "UCUk37degVoKp9PVHqWqkGbg",
+   "ad": "Scinario studios",
+   "handle": null,
+   "abone": 1660,
+   "ort_izlenme": 55394.82352941176,
+   "buyume30": 12.16,
+   "izlenme_buyume30": 19.98,
+   "nis": "Science & Technology Explainer, 3D Animation, Space & Astronomy, Physics & Engineering, Technology History, Educational Commentary",
+   "dil": "en",
+   "ulke": "IN",
+   "kazanc": null,
+   "acilis": null,
+   "son_video": null,
+   "video_sayisi": null,
+   "tur": "short",
+   "yuzsuz": null,
+   "kaynak": "Curious Q  kanalına benzer",
+   "ilk": "2026-12-14T09:34:43+00:00",
+   "son": "2026-12-14T09:34:43+00:00",
+   "ortak": false
+  },
+  {
    "id": "UCWposIAGHtUgYGr7cTgX3vg",
    "ad": "Map Extra",
    "handle": null,
@@ -3866,6 +4402,14 @@
    "ad": "Kindly Built",
    "gelen": 50,
    "alinan": 23
+  },
+  {
+   "tarih": "2026-12-14T09:34:43+00:00",
+   "tip": "benzer",
+   "hedef": "UCnCuxDmxZ3RC8a98SUu9FyA",
+   "ad": "Curious Q ",
+   "gelen": 50,
+   "alinan": 24
   }
  ]
 }
