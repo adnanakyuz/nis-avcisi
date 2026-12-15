@@ -1,7 +1,32 @@
 {
  "surum": 1,
- "ts": "2026-12-13T23:47:53+00:00",
+ "ts": "2026-12-15T05:07:12+00:00",
  "videolar": [
+  {
+   "id": "4zLQg-7jwzU",
+   "baslik": "Why were they fishing for an airplane?",
+   "kanal": "InventItAgain",
+   "kanal_id": "UC4LqAwCbO6bKlCTDPwSk4Hw",
+   "ulke": "US",
+   "dil": "en",
+   "izlenme": 3514416,
+   "abone": 4920,
+   "video_sayisi": 15,
+   "kanal_izlenme": 23882617,
+   "yayin_ts": "2026-12-13T17:49:51Z",
+   "sure": 60,
+   "etiketler": [],
+   "kaynak": "Bilim & Teknoloji",
+   "puan": 18.012169217844377,
+   "kapak": "https://i.ytimg.com/vi/4zLQg-7jwzU/mqdefault.jpg",
+   "kanal_yasi": 22,
+   "yt_konular": [
+    "entertainment",
+    "video game culture",
+    "film",
+    "lifestyle"
+   ]
+  },
   {
    "id": "D2DBQju4uuQ",
    "baslik": "Why Every Bullet in the P90 Points Sideways",
@@ -9,10 +34,10 @@
    "kanal_id": "UCq2vK7xNIneszJ9yXDzs_fw",
    "ulke": "HU",
    "dil": "en",
-   "izlenme": 12453781,
-   "abone": 9360,
-   "video_sayisi": 8,
-   "kanal_izlenme": 12499583,
+   "izlenme": 13022123,
+   "abone": 9810,
+   "video_sayisi": 9,
+   "kanal_izlenme": 13096643,
    "yayin_ts": "2026-12-05T01:54:34Z",
    "sure": 80,
    "etiketler": [
@@ -22,12 +47,12 @@
     "shorts"
    ],
    "kaynak": "Bilim & Teknoloji",
-   "puan": 18.02897689211962,
+   "puan": 17.931835016282974,
    "kapak": "https://i.ytimg.com/vi/D2DBQju4uuQ/mqdefault.jpg",
-   "kanal_yasi": 8,
+   "kanal_yasi": 10,
    "yt_konular": [
-    "lifestyle",
-    "knowledge"
+    "knowledge",
+    "lifestyle"
    ]
   },
   {
@@ -37,10 +62,10 @@
    "kanal_id": "UCHh6F7FIHMIDaEfzHD4wyQQ",
    "ulke": "",
    "dil": "en",
-   "izlenme": 7121438,
-   "abone": 7390,
+   "izlenme": 7235229,
+   "abone": 7460,
    "video_sayisi": 5,
-   "kanal_izlenme": 7585315,
+   "kanal_izlenme": 7680938,
    "yayin_ts": "2026-12-04T21:00:03Z",
    "sure": 166,
    "etiketler": [
@@ -56,15 +81,15 @@
     "animation"
    ],
    "kaynak": "Eğitim",
-   "puan": 17.75312038085463,
+   "puan": 17.713359187377204,
    "kapak": "https://i.ytimg.com/vi/6w3qynZS2WE/mqdefault.jpg",
-   "kanal_yasi": 62,
+   "kanal_yasi": 63,
    "yt_konular": [
+    "entertainment",
     "film",
     "video game culture",
     "pet",
-    "lifestyle",
-    "entertainment"
+    "lifestyle"
    ]
   },
   {
@@ -74,10 +99,10 @@
    "kanal_id": "UCnCuxDmxZ3RC8a98SUu9FyA",
    "ulke": "",
    "dil": "en-US",
-   "izlenme": 6052433,
-   "abone": 4740,
+   "izlenme": 9213354,
+   "abone": 5910,
    "video_sayisi": 32,
-   "kanal_izlenme": 8643501,
+   "kanal_izlenme": 12027042,
    "yayin_ts": "2026-12-11T14:36:29Z",
    "sure": 64,
    "etiketler": [
@@ -98,13 +123,37 @@
     "35 feet rule"
    ],
    "kaynak": "Bilim & Teknoloji",
-   "puan": 16.98672282831839,
+   "puan": 17.28879463253124,
    "kapak": "https://i.ytimg.com/vi/uVemJaRgVn4/mqdefault.jpg",
-   "kanal_yasi": 103,
+   "kanal_yasi": 104,
+   "yt_konular": [
+    "film",
+    "knowledge",
+    "entertainment"
+   ]
+  },
+  {
+   "id": "EhfWta2tcP0",
+   "baslik": "Dad vs. Teacup Ride: The Aftermath! 🎢🤢 (Wait for the stumble 😂)",
+   "kanal": "American History Vault ",
+   "kanal_id": "UC2C19ZmkR5S5_0vhNrf6URw",
+   "ulke": "US",
+   "dil": "en",
+   "izlenme": 5445615,
+   "abone": 9160,
+   "video_sayisi": 11,
+   "kanal_izlenme": 14412869,
+   "yayin_ts": "2026-12-10T15:13:41Z",
+   "sure": 16,
+   "etiketler": [],
+   "kaynak": "Eğitim",
+   "puan": 17.198500251082915,
+   "kapak": "https://i.ytimg.com/vi/EhfWta2tcP0/mqdefault.jpg",
+   "kanal_yasi": 152,
    "yt_konular": [
     "entertainment",
-    "knowledge",
-    "film"
+    "lifestyle",
+    "pet"
    ]
   },
   {
@@ -114,73 +163,60 @@
    "kanal_id": "UCqW95xAEy9nb7dy3M5JL3vg",
    "ulke": "US",
    "dil": "en",
-   "izlenme": 7482168,
-   "abone": 49500,
-   "video_sayisi": 22,
-   "kanal_izlenme": 50767287,
+   "izlenme": 7778478,
+   "abone": 50700,
+   "video_sayisi": 23,
+   "kanal_izlenme": 52402307,
    "yayin_ts": "2026-12-02T22:08:26Z",
    "sure": 63,
    "etiketler": [],
    "kaynak": "Eğitim",
-   "puan": 16.46625953648422,
+   "puan": 16.418500091443725,
    "kapak": "https://i.ytimg.com/vi/49l2lRJ4Tk8/mqdefault.jpg",
-   "kanal_yasi": 46,
+   "kanal_yasi": 48,
    "yt_konular": [
+    "entertainment",
     "video game culture",
     "knowledge",
     "lifestyle",
-    "entertainment",
     "film"
    ]
   },
   {
-   "id": "dYtf1LvV4Zw",
-   "baslik": "Not Mariana Bay Sands",
-   "kanal": "Timmy",
-   "kanal_id": "UCqW95xAEy9nb7dy3M5JL3vg",
-   "ulke": "US",
+   "id": "Yzz1UtLqrHI",
+   "baslik": "Sliced-Off Fingertip: Does It Grow Back?",
+   "kanal": "Grumpy Organs",
+   "kanal_id": "UC6wwhi02JbtkzZ33j2gbb0A",
+   "ulke": "DE",
    "dil": "en",
-   "izlenme": 7466955,
-   "abone": 49500,
-   "video_sayisi": 22,
-   "kanal_izlenme": 50767287,
-   "yayin_ts": "2026-11-30T22:09:05Z",
-   "sure": 73,
-   "etiketler": [],
+   "izlenme": 4988796,
+   "abone": 9570,
+   "video_sayisi": 31,
+   "kanal_izlenme": 18761787,
+   "yayin_ts": "2026-12-05T17:32:57Z",
+   "sure": 80,
+   "etiketler": [
+    "body animation",
+    "cut finger kitchen knife",
+    "does a fingertip grow back",
+    "fingerprint ridges",
+    "fingertip amputation",
+    "fingertip cut off",
+    "fingertip injury healing",
+    "grumpy organs",
+    "health",
+    "human body",
+    "sliced fingertip"
+   ],
    "kaynak": "Eğitim",
-   "puan": 16.391941138349907,
-   "kapak": "https://i.ytimg.com/vi/dYtf1LvV4Zw/mqdefault.jpg",
-   "kanal_yasi": 46,
-   "yt_konular": [
-    "video game culture",
-    "knowledge",
-    "lifestyle",
-    "entertainment",
-    "film"
-   ]
-  },
-  {
-   "id": "vh4lG9qOzmQ",
-   "baslik": "Malampuzha: 2,000 Feet Upar Phansa. Army Ne Kaise Nikala?",
-   "kanal": "Moment Zero",
-   "kanal_id": "UCEE_-VHheSNxjas0KniHZgQ",
-   "ulke": "",
-   "dil": "hi",
-   "izlenme": 15618822,
-   "abone": 29800,
-   "video_sayisi": 37,
-   "kanal_izlenme": 32979357,
-   "yayin_ts": "2026-12-04T13:10:04Z",
-   "sure": 75,
-   "etiketler": [],
-   "kaynak": "Eğitim",
-   "puan": 16.038011118331173,
-   "kapak": "https://i.ytimg.com/vi/vh4lG9qOzmQ/mqdefault.jpg",
-   "kanal_yasi": 38,
+   "puan": 16.305170411089215,
+   "kapak": "https://i.ytimg.com/vi/Yzz1UtLqrHI/mqdefault.jpg",
+   "kanal_yasi": 49,
    "yt_konular": [
     "entertainment",
-    "lifestyle",
-    "film"
+    "film",
+    "health",
+    "lifestyle"
    ]
   },
   {
@@ -190,10 +226,10 @@
    "kanal_id": "UCs3fVekmZhQ9_yPhm7dLONQ",
    "ulke": "BD",
    "dil": "bn",
-   "izlenme": 3124379,
-   "abone": 15500,
-   "video_sayisi": 13,
-   "kanal_izlenme": 18745429,
+   "izlenme": 5173904,
+   "abone": 19800,
+   "video_sayisi": 14,
+   "kanal_izlenme": 23263756,
    "yayin_ts": "2026-12-11T01:00:28Z",
    "sure": 72,
    "etiketler": [
@@ -214,51 +250,89 @@
     "mythbusting"
    ],
    "kaynak": "Bilim & Teknoloji",
-   "puan": 15.904813182299808,
+   "puan": 16.196207795161136,
    "kapak": "https://i.ytimg.com/vi/ksurkvZjH3M/mqdefault.jpg",
-   "kanal_yasi": 27,
+   "kanal_yasi": 28,
    "yt_konular": [
-    "entertainment",
+    "knowledge",
+    "entertainment"
+   ]
+  },
+  {
+   "id": "vh4lG9qOzmQ",
+   "baslik": "Malampuzha: 2,000 Feet Upar Phansa. Army Ne Kaise Nikala?",
+   "kanal": "Moment Zero",
+   "kanal_id": "UCEE_-VHheSNxjas0KniHZgQ",
+   "ulke": "",
+   "dil": "hi",
+   "izlenme": 16032679,
+   "abone": 30600,
+   "video_sayisi": 37,
+   "kanal_izlenme": 33712752,
+   "yayin_ts": "2026-12-04T13:10:04Z",
+   "sure": 75,
+   "etiketler": [],
+   "kaynak": "Eğitim",
+   "puan": 16.005031887418667,
+   "kapak": "https://i.ytimg.com/vi/vh4lG9qOzmQ/mqdefault.jpg",
+   "kanal_yasi": 39,
+   "yt_konular": [
+    "film",
+    "lifestyle",
+    "entertainment"
+   ]
+  },
+  {
+   "id": "YXnGngZDg18",
+   "baslik": "Math Functions You Can Hear 🎧 Wait for 6/6 | Sound Factory",
+   "kanal": "Sound Factory",
+   "kanal_id": "UCynXmC14QKqaIrxcpMJRVaA",
+   "ulke": "JP",
+   "dil": "en",
+   "izlenme": 3266806,
+   "abone": 70900,
+   "video_sayisi": 21,
+   "kanal_izlenme": 18016911,
+   "yayin_ts": "2026-12-12T11:37:32Z",
+   "sure": 39,
+   "etiketler": [
+    "edm",
+    "hardstyle",
+    "math",
+    "mathmusic",
+    "shorts"
+   ],
+   "kaynak": "Bilim & Teknoloji",
+   "puan": 15.555417319476227,
+   "kapak": "https://i.ytimg.com/vi/YXnGngZDg18/mqdefault.jpg",
+   "kanal_yasi": 8,
+   "yt_konular": [
+    "electronic music",
+    "music",
     "knowledge"
    ]
   },
   {
-   "id": "hse-ccoZ27Q",
-   "baslik": "চেয়ার দিয়ে হেলিকপ্টার বানানো কি সম্ভব? 😂🚁 A Simple Science Experiment #shorts",
-   "kanal": "তাহলে কি I TAHOLE Ki?",
-   "kanal_id": "UCs3fVekmZhQ9_yPhm7dLONQ",
-   "ulke": "BD",
-   "dil": "bn",
-   "izlenme": 3914309,
-   "abone": 15500,
-   "video_sayisi": 13,
-   "kanal_izlenme": 18745429,
-   "yayin_ts": "2026-12-07T13:00:21Z",
-   "sure": 64,
-   "etiketler": [
-    "new",
-    "viral",
-    "viralvideo",
-    "viralshort",
-    "tech",
-    "news",
-    "history",
-    "science",
-    "kivabe",
-    "how",
-    "bangla",
-    "bangla explainer",
-    "recent",
-    "হেলিকপ্টার",
-    "উড়ন্ত চেয়ার"
-   ],
+   "id": "fo7SD9rGSzg",
+   "baslik": "Bathroom Waterproofing के बाद भी Bedroom की Wall में सीलन क्यों आती है? 😱 #shorts #shortsfeed",
+   "kanal": "FACT TECTIX",
+   "kanal_id": "UCd3DTp-lUyS4YLcBjBdIr2w",
+   "ulke": "IN",
+   "dil": "hi",
+   "izlenme": 2222561,
+   "abone": 10000,
+   "video_sayisi": 4,
+   "kanal_izlenme": 1867776,
+   "yayin_ts": "2026-12-11T14:00:33Z",
+   "sure": 141,
+   "etiketler": [],
    "kaynak": "Bilim & Teknoloji",
-   "puan": 15.809103623227369,
-   "kapak": "https://i.ytimg.com/vi/hse-ccoZ27Q/mqdefault.jpg",
-   "kanal_yasi": 27,
+   "puan": 15.355535129844412,
+   "kapak": "https://i.ytimg.com/vi/fo7SD9rGSzg/mqdefault.jpg",
+   "kanal_yasi": 4,
    "yt_konular": [
-    "entertainment",
-    "knowledge"
+    "technology",
+    "lifestyle"
    ]
   },
   {
@@ -268,10 +342,10 @@
    "kanal_id": "UCD0bB1ttXWz05WbJmO9SVEw",
    "ulke": "",
    "dil": "hi",
-   "izlenme": 895992,
-   "abone": 452,
+   "izlenme": 1061916,
+   "abone": 564,
    "video_sayisi": 7,
-   "kanal_izlenme": 763605,
+   "kanal_izlenme": 1020154,
    "yayin_ts": "2026-12-09T14:41:36Z",
    "sure": 69,
    "etiketler": [
@@ -292,9 +366,96 @@
     "physics explained"
    ],
    "kaynak": "Mühendislik",
-   "puan": 15.267142276979788,
+   "puan": 15.348769257563736,
    "kapak": "https://i.ytimg.com/vi/YKCjICwghhg/mqdefault.jpg",
-   "kanal_yasi": 87,
+   "kanal_yasi": 88,
+   "yt_konular": [
+    "film",
+    "knowledge",
+    "entertainment"
+   ]
+  },
+  {
+   "id": "AkuMLP3b5LU",
+   "baslik": "What's Really Inside a Blood Blister? 🩸",
+   "kanal": "Explainer Dood",
+   "kanal_id": "UCGPRyJvMLJ-ge3iA_jQGlQA",
+   "ulke": "IN",
+   "dil": "en-US",
+   "izlenme": 5168994,
+   "abone": 4720,
+   "video_sayisi": 28,
+   "kanal_izlenme": 5323578,
+   "yayin_ts": "2026-12-06T04:43:18Z",
+   "sure": 59,
+   "etiketler": [],
+   "kaynak": "Eğitim",
+   "puan": 15.295208214610112,
+   "kapak": "https://i.ytimg.com/vi/AkuMLP3b5LU/mqdefault.jpg",
+   "kanal_yasi": 77,
+   "yt_konular": [
+    "lifestyle",
+    "health",
+    "knowledge"
+   ]
+  },
+  {
+   "id": "C1sGYMeRMuc",
+   "baslik": "120 Meter Lambi Cave Mein Diver Gayab Kaise Hua?",
+   "kanal": "    OBSCURA",
+   "kanal_id": "UC9EAjGXbjnyIwHLvf0KT_hQ",
+   "ulke": "IN",
+   "dil": "en",
+   "izlenme": 5462706,
+   "abone": 8740,
+   "video_sayisi": 14,
+   "kanal_izlenme": 8353564,
+   "yayin_ts": "2026-12-03T14:27:42Z",
+   "sure": 179,
+   "etiketler": [
+    "cave diving",
+    "cave diving story in hindi",
+    "josh bratchley",
+    "mill pond cave rescue",
+    "edd sorenson",
+    "underwater cave rescue",
+    "real survival story hindi",
+    "thailand cave rescue diver",
+    "scary cave diving story",
+    "true story hindi documentary",
+    "cave diving gone wrong",
+    "28 hours trapped in cave",
+    "hinglish documentary",
+    "shorts documentary"
+   ],
+   "kaynak": "Eğitim",
+   "puan": 15.180706412853205,
+   "kapak": "https://i.ytimg.com/vi/C1sGYMeRMuc/mqdefault.jpg",
+   "kanal_yasi": 257,
+   "yt_konular": [
+    "film",
+    "knowledge",
+    "entertainment"
+   ]
+  },
+  {
+   "id": "XlLIbHChumM",
+   "baslik": "E se um buraco negro aparecesse no seu bolso? 🕳️",
+   "kanal": "Luz Antiga",
+   "kanal_id": "UCs5l6LwAxpvTmGKJZABDWDA",
+   "ulke": "BR",
+   "dil": "pt-BR",
+   "izlenme": 3168293,
+   "abone": 5920,
+   "video_sayisi": 29,
+   "kanal_izlenme": 3764936,
+   "yayin_ts": "2026-12-09T21:00:08Z",
+   "sure": 51,
+   "etiketler": [],
+   "kaynak": "Bilim & Teknoloji",
+   "puan": 15.082399024162136,
+   "kapak": "https://i.ytimg.com/vi/XlLIbHChumM/mqdefault.jpg",
+   "kanal_yasi": 21,
    "yt_konular": [
     "entertainment",
     "knowledge",
@@ -308,10 +469,10 @@
    "kanal_id": "UCKisxU5bsB4cBDvFhnK4EcA",
    "ulke": "ID",
    "dil": "id",
-   "izlenme": 4090289,
-   "abone": 26500,
-   "video_sayisi": 25,
-   "kanal_izlenme": 26196199,
+   "izlenme": 4249519,
+   "abone": 26800,
+   "video_sayisi": 27,
+   "kanal_izlenme": 26590298,
    "yayin_ts": "2026-12-09T04:00:27Z",
    "sure": 165,
    "etiketler": [
@@ -331,42 +492,13 @@
     "tumbuh paham bersama"
    ],
    "kaynak": "Eğitim",
-   "puan": 15.211270329342621,
+   "puan": 15.078860994994105,
    "kapak": "https://i.ytimg.com/vi/JMwswqAQ3oc/mqdefault.jpg",
-   "kanal_yasi": 48,
+   "kanal_yasi": 49,
    "yt_konular": [
     "entertainment",
     "film",
     "lifestyle"
-   ]
-  },
-  {
-   "id": "ri2QcAX90Hk",
-   "baslik": "Oh No, Smoke?! 😱🔥 What To Do If You Hear a Fire Alarm! #shorts",
-   "kanal": "Wonder Kidderz",
-   "kanal_id": "UCD7bLjloT62RWaOF-xFU2EQ",
-   "ulke": "EG",
-   "dil": "en",
-   "izlenme": 7408516,
-   "abone": 17200,
-   "video_sayisi": 37,
-   "kanal_izlenme": 12124433,
-   "yayin_ts": "2026-12-05T18:00:38Z",
-   "sure": 48,
-   "etiketler": [
-    "fire safety for kids",
-    "KidsSafety",
-    "KidsCartoon",
-    "Shorts"
-   ],
-   "kaynak": "Eğitim",
-   "puan": 15.050176761340756,
-   "kapak": "https://i.ytimg.com/vi/ri2QcAX90Hk/mqdefault.jpg",
-   "kanal_yasi": 65,
-   "yt_konular": [
-    "music",
-    "entertainment",
-    "film"
    ]
   },
   {
@@ -376,10 +508,10 @@
    "kanal_id": "UCLGLO67bfhxME-CI29-3jrA",
    "ulke": "DZ",
    "dil": "en",
-   "izlenme": 4049286,
-   "abone": 17100,
-   "video_sayisi": 20,
-   "kanal_izlenme": 8081504,
+   "izlenme": 4273026,
+   "abone": 17700,
+   "video_sayisi": 21,
+   "kanal_izlenme": 8429566,
    "yayin_ts": "2026-12-02T15:45:26Z",
    "sure": 180,
    "etiketler": [
@@ -400,13 +532,56 @@
     "how it works"
    ],
    "kaynak": "Mühendislik",
-   "puan": 15.024675406218956,
+   "puan": 14.993239253765166,
    "kapak": "https://i.ytimg.com/vi/zNu1wrEnd3A/mqdefault.jpg",
-   "kanal_yasi": 39,
+   "kanal_yasi": 40,
    "yt_konular": [
     "technology",
     "vehicle",
     "lifestyle"
+   ]
+  },
+  {
+   "id": "AT55ClzYZCQ",
+   "baslik": "फैक्ट्री में ₹10 के सिक्के कैसे बनते हैं ? 🪙🏭 | How ₹10 Coins Are Made",
+   "kanal": "CraftToCart",
+   "kanal_id": "UCC_0PgZAYVYrqK-bAUH3hvQ",
+   "ulke": "IN",
+   "dil": "hi",
+   "izlenme": 2748033,
+   "abone": 8930,
+   "video_sayisi": 11,
+   "kanal_izlenme": 2055479,
+   "yayin_ts": "2026-12-09T07:30:13Z",
+   "sure": 141,
+   "etiketler": [
+    "10 rupees coin",
+    "10 rupaye ka sikka",
+    "10 rupees coin making",
+    "coin manufacturing",
+    "coin making process",
+    "how coins are made",
+    "Indian coin factory",
+    "coin factory",
+    "Indian currency",
+    "coin minting process",
+    "10 rs coin",
+    "money making process",
+    "factory process",
+    "manufacturing process",
+    "amazing facts"
+   ],
+   "kaynak": "Bilim & Teknoloji",
+   "puan": 14.829201021488917,
+   "kapak": "https://i.ytimg.com/vi/AT55ClzYZCQ/mqdefault.jpg",
+   "kanal_yasi": 13,
+   "yt_konular": [
+    "film",
+    "technology",
+    "lifestyle",
+    "hobby",
+    "knowledge",
+    "entertainment"
    ]
   },
   {
@@ -416,10 +591,10 @@
    "kanal_id": "UC67-cZbh755ZRIPZ5CoZb8A",
    "ulke": "",
    "dil": "id",
-   "izlenme": 5061332,
-   "abone": 84700,
-   "video_sayisi": 26,
-   "kanal_izlenme": 44721423,
+   "izlenme": 5463691,
+   "abone": 94900,
+   "video_sayisi": 27,
+   "kanal_izlenme": 45953776,
    "yayin_ts": "2026-12-08T01:42:56Z",
    "sure": 146,
    "etiketler": [
@@ -432,9 +607,9 @@
     "tekniksipil"
    ],
    "kaynak": "Bilim & Teknoloji",
-   "puan": 14.83399085241459,
+   "puan": 14.736988645194238,
    "kapak": "https://i.ytimg.com/vi/9rLSVifCogw/mqdefault.jpg",
-   "kanal_yasi": 52,
+   "kanal_yasi": 53,
    "yt_konular": [
     "knowledge"
    ]
@@ -446,10 +621,10 @@
    "kanal_id": "UCAip5wfhyImqKNBa15MWBJQ",
    "ulke": "",
    "dil": "es",
-   "izlenme": 4715128,
-   "abone": 58400,
-   "video_sayisi": 36,
-   "kanal_izlenme": 26036966,
+   "izlenme": 4987052,
+   "abone": 60400,
+   "video_sayisi": 37,
+   "kanal_izlenme": 27100114,
    "yayin_ts": "2026-12-09T00:52:35Z",
    "sure": 170,
    "etiketler": [
@@ -470,9 +645,9 @@
     "Einstein"
    ],
    "kaynak": "Eğitim",
-   "puan": 14.796682260606163,
+   "puan": 14.7269039325114,
    "kapak": "https://i.ytimg.com/vi/HzvvY85GmY4/mqdefault.jpg",
-   "kanal_yasi": 37,
+   "kanal_yasi": 38,
    "yt_konular": [
     "health",
     "knowledge",
@@ -486,10 +661,10 @@
    "kanal_id": "UCnMR5RENaNGNhL5rizqCBQQ",
    "ulke": "TR",
    "dil": "tr",
-   "izlenme": 744160,
-   "abone": 1580,
-   "video_sayisi": 31,
-   "kanal_izlenme": 1495150,
+   "izlenme": 1164669,
+   "abone": 1910,
+   "video_sayisi": 25,
+   "kanal_izlenme": 2176328,
    "yayin_ts": "2026-12-11T17:15:19Z",
    "sure": 123,
    "etiketler": [
@@ -510,9 +685,9 @@
     "ekonomi"
    ],
    "kaynak": "Finans",
-   "puan": 13.953347025864653,
+   "puan": 14.533965809701806,
    "kapak": "https://i.ytimg.com/vi/BzGxzmoaB3o/mqdefault.jpg",
-   "kanal_yasi": 108,
+   "kanal_yasi": 109,
    "yt_konular": [
     "knowledge"
    ]
@@ -524,10 +699,10 @@
    "kanal_id": "UC3izzm0ob37h68lwzd6zMCQ",
    "ulke": "",
    "dil": "en",
-   "izlenme": 94713,
-   "abone": 51,
-   "video_sayisi": 11,
-   "kanal_izlenme": 56033,
+   "izlenme": 110302,
+   "abone": 57,
+   "video_sayisi": 12,
+   "kanal_izlenme": 118065,
    "yayin_ts": "2026-12-12T09:30:20Z",
    "sure": 50,
    "etiketler": [
@@ -548,38 +723,13 @@
     "ocean engineering"
    ],
    "kaynak": "Mühendislik",
-   "puan": 13.696676424377538,
+   "puan": 13.938768636885154,
    "kapak": "https://i.ytimg.com/vi/p-5oOaWYbVs/mqdefault.jpg",
-   "kanal_yasi": 10,
+   "kanal_yasi": 11,
    "yt_konular": [
     "film",
     "knowledge",
     "entertainment"
-   ]
-  },
-  {
-   "id": "5EKP8vPgjtw",
-   "baslik": "How You Build the World's Skinniest Skyscraper!!",
-   "kanal": "Architect Leo",
-   "kanal_id": "UCLI33YLVgLq9iguN55JtVGQ",
-   "ulke": "US",
-   "dil": "en-US",
-   "izlenme": 179845,
-   "abone": 172,
-   "video_sayisi": 21,
-   "kanal_izlenme": 349493,
-   "yayin_ts": "2026-12-02T17:30:13Z",
-   "sure": 71,
-   "etiketler": [],
-   "kaynak": "Mühendislik",
-   "puan": 13.592183002058146,
-   "kapak": "https://i.ytimg.com/vi/5EKP8vPgjtw/mqdefault.jpg",
-   "kanal_yasi": 28,
-   "yt_konular": [
-    "technology",
-    "knowledge",
-    "lifestyle",
-    "society"
    ]
   },
   {
@@ -589,10 +739,10 @@
    "kanal_id": "UCtMov0p5yt35ezld_V8ujtw",
    "ulke": "DE",
    "dil": "tr",
-   "izlenme": 328094,
-   "abone": 2940,
-   "video_sayisi": 10,
-   "kanal_izlenme": 512102,
+   "izlenme": 350528,
+   "abone": 3140,
+   "video_sayisi": 11,
+   "kanal_izlenme": 585142,
    "yayin_ts": "2026-12-08T18:21:06Z",
    "sure": 91,
    "etiketler": [
@@ -611,9 +761,9 @@
     "ekonomi"
    ],
    "kaynak": "Finans",
-   "puan": 13.552189445449834,
+   "puan": 13.490334817295102,
    "kapak": "https://i.ytimg.com/vi/3py87PuJ6wo/mqdefault.jpg",
-   "kanal_yasi": 10,
+   "kanal_yasi": 11,
    "yt_konular": [
     "knowledge"
    ]
@@ -625,10 +775,10 @@
    "kanal_id": "UCnO4dbHHHSgTgtHnX7wMlZA",
    "ulke": "TR",
    "dil": "tr",
-   "izlenme": 358149,
-   "abone": 549,
-   "video_sayisi": 20,
-   "kanal_izlenme": 805260,
+   "izlenme": 362241,
+   "abone": 558,
+   "video_sayisi": 21,
+   "kanal_izlenme": 833469,
    "yayin_ts": "2026-12-02T21:09:31Z",
    "sure": 65,
    "etiketler": [
@@ -642,9 +792,9 @@
     "shorts"
    ],
    "kaynak": "Finans",
-   "puan": 13.505418329203454,
+   "puan": 13.434997744069364,
    "kapak": "https://i.ytimg.com/vi/RYc2RNTgqpk/mqdefault.jpg",
-   "kanal_yasi": 14,
+   "kanal_yasi": 15,
    "yt_konular": [
     "knowledge"
    ]
@@ -656,10 +806,10 @@
    "kanal_id": "UCpd0YPSRVlAcGdGJBz1i-9g",
    "ulke": "KR",
    "dil": "en",
-   "izlenme": 451344,
-   "abone": 942,
-   "video_sayisi": 30,
-   "kanal_izlenme": 562011,
+   "izlenme": 510694,
+   "abone": 1280,
+   "video_sayisi": 34,
+   "kanal_izlenme": 668770,
    "yayin_ts": "2026-12-10T02:00:12Z",
    "sure": 172,
    "etiketler": [
@@ -674,9 +824,9 @@
     "structural engineering"
    ],
    "kaynak": "Mühendislik",
-   "puan": 13.494681264859217,
+   "puan": 13.264484092162174,
    "kapak": "https://i.ytimg.com/vi/2pjLve5aEYw/mqdefault.jpg",
-   "kanal_yasi": 50,
+   "kanal_yasi": 52,
    "yt_konular": [
     "technology",
     "knowledge",
@@ -684,42 +834,79 @@
    ]
   },
   {
-   "id": "9BLdp2MCoxw",
-   "baslik": "BİR ARABA ALACAKSIN AMA NASIL? ZENGİN VS FAKİR BAKIŞ AÇISI  #suv #araba #zengin #fakir  #hikaye",
-   "kanal": "vaminos clips",
-   "kanal_id": "UCYTldUgrNhMSMKN3M1sr70w",
+   "id": "M91BAtdhUN4",
+   "baslik": "Avrasya Tüneli 106 Metre Derinde Basınçtan Neden Ezilmiyor? 😱⚙️",
+   "kanal": "Mühendislik Sırrı",
+   "kanal_id": "UCodcAJjZHKYMnD8YrMJ8_ug",
    "ulke": "TR",
    "dil": "tr",
-   "izlenme": 379367,
-   "abone": 351,
-   "video_sayisi": 26,
-   "kanal_izlenme": 504766,
-   "yayin_ts": "2026-12-02T15:58:54Z",
-   "sure": 136,
-   "etiketler": [
-    "fakir vs zengin",
-    "zengin vs fakir",
-    "araba almak",
-    "araba alırken dikkat edilecekler",
-    "aylık taksit",
-    "toplam fiyat",
-    "bakış açısı",
-    "para yönetimi",
-    "zengin düşüncesi",
-    "fakir düşüncesi",
-    "finansal okuryazarlık",
-    "taksitle araba",
-    "sıfır araba",
-    "suv",
-    "lüks araba"
-   ],
-   "kaynak": "Finans",
-   "puan": 13.20055036460249,
-   "kapak": "https://i.ytimg.com/vi/9BLdp2MCoxw/mqdefault.jpg",
-   "kanal_yasi": 76,
+   "izlenme": 126372,
+   "abone": 427,
+   "video_sayisi": 10,
+   "kanal_izlenme": 572413,
+   "yayin_ts": "2026-12-08T06:56:15Z",
+   "sure": 34,
+   "etiketler": [],
+   "kaynak": "Mühendislik",
+   "puan": 13.040131414375137,
+   "kapak": "https://i.ytimg.com/vi/M91BAtdhUN4/mqdefault.jpg",
+   "kanal_yasi": 34,
    "yt_konular": [
-    "film",
-    "entertainment"
+    "technology",
+    "lifestyle"
+   ]
+  },
+  {
+   "id": "k5tmeWCQkzo",
+   "baslik": "How Do You Build a 1 KM Skyscraper? 🏗️",
+   "kanal": "Buddy Explains",
+   "kanal_id": "UC0dofdncpKdBZAH1kyUAbGg",
+   "ulke": "US",
+   "dil": "en-US",
+   "izlenme": 76689,
+   "abone": 100,
+   "video_sayisi": 19,
+   "kanal_izlenme": 123992,
+   "yayin_ts": "2026-12-10T07:43:52Z",
+   "sure": 72,
+   "etiketler": [
+    "buddy explains",
+    "home improvement",
+    "bathroom remodel",
+    "shower remodel",
+    "tile shower",
+    "custom shower",
+    "shower waterproofing",
+    "home projects explained",
+    "buddy tile"
+   ],
+   "kaynak": "Mühendislik",
+   "puan": 12.952673707457528,
+   "kapak": "https://i.ytimg.com/vi/k5tmeWCQkzo/mqdefault.jpg",
+   "kanal_yasi": 19,
+   "yt_konular": []
+  },
+  {
+   "id": "HtyfKbZSVWU",
+   "baslik": "No Battery, Still Glowing: How the ACOG Scope Works",
+   "kanal": "OddFrameAtlas",
+   "kanal_id": "UCUevoYawIg51UvIbTX6JJZw",
+   "ulke": "",
+   "dil": "en",
+   "izlenme": 85494,
+   "abone": 229,
+   "video_sayisi": 14,
+   "kanal_izlenme": 152739,
+   "yayin_ts": "2026-12-09T09:59:33Z",
+   "sure": 57,
+   "etiketler": [],
+   "kaynak": "Mühendislik",
+   "puan": 12.828369583382786,
+   "kapak": "https://i.ytimg.com/vi/HtyfKbZSVWU/mqdefault.jpg",
+   "kanal_yasi": 12,
+   "yt_konular": [
+    "knowledge",
+    "lifestyle"
    ]
   },
   {
@@ -729,10 +916,10 @@
    "kanal_id": "UCBAfWv-J7xV2UIH08-3ubZw",
    "ulke": "",
    "dil": "en",
-   "izlenme": 50625,
+   "izlenme": 51036,
    "abone": 87,
    "video_sayisi": 12,
-   "kanal_izlenme": 94269,
+   "kanal_izlenme": 95083,
    "yayin_ts": "2026-12-10T23:00:37Z",
    "sure": 117,
    "etiketler": [
@@ -753,45 +940,39 @@
     "engineering explained"
    ],
    "kaynak": "Mühendislik",
-   "puan": 12.917557712265756,
+   "puan": 12.781298052065607,
    "kapak": "https://i.ytimg.com/vi/jjbV3jaE4og/mqdefault.jpg",
-   "kanal_yasi": 21,
+   "kanal_yasi": 22,
    "yt_konular": [
-    "technology",
-    "knowledge",
+    "lifestyle",
     "video game culture",
-    "lifestyle"
+    "knowledge",
+    "technology"
    ]
   },
   {
-   "id": "k5tmeWCQkzo",
-   "baslik": "How Do You Build a 1 KM Skyscraper? 🏗️",
-   "kanal": "Buddy Explains",
-   "kanal_id": "UC0dofdncpKdBZAH1kyUAbGg",
-   "ulke": "US",
-   "dil": "en-US",
-   "izlenme": 65554,
-   "abone": 71,
-   "video_sayisi": 19,
-   "kanal_izlenme": 112478,
-   "yayin_ts": "2026-12-10T07:43:52Z",
-   "sure": 72,
-   "etiketler": [
-    "buddy explains",
-    "home improvement",
-    "bathroom remodel",
-    "shower remodel",
-    "tile shower",
-    "custom shower",
-    "shower waterproofing",
-    "home projects explained",
-    "buddy tile"
-   ],
-   "kaynak": "Mühendislik",
-   "puan": 12.859174601251388,
-   "kapak": "https://i.ytimg.com/vi/k5tmeWCQkzo/mqdefault.jpg",
-   "kanal_yasi": 18,
-   "yt_konular": []
+   "id": "3emkisYBWT4",
+   "baslik": "Jet Motorunun Sırrı: Adını Pek Duymadığın 5 Element #shorts #shortsviral",
+   "kanal": "Toprak & Güç",
+   "kanal_id": "UCnK-Ops9fWs3MunsMOydhyg",
+   "ulke": "TR",
+   "dil": "tr",
+   "izlenme": 290836,
+   "abone": 916,
+   "video_sayisi": 22,
+   "kanal_izlenme": 321635,
+   "yayin_ts": "2026-12-10T11:01:50Z",
+   "sure": 102,
+   "etiketler": [],
+   "kaynak": "Finans",
+   "puan": 12.76518026557848,
+   "kapak": "https://i.ytimg.com/vi/3emkisYBWT4/mqdefault.jpg",
+   "kanal_yasi": 10,
+   "yt_konular": [
+    "knowledge",
+    "society",
+    "politics"
+   ]
   },
   {
    "id": "s8yP0hW54pM",
@@ -800,17 +981,17 @@
    "kanal_id": "UCTrf09QXi4ehrYel237uuKw",
    "ulke": "TR",
    "dil": "tr",
-   "izlenme": 350505,
-   "abone": 2580,
-   "video_sayisi": 10,
-   "kanal_izlenme": 366443,
+   "izlenme": 371218,
+   "abone": 2670,
+   "video_sayisi": 11,
+   "kanal_izlenme": 392319,
    "yayin_ts": "2026-12-02T13:13:21Z",
    "sure": 141,
    "etiketler": [],
    "kaynak": "Finans",
-   "puan": 12.538735023442168,
+   "puan": 12.501059410723466,
    "kapak": "https://i.ytimg.com/vi/s8yP0hW54pM/mqdefault.jpg",
-   "kanal_yasi": 30,
+   "kanal_yasi": 31,
    "yt_konular": [
     "entertainment",
     "knowledge",
@@ -824,62 +1005,19 @@
    "kanal_id": "UCREb4S84wRa7PpmmQDdWCVQ",
    "ulke": "TR",
    "dil": "tr",
-   "izlenme": 130833,
-   "abone": 871,
+   "izlenme": 133808,
+   "abone": 886,
    "video_sayisi": 16,
-   "kanal_izlenme": 1080788,
+   "kanal_izlenme": 1110701,
    "yayin_ts": "2026-12-04T15:00:18Z",
    "sure": 114,
    "etiketler": [],
    "kaynak": "Mühendislik",
-   "puan": 12.514633706619037,
+   "puan": 12.486219318623034,
    "kapak": "https://i.ytimg.com/vi/XXJxsD5-Ld4/mqdefault.jpg",
-   "kanal_yasi": 18,
+   "kanal_yasi": 19,
    "yt_konular": [
     "knowledge"
-   ]
-  },
-  {
-   "id": "rrNTGRS_X7M",
-   "baslik": "How Ship Propeller Shafts Stay Watertight Underwater?",
-   "kanal": "Unseen Relay",
-   "kanal_id": "UCbkq58VFZrPA4KOL9Y5z4ow",
-   "ulke": "NZ",
-   "dil": "en-US",
-   "izlenme": 192140,
-   "abone": 450,
-   "video_sayisi": 34,
-   "kanal_izlenme": 374520,
-   "yayin_ts": "2026-11-30T14:00:37Z",
-   "sure": 47,
-   "etiketler": [
-    "ship engineering",
-    "marine engineering",
-    "maritime engineering",
-    "ship propeller",
-    "propeller shaft",
-    "stern tube seal",
-    "propeller shaft seal",
-    "ship propulsion",
-    "how ships work",
-    "ship technology",
-    "ship mechanics",
-    "stern tube",
-    "marine propulsion",
-    "shaft seal",
-    "lip seal"
-   ],
-   "kaynak": "Mühendislik",
-   "puan": 12.347417110832655,
-   "kapak": "https://i.ytimg.com/vi/rrNTGRS_X7M/mqdefault.jpg",
-   "kanal_yasi": 95,
-   "yt_konular": [
-    "entertainment",
-    "military",
-    "knowledge",
-    "lifestyle",
-    "film",
-    "technology"
    ]
   },
   {
@@ -889,10 +1027,10 @@
    "kanal_id": "UC_flq1tbfB2ZNGUL0E_sf_A",
    "ulke": "IN",
    "dil": "en",
-   "izlenme": 1168235,
-   "abone": 56500,
+   "izlenme": 1220951,
+   "abone": 57800,
    "video_sayisi": 35,
-   "kanal_izlenme": 9893990,
+   "kanal_izlenme": 10111643,
    "yayin_ts": "2026-12-05T16:00:19Z",
    "sure": 160,
    "etiketler": [
@@ -908,76 +1046,13 @@
     "sheet pile cofferdam"
    ],
    "kaynak": "Mühendislik",
-   "puan": 12.2183023564128,
+   "puan": 12.199902762579411,
    "kapak": "https://i.ytimg.com/vi/ZrKcof_1ykM/mqdefault.jpg",
-   "kanal_yasi": 77,
+   "kanal_yasi": 78,
    "yt_konular": [
     "technology",
     "knowledge",
     "lifestyle"
-   ]
-  },
-  {
-   "id": "8QTL9JCE8nA",
-   "baslik": "How Do Engineers Build Underwater Bridges",
-   "kanal": "Gnfr 3D",
-   "kanal_id": "UC_PGE6rmxpgR17pkc1Q8LPg",
-   "ulke": "",
-   "dil": "en-US",
-   "izlenme": 69037,
-   "abone": 227,
-   "video_sayisi": 35,
-   "kanal_izlenme": 461414,
-   "yayin_ts": "2026-12-05T20:00:16Z",
-   "sure": 46,
-   "etiketler": [],
-   "kaynak": "Mühendislik",
-   "puan": 12.137352897533447,
-   "kapak": "https://i.ytimg.com/vi/8QTL9JCE8nA/mqdefault.jpg",
-   "kanal_yasi": 36,
-   "yt_konular": [
-    "technology",
-    "film",
-    "entertainment",
-    "lifestyle"
-   ]
-  },
-  {
-   "id": "m9ONNjXBklg",
-   "baslik": "Irak ve İran'da Var, Bizde Neden Yok? #shorts #petrol #türkiye",
-   "kanal": "ASLINDA",
-   "kanal_id": "UCNoyaZIgELUxxXbK5emAM7A",
-   "ulke": "",
-   "dil": "tr",
-   "izlenme": 141072,
-   "abone": 191,
-   "video_sayisi": 29,
-   "kanal_izlenme": 203001,
-   "yayin_ts": "2026-12-02T16:00:38Z",
-   "sure": 82,
-   "etiketler": [
-    "arap levhası",
-    "bilinmeyen gerçekler",
-    "ilginç bilgiler",
-    "irak petrolü",
-    "nasıl oldu",
-    "nedir",
-    "petrol nasıl oluşur",
-    "shorts",
-    "tarih",
-    "tetis okyanusu",
-    "türkiye petrol rezervi",
-    "türkiye tarihi",
-    "türkiye'de petrol neden yok",
-    "türkiye'de petrol var mı",
-    "youtube shorts"
-   ],
-   "kaynak": "Finans",
-   "puan": 12.06547950432455,
-   "kapak": "https://i.ytimg.com/vi/m9ONNjXBklg/mqdefault.jpg",
-   "kanal_yasi": 31,
-   "yt_konular": [
-    "knowledge"
    ]
   },
   {
@@ -987,10 +1062,10 @@
    "kanal_id": "UCW5XqLgU-VyhA6m2MdjOqQg",
    "ulke": "IN",
    "dil": "ta",
-   "izlenme": 308653,
-   "abone": 10600,
+   "izlenme": 309622,
+   "abone": 11100,
    "video_sayisi": 14,
-   "kanal_izlenme": 1867361,
+   "kanal_izlenme": 1959620,
    "yayin_ts": "2026-12-05T11:50:14Z",
    "sure": 166,
    "etiketler": [
@@ -1010,46 +1085,13 @@
     "tamil shorts"
    ],
    "kaynak": "Mühendislik",
-   "puan": 11.971422698981408,
+   "puan": 11.90984681096305,
    "kapak": "https://i.ytimg.com/vi/Ga9hYf0vDTo/mqdefault.jpg",
-   "kanal_yasi": 16,
+   "kanal_yasi": 17,
    "yt_konular": [
-    "film",
+    "entertainment",
     "knowledge",
-    "entertainment"
-   ]
-  },
-  {
-   "id": "ZqiGQbHxqbA",
-   "baslik": "Why the 828 m Burj Khalifa Has No Giant Steel Ball",
-   "kanal": "How Structures Work",
-   "kanal_id": "UCpd0YPSRVlAcGdGJBz1i-9g",
-   "ulke": "KR",
-   "dil": "en",
-   "izlenme": 119488,
-   "abone": 942,
-   "video_sayisi": 30,
-   "kanal_izlenme": 562011,
-   "yayin_ts": "2026-12-09T00:00:30Z",
-   "sure": 170,
-   "etiketler": [
-    "Burj Khalifa",
-    "Dubai",
-    "architecture",
-    "civil engineering",
-    "engineering",
-    "skyscraper",
-    "structural engineering",
-    "wind engineering"
-   ],
-   "kaynak": "Mühendislik",
-   "puan": 11.949577746355386,
-   "kapak": "https://i.ytimg.com/vi/ZqiGQbHxqbA/mqdefault.jpg",
-   "kanal_yasi": 50,
-   "yt_konular": [
-    "technology",
-    "knowledge",
-    "lifestyle"
+    "film"
    ]
   },
   {
@@ -1059,10 +1101,10 @@
    "kanal_id": "UCIQR1KFEYKLnIkIxmhtb2Pw",
    "ulke": "",
    "dil": "en",
-   "izlenme": 78888,
+   "izlenme": 79613,
    "abone": 157,
    "video_sayisi": 25,
-   "kanal_izlenme": 104349,
+   "kanal_izlenme": 105399,
    "yayin_ts": "2026-12-02T16:41:38Z",
    "sure": 63,
    "etiketler": [
@@ -1083,15 +1125,86 @@
     "innovative car technology"
    ],
    "kaynak": "Mühendislik",
-   "puan": 11.93412401607666,
+   "puan": 11.90206726045855,
    "kapak": "https://i.ytimg.com/vi/gHOT_rGWQHM/mqdefault.jpg",
-   "kanal_yasi": 41,
+   "kanal_yasi": 42,
    "yt_konular": [
     "film",
-    "technology",
-    "vehicle",
     "lifestyle",
+    "vehicle",
+    "technology",
     "entertainment"
+   ]
+  },
+  {
+   "id": "ZqiGQbHxqbA",
+   "baslik": "Why the 828 m Burj Khalifa Has No Giant Steel Ball",
+   "kanal": "How Structures Work",
+   "kanal_id": "UCpd0YPSRVlAcGdGJBz1i-9g",
+   "ulke": "KR",
+   "dil": "en",
+   "izlenme": 123822,
+   "abone": 1280,
+   "video_sayisi": 34,
+   "kanal_izlenme": 668770,
+   "yayin_ts": "2026-12-09T00:00:30Z",
+   "sure": 170,
+   "etiketler": [
+    "Burj Khalifa",
+    "Dubai",
+    "architecture",
+    "civil engineering",
+    "engineering",
+    "skyscraper",
+    "structural engineering",
+    "wind engineering"
+   ],
+   "kaynak": "Mühendislik",
+   "puan": 11.648364147508293,
+   "kapak": "https://i.ytimg.com/vi/ZqiGQbHxqbA/mqdefault.jpg",
+   "kanal_yasi": 52,
+   "yt_konular": [
+    "technology",
+    "knowledge",
+    "lifestyle"
+   ]
+  },
+  {
+   "id": "ipOZja0yqyQ",
+   "baslik": "How Engineers Build Airports on the Sea🌊?",
+   "kanal": "How Engineering Works",
+   "kanal_id": "UCpnVNU7l0kZ4i8MAmEv85ng",
+   "ulke": "US",
+   "dil": "en",
+   "izlenme": 84722,
+   "abone": 763,
+   "video_sayisi": 30,
+   "kanal_izlenme": 333468,
+   "yayin_ts": "2026-12-08T15:27:24Z",
+   "sure": 165,
+   "etiketler": [
+    "How Engineers Built an Airport on the Ocean",
+    "How Airports Are Built on the Sea",
+    "Airport Construction on Water",
+    "How Engineers Build Airports on Artificial Islands",
+    "Ocean Airport Construction",
+    "Artificial Island Construction",
+    "Airport Land Reclamation",
+    "How Runways Are Built Over the Ocean",
+    "Massive Airport Construction",
+    "Offshore Airport Engineering",
+    "Marine Engineering",
+    "Civil Engineering",
+    "Mega Engineering Projects"
+   ],
+   "kaynak": "Mühendislik",
+   "puan": 11.338390690318745,
+   "kapak": "https://i.ytimg.com/vi/ipOZja0yqyQ/mqdefault.jpg",
+   "kanal_yasi": 154,
+   "yt_konular": [
+    "lifestyle",
+    "knowledge",
+    "technology"
    ]
   },
   {
@@ -1101,10 +1214,10 @@
    "kanal_id": "UCE2ikm1KB9PKNvDLDJTnJcg",
    "ulke": "",
    "dil": "tr",
-   "izlenme": 217178,
-   "abone": 1170,
-   "video_sayisi": 35,
-   "kanal_izlenme": 293520,
+   "izlenme": 221581,
+   "abone": 1210,
+   "video_sayisi": 37,
+   "kanal_izlenme": 305789,
    "yayin_ts": "2026-12-03T12:00:05Z",
    "sure": 103,
    "etiketler": [
@@ -1124,50 +1237,12 @@
     "kişisel gelişim"
    ],
    "kaynak": "Finans",
-   "puan": 11.415682357394749,
+   "puan": 11.324139843061166,
    "kapak": "https://i.ytimg.com/vi/fkGI38HlJvs/mqdefault.jpg",
-   "kanal_yasi": 19,
+   "kanal_yasi": 20,
    "yt_konular": [
     "knowledge",
     "health",
-    "lifestyle"
-   ]
-  },
-  {
-   "id": "ipOZja0yqyQ",
-   "baslik": "How Engineers Build Airports on the Sea🌊?",
-   "kanal": "How Engineering Works",
-   "kanal_id": "UCpnVNU7l0kZ4i8MAmEv85ng",
-   "ulke": "US",
-   "dil": "en",
-   "izlenme": 72121,
-   "abone": 730,
-   "video_sayisi": 29,
-   "kanal_izlenme": 321415,
-   "yayin_ts": "2026-12-08T15:27:24Z",
-   "sure": 165,
-   "etiketler": [
-    "How Engineers Built an Airport on the Ocean",
-    "How Airports Are Built on the Sea",
-    "Airport Construction on Water",
-    "How Engineers Build Airports on Artificial Islands",
-    "Ocean Airport Construction",
-    "Artificial Island Construction",
-    "Airport Land Reclamation",
-    "How Runways Are Built Over the Ocean",
-    "Massive Airport Construction",
-    "Offshore Airport Engineering",
-    "Marine Engineering",
-    "Civil Engineering",
-    "Mega Engineering Projects"
-   ],
-   "kaynak": "Mühendislik",
-   "puan": 11.300294385795532,
-   "kapak": "https://i.ytimg.com/vi/ipOZja0yqyQ/mqdefault.jpg",
-   "kanal_yasi": 153,
-   "yt_konular": [
-    "technology",
-    "knowledge",
     "lifestyle"
    ]
   },
@@ -1178,21 +1253,21 @@
    "kanal_id": "UCSWp_-p49l5-g0NofuRRpoQ",
    "ulke": "",
    "dil": "en",
-   "izlenme": 56898,
-   "abone": 9610,
+   "izlenme": 57447,
+   "abone": 9730,
    "video_sayisi": 24,
-   "kanal_izlenme": 7411448,
+   "kanal_izlenme": 7513401,
    "yayin_ts": "2026-12-02T03:36:26Z",
    "sure": 69,
    "etiketler": [],
    "kaynak": "Mühendislik",
-   "puan": 11.23644925227304,
+   "puan": 11.20099185810878,
    "kapak": "https://i.ytimg.com/vi/6WzjFU6baVg/mqdefault.jpg",
-   "kanal_yasi": 42,
+   "kanal_yasi": 43,
    "yt_konular": [
-    "lifestyle",
+    "religion",
     "knowledge",
-    "religion"
+    "lifestyle"
    ]
   },
   {
@@ -1202,10 +1277,10 @@
    "kanal_id": "UC57avmUDtVOifwFUVMzDGbQ",
    "ulke": "BR",
    "dil": "pt-BR",
-   "izlenme": 52714,
-   "abone": 77600,
-   "video_sayisi": 25,
-   "kanal_izlenme": 29672617,
+   "izlenme": 59486,
+   "abone": 77800,
+   "video_sayisi": 26,
+   "kanal_izlenme": 29868993,
    "yayin_ts": "2026-12-11T19:00:22Z",
    "sure": 172,
    "etiketler": [
@@ -1224,9 +1299,9 @@
     "de onde vem a energia elétrica"
    ],
    "kaynak": "Mühendislik",
-   "puan": 11.075924041701532,
+   "puan": 10.932585266469852,
    "kapak": "https://i.ytimg.com/vi/0BuTtZuRM7M/mqdefault.jpg",
-   "kanal_yasi": 49,
+   "kanal_yasi": 50,
    "yt_konular": [
     "entertainment",
     "video game culture",
@@ -1234,63 +1309,27 @@
    ]
   },
   {
-   "id": "eaL5DdRtZ0g",
-   "baslik": "मुड़े हुए गेटवे आर्च में लिफ्ट कैसे चलती है? | Gateway Arch Tram Engineering #shorts #facts",
-   "kanal": "Fact_by_kakashi ",
-   "kanal_id": "UCz9qPJ7tkIIcXfRntp4oUHQ",
+   "id": "NQD8XU88z0c",
+   "baslik": "Japan's UPSIDE-DOWN Train 😱 How Does It Not Fall? | Amazing Engineering",
+   "kanal": "PakkaLocalAI",
+   "kanal_id": "UCkjfr5bqpIWd_srZR1eivWQ",
    "ulke": "",
-   "dil": "hi",
-   "izlenme": 57614,
-   "abone": 1110,
-   "video_sayisi": 38,
-   "kanal_izlenme": 1615642,
-   "yayin_ts": "2026-12-04T12:52:38Z",
-   "sure": 59,
+   "dil": "en",
+   "izlenme": 60407,
+   "abone": 5000,
+   "video_sayisi": 33,
+   "kanal_izlenme": 2626922,
+   "yayin_ts": "2026-12-07T08:09:52Z",
+   "sure": 88,
    "etiketler": [],
    "kaynak": "Mühendislik",
-   "puan": 10.563249282568979,
-   "kapak": "https://i.ytimg.com/vi/eaL5DdRtZ0g/mqdefault.jpg",
-   "kanal_yasi": 18,
+   "puan": 10.895770981286871,
+   "kapak": "https://i.ytimg.com/vi/NQD8XU88z0c/mqdefault.jpg",
+   "kanal_yasi": 79,
    "yt_konular": [
+    "business",
+    "knowledge",
     "technology",
-    "knowledge",
-    "lifestyle"
-   ]
-  },
-  {
-   "id": "d5XzPyNSoN4",
-   "baslik": "Burj Khalifa: 828 metrelik kule rüzgârı nasıl yeniyor?",
-   "kanal": "İnanılmaz Yapılar",
-   "kanal_id": "UCf090ml02ryHfLVOmNSL63Q",
-   "ulke": "TR",
-   "dil": "tr",
-   "izlenme": 59784,
-   "abone": 810,
-   "video_sayisi": 40,
-   "kanal_izlenme": 316270,
-   "yayin_ts": "2026-12-07T16:08:29Z",
-   "sure": 158,
-   "etiketler": [
-    "Burj Khalifa",
-    "BurjKhalifa",
-    "Dubai",
-    "belgesel",
-    "engineering",
-    "gökdelen",
-    "mimari",
-    "mühendislik",
-    "rüzgâr tüneli",
-    "skyscraper",
-    "İnanılmazYapılar"
-   ],
-   "kaynak": "Mühendislik",
-   "puan": 10.320125025763947,
-   "kapak": "https://i.ytimg.com/vi/d5XzPyNSoN4/mqdefault.jpg",
-   "kanal_yasi": 36,
-   "yt_konular": [
-    "society",
-    "knowledge",
-    "religion",
     "lifestyle"
    ]
   },
@@ -1301,19 +1340,19 @@
    "kanal_id": "UCj8In0mYe2hpsv9e3RyKM7A",
    "ulke": "IN",
    "dil": "ml",
-   "izlenme": 76121,
-   "abone": 9380,
-   "video_sayisi": 15,
-   "kanal_izlenme": 2647041,
+   "izlenme": 77024,
+   "abone": 9680,
+   "video_sayisi": 16,
+   "kanal_izlenme": 2782461,
    "yayin_ts": "2026-12-04T10:30:22Z",
    "sure": 105,
    "etiketler": [
     "#howitworks #malayalam"
    ],
    "kaynak": "Mühendislik",
-   "puan": 10.28617453949058,
+   "puan": 10.200738193605298,
    "kapak": "https://i.ytimg.com/vi/fxfn6R52NEw/mqdefault.jpg",
-   "kanal_yasi": 154,
+   "kanal_yasi": 155,
    "yt_konular": [
     "video game culture",
     "knowledge",
@@ -1325,128 +1364,47 @@
  "konular": [
   {
    "terim": "engineering",
-   "kanal_sayisi": 13,
-   "toplam": 7655781,
+   "kanal_sayisi": 11,
+   "toplam": 7943558,
    "kanal_idler": [
     "UCD0bB1ttXWz05WbJmO9SVEw",
     "UCLGLO67bfhxME-CI29-3jrA",
     "UC3izzm0ob37h68lwzd6zMCQ",
     "UCpd0YPSRVlAcGdGJBz1i-9g",
     "UCBAfWv-J7xV2UIH08-3ubZw",
-    "UCbkq58VFZrPA4KOL9Y5z4ow",
     "UC_flq1tbfB2ZNGUL0E_sf_A",
     "UCW5XqLgU-VyhA6m2MdjOqQg",
     "UCIQR1KFEYKLnIkIxmhtb2Pw",
     "UCpnVNU7l0kZ4i8MAmEv85ng",
     "UCSWp_-p49l5-g0NofuRRpoQ",
-    "UCz9qPJ7tkIIcXfRntp4oUHQ",
-    "UCf090ml02ryHfLVOmNSL63Q"
+    "UCkjfr5bqpIWd_srZR1eivWQ"
    ],
    "firsat": {
-    "seviye": "doymus",
-    "pay": 0.23129749021222068,
-    "toplam": 237219539,
+    "seviye": "orta",
+    "pay": 0.2986683678932865,
+    "toplam": 222666004,
     "video": 25,
     "buyuk": 4,
     "yeniler": [
      {
       "kanal_id": "UCpfBp6YPcj8tU6emurlvWDQ",
       "kanal": "ChatGPT India",
-      "izl": 20660561
+      "izl": 20659866
      },
      {
       "kanal_id": "UC0RPhsT78tEy5kJDjWTlGcg",
       "kanal": "Drawn to Infinity",
-      "izl": 8407584
+      "izl": 8725979
      },
      {
       "kanal_id": "UCqW95xAEy9nb7dy3M5JL3vg",
       "kanal": "Timmy",
-      "izl": 7482168
+      "izl": 7801365
      },
      {
       "kanal_id": "UCKmh0IBF2mYoA-jI0fG72Ug",
       "kanal": "IndustrialXplore",
-      "izl": 5437667
-     }
-    ]
-   }
-  },
-  {
-   "terim": "build",
-   "kanal_sayisi": 5,
-   "toplam": 1554792,
-   "kanal_idler": [
-    "UCLI33YLVgLq9iguN55JtVGQ",
-    "UC0dofdncpKdBZAH1kyUAbGg",
-    "UC_flq1tbfB2ZNGUL0E_sf_A",
-    "UC_PGE6rmxpgR17pkc1Q8LPg",
-    "UCpnVNU7l0kZ4i8MAmEv85ng"
-   ],
-   "firsat": {
-    "seviye": "doymus",
-    "pay": 0.10558296721822513,
-    "toplam": 345962232,
-    "video": 25,
-    "buyuk": 8,
-    "yeniler": [
-     {
-      "kanal_id": "UC1LUuCJvmDW-zEpaVyOJJfA",
-      "kanal": "0秒博士",
-      "izl": 13034195
-     },
-     {
-      "kanal_id": "UC0RPhsT78tEy5kJDjWTlGcg",
-      "kanal": "Drawn to Infinity",
-      "izl": 8407584
-     },
-     {
-      "kanal_id": "UCyKN8cFVOIEgeOGPDeBXNNA",
-      "kanal": "Voile Steps",
-      "izl": 7603772
-     },
-     {
-      "kanal_id": "UCqW95xAEy9nb7dy3M5JL3vg",
-      "kanal": "Timmy",
-      "izl": 7482168
-     }
-    ]
-   }
-  },
-  {
-   "terim": "ilginç bilgiler",
-   "kanal_sayisi": 2,
-   "toplam": 499221,
-   "kanal_idler": [
-    "UCnO4dbHHHSgTgtHnX7wMlZA",
-    "UCNoyaZIgELUxxXbK5emAM7A"
-   ],
-   "firsat": {
-    "seviye": "doymus",
-    "pay": 0.20645585124495444,
-    "toplam": 22627535,
-    "video": 25,
-    "buyuk": 0,
-    "yeniler": [
-     {
-      "kanal_id": "UCvHGsPg7y84kVynk7a-7VAg",
-      "kanal": "Haritalogy",
-      "izl": 1202880
-     },
-     {
-      "kanal_id": "UCnum3PDN6CNAhrBFWjesyVw",
-      "kanal": "Burası Bilgi Alemi",
-      "izl": 886129
-     },
-     {
-      "kanal_id": "UCoKRUYhcXf8iUp6YxNx8QTA",
-      "kanal": "FEYZZ Al",
-      "izl": 621877
-     },
-     {
-      "kanal_id": "UCeyQJPHF01DcWxJdkiJWGoQ",
-      "kanal": "Dofdof",
-      "izl": 518657
+      "izl": 5511963
      }
     ]
    }

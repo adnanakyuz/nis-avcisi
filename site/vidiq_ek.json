@@ -1,63 +1,6 @@
 {
- "ts": "2026-12-13T23:47:45+00:00",
+ "ts": "2026-12-15T05:06:57+00:00",
  "firsat": {
-  "Artificial Intelligence": {
-   "seviye": "doymus",
-   "pay": 0.014787206767288294,
-   "toplam": 24451271,
-   "video": 25,
-   "buyuk": 11,
-   "yeniler": [
-    {
-     "kanal_id": "UCURmvPJjzv0P_bGe2MpgdrQ",
-     "kanal": "Sneha Unleashed",
-     "izl": 361566
-    }
-   ],
-   "sorgu": "AI Tools",
-   "tarih": "2026-12-07T21:53:43+00:00"
-  },
-  "Comedy Shorts": {
-   "seviye": "doymus",
-   "pay": 0.0,
-   "toplam": 10847988,
-   "video": 25,
-   "buyuk": 2,
-   "yeniler": [],
-   "sorgu": "Family Dynamics",
-   "tarih": "2026-12-07T21:53:43+00:00"
-  },
-  "Industrial Engineering": {
-   "seviye": "orta",
-   "pay": 0.46894879316067495,
-   "toplam": 92282790,
-   "video": 25,
-   "buyuk": 1,
-   "yeniler": [
-    {
-     "kanal_id": "UCA5WfmIwF0-Y2GE1iG5ZwdA",
-     "kanal": "MatièraX",
-     "izl": 9736608
-    },
-    {
-     "kanal_id": "UCNZIj4N2LR9LmCHgoOXH2Dw",
-     "kanal": "EngineerMind",
-     "izl": 7126612
-    },
-    {
-     "kanal_id": "UCYem_KErJlhNrqI6wXqQPGQ",
-     "kanal": "IndustryWorld AI",
-     "izl": 6516218
-    },
-    {
-     "kanal_id": "UC0Q3ZFmGgsuFFbtjUh7JCwQ",
-     "kanal": "IRON TITAN",
-     "izl": 2999409
-    }
-   ],
-   "sorgu": "Manufacturing Processes",
-   "tarih": "2026-12-07T21:53:43+00:00"
-  },
   "Commentary": {
    "seviye": "doymus",
    "pay": 0.24231731799150352,
@@ -569,6 +512,99 @@
    ],
    "sorgu": "Ancient History",
    "tarih": "2026-12-13T23:47:45+00:00"
+  },
+  "Science Education": {
+   "seviye": "orta",
+   "pay": 0.4137215864896401,
+   "toplam": 245338482,
+   "video": 25,
+   "buyuk": 5,
+   "yeniler": [
+    {
+     "kanal_id": "UCUzsKOln1gQYkcuPFxpN5MA",
+     "kanal": "UltraMinds",
+     "izl": 22571582
+    },
+    {
+     "kanal_id": "UCIqHG8CdJffDMnBB4KV8OmQ",
+     "kanal": "Blox House Rules",
+     "izl": 18927715
+    },
+    {
+     "kanal_id": "UCWkGk8AGElJUiD3mVtH_6tQ",
+     "kanal": "Manivines97",
+     "izl": 13419672
+    },
+    {
+     "kanal_id": "UCIMc0ZrKmQ5sl-xe4CAaZGg",
+     "kanal": "Mixed Informative Content",
+     "izl": 12097012
+    }
+   ],
+   "sorgu": "Physics",
+   "tarih": "2026-12-15T05:06:57+00:00"
+  },
+  "Science Education Shorts": {
+   "seviye": "doymus",
+   "pay": 0.24997830222826253,
+   "toplam": 68947172,
+   "video": 25,
+   "buyuk": 6,
+   "yeniler": [
+    {
+     "kanal_id": "UCURtykfKy0ZStv0fQIi0axg",
+     "kanal": "ZYNQO",
+     "izl": 5115735
+    },
+    {
+     "kanal_id": "UCRAdxooaH8FCoEWAOYwRj4g",
+     "kanal": "ExSULFUR",
+     "izl": 3029131
+    },
+    {
+     "kanal_id": "UC1hzgERWuGqZrLVE5LDvDKw",
+     "kanal": "Space And Beyond",
+     "izl": 2221525
+    },
+    {
+     "kanal_id": "UCL1D-sLtkd9Lw9qx78dI2ug",
+     "kanal": "What If Insider",
+     "izl": 1778215
+    }
+   ],
+   "sorgu": "Space Science",
+   "tarih": "2026-12-15T05:06:57+00:00"
+  },
+  "Science & Psychology Shorts": {
+   "seviye": "doymus",
+   "pay": 0.01854981317177433,
+   "toplam": 2601320,
+   "video": 25,
+   "buyuk": 1,
+   "yeniler": [
+    {
+     "kanal_id": "UCMG0oUQ-P-2J4XjrWSRxYbw",
+     "kanal": "Quirkascade Clips",
+     "izl": 17093
+    },
+    {
+     "kanal_id": "UCvsPsZhzXwZhZqe1H00ixxQ",
+     "kanal": "Odd Animations ",
+     "izl": 11280
+    },
+    {
+     "kanal_id": "UCi_B30nluvENEI_WIAcyHog",
+     "kanal": "Mind Unlocked Psychology",
+     "izl": 9786
+    },
+    {
+     "kanal_id": "UCKw4qbln1xCoqwgcGXyFTXg",
+     "kanal": "DigitalMente 360",
+     "izl": 6328
+    }
+   ],
+   "sorgu": "Psychological Phenomena",
+   "tarih": "2026-12-15T05:06:57+00:00"
   }
  },
  "ceviri": {
@@ -578,7 +614,6 @@
   "Pop Culture": "Popüler Kültür",
   "Football": "Futbol",
   "Animation": "Animasyon",
-  "Comedy": "Komedi",
   "Parenting Humor": "Ebeveynlik Mizahı",
   "Student Life": "Öğrenci Hayatı",
   "Cannabis Cultivation Tutorials": "Esrar Yetiştirme Dersleri",
@@ -655,10 +690,6 @@
   "3D Printing Art & Kinetic Sculpture": "3D Baskı Sanatı ve Kinetik Heykel",
   "Minecraft Animation": "Minecraft Animasyonu",
   "3D Printing": "3D Baskı",
-  "Educational Commentary": "Eğitici Yorum",
-  "Industrial Manufacturing Processes": "Endüstriyel Üretim Süreçleri",
-  "Roblox Animation & Gameplay": "Roblox Animasyonu ve Oynanışı",
-  "Educational Entertainment for Kids": "Çocuklar için Eğitici Eğlence",
   "Character Animation": "Karakter Animasyonu",
   "Fan Art": "Hayran Sanatı",
   "Science Explanations": "Bilim Açıklamaları",
@@ -692,16 +723,6 @@
   "Timelapse Animation": "Hızlandırılmış Animasyon",
   "3D Design": "3D Tasarım",
   "3D Printing Projects": "3D Baskı Projeleri",
-  "Science & Engineering Explanations": "Bilim ve Mühendislik Açıklamaları",
-  "Curiosity & Trivia": "Merak ve Diğer Bilgiler",
-  "Technology & Innovation": "Teknoloji ve İnovasyon",
-  "Food Production": "Gıda Üretimi",
-  "Product Assembly & Manufacturing": "Ürün Montajı ve İmalatı",
-  "Sustainable Material Recycling": "Sürdürülebilir Malzeme Geri Dönüşümü",
-  "Roblox Challenges": "Roblox Mücadeleleri",
-  "Science Experiments for Kids": "Çocuklar İçin Bilim Deneyleri",
-  "DIY Kids Crafts": "DIY Çocuk El Sanatları",
-  "Children's Educational Activities": "Çocukların Eğitim Faaliyetleri",
   "History Documentary": "Tarih Belgeseli",
   "Historical Documentary Shorts": "Tarihi Belgesel Kısalar",
   "Educational Documentary": "Eğitici Belgesel",
@@ -716,6 +737,18 @@
   "World History": "Dünya Tarihi",
   "Animal Behavior": "Hayvan Davranışı",
   "Wild Animals": "Vahşi Hayvanlar",
-  "Cute Animals": "Sevimli Hayvanlar"
+  "Cute Animals": "Sevimli Hayvanlar",
+  "Science Education Shorts": "Fen Eğitimi Kısaları",
+  "Science & Psychology Shorts": "Bilim ve Psikoloji Kısaları",
+  "Educational Explainer Videos": "Eğitici Açıklayıcı Videolar",
+  "Educational Explainer": "Eğitim Açıklayıcı",
+  "Space Science": "Uzay Bilimi",
+  "Physics Thought Experiments": "Fizik Düşünce Deneyleri",
+  "Hypothetical Scenarios": "Varsayımsal Senaryolar",
+  "Psychological Phenomena": "Psikolojik Olaylar",
+  "General Knowledge": "Genel Bilgi",
+  "History Facts": "Tarih Gerçekleri",
+  "Science & Technology Explained": "Bilim ve Teknoloji Açıklaması",
+  "Technology Explained": "Teknoloji Açıklaması"
  }
 }
