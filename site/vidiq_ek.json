@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-16T03:44:06+00:00",
+ "ts": "2026-12-16T18:57:08+00:00",
  "firsat": {
   "Animation": {
    "seviye": "doymus",
@@ -610,6 +610,99 @@
    ],
    "sorgu": "Educational Animal Content",
    "tarih": "2026-12-16T03:44:06+00:00"
+  },
+  "Educational Explainer Videos": {
+   "seviye": "doymus",
+   "pay": 0.14450383540970543,
+   "toplam": 29511971,
+   "video": 25,
+   "buyuk": 4,
+   "yeniler": [
+    {
+     "kanal_id": "UCfS7qE6uwLUXwhQexpLq44A",
+     "kanal": "DZ Quiz",
+     "izl": 1975639
+    },
+    {
+     "kanal_id": "UCN2pbKnu-QWoqkW8Kxq84gA",
+     "kanal": "Prabhat Study Munch ",
+     "izl": 945778
+    },
+    {
+     "kanal_id": "UCHfjRkE0ORecnVUMH2ibvDw",
+     "kanal": "Hagwow",
+     "izl": 735922
+    },
+    {
+     "kanal_id": "UCynnHVdfM9x9KY94oLIAVZQ",
+     "kanal": "study education with Bhaskar ",
+     "izl": 607254
+    }
+   ],
+   "sorgu": "General Knowledge",
+   "tarih": "2026-12-16T18:57:08+00:00"
+  },
+  "Cannabis Cultivation Tutorials": {
+   "seviye": "orta",
+   "pay": 0.3309232702757679,
+   "toplam": 1101216,
+   "video": 25,
+   "buyuk": 1,
+   "yeniler": [
+    {
+     "kanal_id": "UCEDwW9Wh-59uELQHgoNyQ7g",
+     "kanal": "The Couch Lock Academy",
+     "izl": 85081
+    },
+    {
+     "kanal_id": "UCuGoIyNP8LFNPJgOwumDZ1g",
+     "kanal": "Otis Grows",
+     "izl": 52524
+    },
+    {
+     "kanal_id": "UCjmTuA4eo_57zdoLLLbwqWQ",
+     "kanal": "Grace Garden",
+     "izl": 48396
+    },
+    {
+     "kanal_id": "UCVKgJnSn8MJeRRwhEZGDKMw",
+     "kanal": "Green Library",
+     "izl": 26993
+    }
+   ],
+   "sorgu": "Cannabis Grow Guides",
+   "tarih": "2026-12-16T18:57:08+00:00"
+  },
+  "Manufacturing": {
+   "seviye": "bos",
+   "pay": 0.5705928818202787,
+   "toplam": 49762666,
+   "video": 25,
+   "buyuk": 0,
+   "yeniler": [
+    {
+     "kanal_id": "UCMZkVGlGueD560yLjOu2NoQ",
+     "kanal": "Manufacturing World",
+     "izl": 7111174
+    },
+    {
+     "kanal_id": "UCtwuASoe9CckD8cY0O4He0w",
+     "kanal": "How It's Processed ",
+     "izl": 5496883
+    },
+    {
+     "kanal_id": "UCJTvvP9tZDwyMnEUeWEOzqg",
+     "kanal": "Discover Mechanical 99",
+     "izl": 2597128
+    },
+    {
+     "kanal_id": "UC2kh3iCmixgCzrNpFD-aFfQ",
+     "kanal": "AI Spark",
+     "izl": 2264631
+    }
+   ],
+   "sorgu": "Industrial Process",
+   "tarih": "2026-12-16T18:57:08+00:00"
   }
  },
  "ceviri": {
