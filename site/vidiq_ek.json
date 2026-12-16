@@ -1,94 +1,6 @@
 {
- "ts": "2026-12-15T05:06:57+00:00",
+ "ts": "2026-12-16T03:44:06+00:00",
  "firsat": {
-  "Commentary": {
-   "seviye": "doymus",
-   "pay": 0.24231731799150352,
-   "toplam": 4305788,
-   "video": 25,
-   "buyuk": 4,
-   "yeniler": [
-    {
-     "kanal_id": "UCKSRz0GevsN30HDaz-ExKtw",
-     "kanal": "Kryptonian",
-     "izl": 608117
-    },
-    {
-     "kanal_id": "UCOROw1lKu6iQv366TTCp0Ww",
-     "kanal": "Donna Emerson",
-     "izl": 127113
-    },
-    {
-     "kanal_id": "UCqo_h0kUIUWPiqfYjiJjF_g",
-     "kanal": "Gunner",
-     "izl": 39991
-    },
-    {
-     "kanal_id": "UCAZg_TBzhQH52Ze5svV9tsg",
-     "kanal": "Lexi getlexxified",
-     "izl": 37030
-    }
-   ],
-   "sorgu": "Wholesome Content",
-   "tarih": "2026-12-08T20:26:57+00:00"
-  },
-  "AI Animation": {
-   "seviye": "orta",
-   "pay": 0.4562061933702941,
-   "toplam": 165248960,
-   "video": 25,
-   "buyuk": 1,
-   "yeniler": [
-    {
-     "kanal_id": "UCc-YV0u393ppQKkRshj9Nrw",
-     "kanal": "Odia Ghibli Studio",
-     "izl": 18966677
-    },
-    {
-     "kanal_id": "UCWBShiNCgiUBYlFj9mZS2TA",
-     "kanal": "Slow Cozy Tales 29",
-     "izl": 17411729
-    },
-    {
-     "kanal_id": "UCV0y5tOCT99LmJePYOe4qeA",
-     "kanal": "Ghibli Gaon",
-     "izl": 7090930
-    },
-    {
-     "kanal_id": "UCUOdZyQyrQtWgN4YB_eZyaA",
-     "kanal": "Heart & Life Animation ",
-     "izl": 4927668
-    }
-   ],
-   "sorgu": "Studio Ghibli Style",
-   "tarih": "2026-12-08T20:26:57+00:00"
-  },
-  "Storytelling": {
-   "seviye": "doymus",
-   "pay": 0.06966054258267193,
-   "toplam": 12826027,
-   "video": 25,
-   "buyuk": 3,
-   "yeniler": [
-    {
-     "kanal_id": "UC0_CL5qRx5hBQ5w_gUGBtVA",
-     "kanal": "Gwen Cara",
-     "izl": 408282
-    },
-    {
-     "kanal_id": "UCtR2pUZ1NS_4-MNgtUO-OAw",
-     "kanal": "Reel Spark",
-     "izl": 364573
-    },
-    {
-     "kanal_id": "UCvJwlBFnzgbTs8f-HqSPAZg",
-     "kanal": "RkVM trends",
-     "izl": 120613
-    }
-   ],
-   "sorgu": "Human Interest Stories",
-   "tarih": "2026-12-08T20:26:57+00:00"
-  },
   "Animation": {
    "seviye": "doymus",
    "pay": 0.11024882304726297,
@@ -605,6 +517,99 @@
    ],
    "sorgu": "Psychological Phenomena",
    "tarih": "2026-12-15T05:06:57+00:00"
+  },
+  "Commentary": {
+   "seviye": "doymus",
+   "pay": 0.138557929461283,
+   "toplam": 2429049,
+   "video": 25,
+   "buyuk": 4,
+   "yeniler": [
+    {
+     "kanal_id": "UC01HUR7yvacaLPejyewbNjw",
+     "kanal": "jyn",
+     "izl": 60577
+    },
+    {
+     "kanal_id": "UCwgKwGHZh7J5JKLthzLyfbg",
+     "kanal": "Vance peters ",
+     "izl": 44647
+    },
+    {
+     "kanal_id": "UCAZg_TBzhQH52Ze5svV9tsg",
+     "kanal": "Lexi getlexxified",
+     "izl": 40151
+    },
+    {
+     "kanal_id": "UCHt3qPDpder0R_ZKsQ2JZuA",
+     "kanal": "Aditya army 100K",
+     "izl": 30588
+    }
+   ],
+   "sorgu": "Wholesome Content",
+   "tarih": "2026-12-16T03:44:06+00:00"
+  },
+  "Educational Documentary": {
+   "seviye": "bos",
+   "pay": 0.8159863530596251,
+   "toplam": 18196020,
+   "video": 25,
+   "buyuk": 1,
+   "yeniler": [
+    {
+     "kanal_id": "UCJzFr_JrN6XQipnzq-bJ8gA",
+     "kanal": "Brain Buffet ",
+     "izl": 10743202
+    },
+    {
+     "kanal_id": "UCNh9mysPkubYQl9bn2z6A1g",
+     "kanal": "The Unlearning Dad",
+     "izl": 1551448
+    },
+    {
+     "kanal_id": "UCBsnbJa5_dFTbS5DTZAhwIQ",
+     "kanal": "Watch Historical Events",
+     "izl": 931235
+    },
+    {
+     "kanal_id": "UCXc0khR5UkHYp5o0tyDaR_A",
+     "kanal": "Stories hub",
+     "izl": 436644
+    }
+   ],
+   "sorgu": "Natural History",
+   "tarih": "2026-12-16T03:44:06+00:00"
+  },
+  "Children's 3D Animal Animation": {
+   "seviye": "doymus",
+   "pay": 0.019593728165561937,
+   "toplam": 10774264,
+   "video": 25,
+   "buyuk": 4,
+   "yeniler": [
+    {
+     "kanal_id": "UCCCa2880yRT82AyYKrAwkBw",
+     "kanal": "WorldofCocoBaby🐣🐣",
+     "izl": 155912
+    },
+    {
+     "kanal_id": "UCi_2bww4LlXcUHiLacEhP0g",
+     "kanal": "UnravelVerse",
+     "izl": 34314
+    },
+    {
+     "kanal_id": "UCKE06gtEQMLC2VuW179Kdkg",
+     "kanal": "Animal Stories sound",
+     "izl": 4548
+    },
+    {
+     "kanal_id": "UCqyykjhE69rJ5AhUIHYrokg",
+     "kanal": "ZOOFUN TV ",
+     "izl": 2276
+    }
+   ],
+   "sorgu": "Educational Animal Content",
+   "tarih": "2026-12-16T03:44:06+00:00"
   }
  },
  "ceviri": {
