@@ -1,89 +1,6 @@
 {
- "ts": "2026-12-16T18:57:08+00:00",
+ "ts": "2026-12-17T15:04:59+00:00",
  "firsat": {
-  "Animation": {
-   "seviye": "doymus",
-   "pay": 0.11024882304726297,
-   "toplam": 196395312,
-   "video": 25,
-   "buyuk": 4,
-   "yeniler": [
-    {
-     "kanal_id": "UCmVcHkIyotu37VgyPi0W0Fg",
-     "kanal": "Mufflet family",
-     "izl": 7648976
-    },
-    {
-     "kanal_id": "UCsd8Iy4KcLHXE3At9ViwwVw",
-     "kanal": "DT Build Without Shutdown",
-     "izl": 5487802
-    },
-    {
-     "kanal_id": "UCFbPsPjAKiEgTbl11fDSiKQ",
-     "kanal": "Zunka",
-     "izl": 4616658
-    },
-    {
-     "kanal_id": "UCoyUYgNHt5YY1l3NL3ubpqA",
-     "kanal": "Mintup ",
-     "izl": 3898916
-    }
-   ],
-   "sorgu": "3D Animation",
-   "tarih": "2026-12-09T23:27:32+00:00"
-  },
-  "Family Vlogging": {
-   "seviye": "doymus",
-   "pay": 0.24879538863918857,
-   "toplam": 13895768,
-   "video": 25,
-   "buyuk": 2,
-   "yeniler": [
-    {
-     "kanal_id": "UCKtflse5u9HY65lv0LxFeuw",
-     "kanal": "Op USA Babyy ",
-     "izl": 2067742
-    },
-    {
-     "kanal_id": "UCC0aCInCbWyhpeUOqYXtDVA",
-     "kanal": "Until Home",
-     "izl": 504686
-    },
-    {
-     "kanal_id": "UCCETnq8ywoUs5BpMiQBLt9Q",
-     "kanal": "Sweety Vlog💞",
-     "izl": 398493
-    },
-    {
-     "kanal_id": "UCXqDKErivbiLTEDwrFh7ORQ",
-     "kanal": "US Military Fans",
-     "izl": 141551
-    }
-   ],
-   "sorgu": "Military Family Life",
-   "tarih": "2026-12-09T23:27:32+00:00"
-  },
-  "Comedy": {
-   "seviye": "doymus",
-   "pay": 0.09979928589204283,
-   "toplam": 606529861,
-   "video": 25,
-   "buyuk": 13,
-   "yeniler": [
-    {
-     "kanal_id": "UCdmHfEDEzMOJvUhubwzlVxQ",
-     "kanal": "Big Sis Fun ",
-     "izl": 30823189
-    },
-    {
-     "kanal_id": "UCqWrMIPvX7okWfh7alQrNsw",
-     "kanal": "Wholesome Momo",
-     "izl": 29708058
-    }
-   ],
-   "sorgu": "Pranks",
-   "tarih": "2026-12-09T23:27:32+00:00"
-  },
   "DIY Crafts": {
    "seviye": "orta",
    "pay": 0.2735033285640663,
@@ -703,6 +620,94 @@
    ],
    "sorgu": "Industrial Process",
    "tarih": "2026-12-16T18:57:08+00:00"
+  },
+  "Animation": {
+   "seviye": "orta",
+   "pay": 0.30798866946202413,
+   "toplam": 292163709,
+   "video": 25,
+   "buyuk": 3,
+   "yeniler": [
+    {
+     "kanal_id": "UCpzBGCKMx7ZH1csLCg--4tA",
+     "kanal": "Fact Me? Fact You!",
+     "izl": 45240340
+    },
+    {
+     "kanal_id": "UCwre0LhnUI__JfHLNgvblmQ",
+     "kanal": "Survival 3D Indonesia",
+     "izl": 12755731
+    },
+    {
+     "kanal_id": "UCKowxVj-tVsPM_W8-yfV3qg",
+     "kanal": "Jawed Guns",
+     "izl": 11656094
+    },
+    {
+     "kanal_id": "UCmVcHkIyotu37VgyPi0W0Fg",
+     "kanal": "Mufflet family",
+     "izl": 10589851
+    }
+   ],
+   "sorgu": "3D Animation",
+   "tarih": "2026-12-17T15:04:59+00:00"
+  },
+  "Roblox Animation Shorts": {
+   "seviye": "doymus",
+   "pay": 0.23115142834246935,
+   "toplam": 182290736,
+   "video": 25,
+   "buyuk": 3,
+   "yeniler": [
+    {
+     "kanal_id": "UCi59sOeiZlm-VIL3H-HaRmg",
+     "kanal": "Seyna Ai Story",
+     "izl": 13866466
+    },
+    {
+     "kanal_id": "UCL-1o4MtJO7DNDwoqvqJclA",
+     "kanal": "HelloBasir",
+     "izl": 11286085
+    },
+    {
+     "kanal_id": "UC4ZkGSSki7fMK03n_fVCjaw",
+     "kanal": "Charlie Thomas",
+     "izl": 6124345
+    },
+    {
+     "kanal_id": "UCwihoOV_NhSUq_L-ZxysJkg",
+     "kanal": "Hearthside Drama",
+     "izl": 5925672
+    }
+   ],
+   "sorgu": "Drama Stories",
+   "tarih": "2026-12-17T15:04:59+00:00"
+  },
+  "3D Satisfying Animation": {
+   "seviye": "doymus",
+   "pay": 0.19264845200591543,
+   "toplam": 415160372,
+   "video": 25,
+   "buyuk": 9,
+   "yeniler": [
+    {
+     "kanal_id": "UC8f_Ag0gc3QyJrPuaOzJXNg",
+     "kanal": "SparklePaws | ASMR",
+     "izl": 41887170
+    },
+    {
+     "kanal_id": "UCWXAsCShVUYUfPKJ3WbWlVg",
+     "kanal": "Oreo's Paws",
+     "izl": 16221520
+    },
+    {
+     "kanal_id": "UCYgiZCDBDcv5Zt4nMY4mkcA",
+     "kanal": "Tiaroo Studio",
+     "izl": 7553616
+    }
+   ],
+   "sorgu": "ASMR",
+   "tarih": "2026-12-17T15:04:59+00:00"
   }
  },
  "ceviri": {
