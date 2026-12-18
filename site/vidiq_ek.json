@@ -1,94 +1,6 @@
 {
- "ts": "2026-12-17T15:04:59+00:00",
+ "ts": "2026-12-18T15:00:29+00:00",
  "firsat": {
-  "DIY Crafts": {
-   "seviye": "orta",
-   "pay": 0.2735033285640663,
-   "toplam": 233551611,
-   "video": 25,
-   "buyuk": 5,
-   "yeniler": [
-    {
-     "kanal_id": "UC9eF8k5i14nT0y_D9U-Utiw",
-     "kanal": "Lala DIY",
-     "izl": 17058134
-    },
-    {
-     "kanal_id": "UCjxN7vECQF-1sXYMJEUGS_w",
-     "kanal": "Tina Tifa DIY",
-     "izl": 9257764
-    },
-    {
-     "kanal_id": "UCkmJIqdx75-XO4b3h4cM68Q",
-     "kanal": "Kobi Land",
-     "izl": 4837133
-    },
-    {
-     "kanal_id": "UCzFrrLNK4wGveSZp0_vXkAQ",
-     "kanal": "Her Million Crafts Studio",
-     "izl": 1285327
-    }
-   ],
-   "sorgu": "Paper Crafts",
-   "tarih": "2026-12-11T01:33:49+00:00"
-  },
-  "Kids' Educational Content": {
-   "seviye": "doymus",
-   "pay": 0.0805828733667174,
-   "toplam": 548731128,
-   "video": 25,
-   "buyuk": 14,
-   "yeniler": [
-    {
-     "kanal_id": "UC57Y3UNT7t_KatRhz5y9fqg",
-     "kanal": "Captain Jack Kids Songs",
-     "izl": 29561370
-    },
-    {
-     "kanal_id": "UCpR1AwuIcOF1OCVr32llPeQ",
-     "kanal": "Riki TV (English)",
-     "izl": 7567087
-    },
-    {
-     "kanal_id": "UCxwneFP8mA_Gng2lvw4Bdiw",
-     "kanal": "Chiku Chums Rhymes",
-     "izl": 7089874
-    }
-   ],
-   "sorgu": "Nursery Rhymes & Kids' Songs",
-   "tarih": "2026-12-11T01:33:49+00:00"
-  },
-  "Parenting": {
-   "seviye": "orta",
-   "pay": 0.262006310634964,
-   "toplam": 430229290,
-   "video": 25,
-   "buyuk": 5,
-   "yeniler": [
-    {
-     "kanal_id": "UCJUow5rFGI1qqPuRl62o1Yg",
-     "kanal": "Mimibooz",
-     "izl": 26003911
-    },
-    {
-     "kanal_id": "UCiKwg7sDOe-YiMvSjA43fgw",
-     "kanal": "Baby Labs",
-     "izl": 15167949
-    },
-    {
-     "kanal_id": "UCBhEDSwu7IMQvlaMmFzTg0Q",
-     "kanal": "Baby Luna",
-     "izl": 11553308
-    },
-    {
-     "kanal_id": "UCaUavUdF5bWOJSRvbufZZ0Q",
-     "kanal": "เบบี้ยิ้มหวาน",
-     "izl": 8867582
-    }
-   ],
-   "sorgu": "Baby Humor",
-   "tarih": "2026-12-11T01:33:49+00:00"
-  },
   "Construction Engineering": {
    "seviye": "orta",
    "pay": 0.42147670760640216,
@@ -708,6 +620,84 @@
    ],
    "sorgu": "ASMR",
    "tarih": "2026-12-17T15:04:59+00:00"
+  },
+  "DIY Crafts": {
+   "seviye": "doymus",
+   "pay": 0.058698194292104065,
+   "toplam": 252331510,
+   "video": 25,
+   "buyuk": 2,
+   "yeniler": [
+    {
+     "kanal_id": "UCL4ABce3EuYh03qYc5JETnQ",
+     "kanal": "Pals Toons",
+     "izl": 6840622
+    },
+    {
+     "kanal_id": "UCkmJIqdx75-XO4b3h4cM68Q",
+     "kanal": "Kobi Land",
+     "izl": 6529616
+    },
+    {
+     "kanal_id": "UCzFrrLNK4wGveSZp0_vXkAQ",
+     "kanal": "Her Million Crafts Studio",
+     "izl": 1441166
+    }
+   ],
+   "sorgu": "Paper Crafts",
+   "tarih": "2026-12-18T15:00:29+00:00"
+  },
+  "Kids' Educational Content": {
+   "seviye": "doymus",
+   "pay": 0.10265525553573611,
+   "toplam": 363601238,
+   "video": 25,
+   "buyuk": 10,
+   "yeniler": [
+    {
+     "kanal_id": "UCyXBGvg31_jxrQFfceurZGw",
+     "kanal": "ToomiToons",
+     "izl": 29802817
+    },
+    {
+     "kanal_id": "UCxwneFP8mA_Gng2lvw4Bdiw",
+     "kanal": "Chiku Chums Rhymes",
+     "izl": 7522761
+    }
+   ],
+   "sorgu": "Nursery Rhymes & Kids' Songs",
+   "tarih": "2026-12-18T15:00:29+00:00"
+  },
+  "Home Decor & Indoor Plant Styling": {
+   "seviye": "orta",
+   "pay": 0.2717539981206814,
+   "toplam": 105720233,
+   "video": 25,
+   "buyuk": 2,
+   "yeniler": [
+    {
+     "kanal_id": "UCUQahWAmjk1I81mGbvPeZVA",
+     "kanal": "Sameer Khan",
+     "izl": 9269009
+    },
+    {
+     "kanal_id": "UCGdNH2nhDWFM07gttM6Sg7w",
+     "kanal": "Archimart",
+     "izl": 5701699
+    },
+    {
+     "kanal_id": "UCONXSKrc28lkYzu71xpv3Ug",
+     "kanal": "고부극장",
+     "izl": 4791792
+    },
+    {
+     "kanal_id": "UCkyd55Eib-57qJMDM16o5qQ",
+     "kanal": "Morandi Epoxy and Coating Manufacturer Director",
+     "izl": 2957331
+    }
+   ],
+   "sorgu": "Interior Design",
+   "tarih": "2026-12-18T15:00:29+00:00"
   }
  },
  "ceviri": {
