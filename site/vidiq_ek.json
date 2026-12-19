@@ -1,78 +1,6 @@
 {
- "ts": "2026-12-18T15:00:29+00:00",
+ "ts": "2026-12-19T14:10:41+00:00",
  "firsat": {
-  "Construction Engineering": {
-   "seviye": "orta",
-   "pay": 0.42147670760640216,
-   "toplam": 86092805,
-   "video": 25,
-   "buyuk": 4,
-   "yeniler": [
-    {
-     "kanal_id": "UCYk3J7XdJiS_CJxqM7H7QrA",
-     "kanal": "𝐌𝐔𝐊𝐄𝐒𝐇 𝐄𝐗𝐎𝐏𝐑𝐄𝐓𝐎𝐑",
-     "izl": 11195364
-    },
-    {
-     "kanal_id": "UCtVqoZWNxOVDv3s5dLNRbFA",
-     "kanal": "Excavator Toons",
-     "izl": 4514455
-    },
-    {
-     "kanal_id": "UCjaVGuJFxbq5ThKyI5x_9mg",
-     "kanal": "Fangge888",
-     "izl": 4368996
-    },
-    {
-     "kanal_id": "UCzITgS4gDhyXoPHr0cJmUZA",
-     "kanal": "MechWorks 3D",
-     "izl": 2786266
-    }
-   ],
-   "sorgu": "Heavy Machinery",
-   "tarih": "2026-12-12T01:30:59+00:00"
-  },
-  "Sports": {
-   "seviye": "doymus",
-   "pay": 0.0,
-   "toplam": 288298476,
-   "video": 25,
-   "buyuk": 8,
-   "yeniler": [],
-   "sorgu": "Football (Soccer)",
-   "tarih": "2026-12-12T01:30:59+00:00"
-  },
-  "Funny Kids Content": {
-   "seviye": "bos",
-   "pay": 0.6627364661251919,
-   "toplam": 142621221,
-   "video": 25,
-   "buyuk": 4,
-   "yeniler": [
-    {
-     "kanal_id": "UCa9B0WoiRy1Dru9xiAhcywQ",
-     "kanal": "𝗧𝗶𝗻𝘆 𝗙𝗮𝗺𝗶𝗹𝘆 𝗙𝘂𝗻",
-     "izl": 19954357
-    },
-    {
-     "kanal_id": "UCPb1koLFtBBSwX5ZPFN4Yxw",
-     "kanal": "Bubblino Family",
-     "izl": 11608628
-    },
-    {
-     "kanal_id": "UCmVcHkIyotu37VgyPi0W0Fg",
-     "kanal": "Mufflet family",
-     "izl": 8339289
-    },
-    {
-     "kanal_id": "UCKK7ENNx5IDRsKVmT_EDSAg",
-     "kanal": "segreteria scuola",
-     "izl": 8094434
-    }
-   ],
-   "sorgu": "Parenting Humor",
-   "tarih": "2026-12-12T01:30:59+00:00"
-  },
   "Educational Animation": {
    "seviye": "doymus",
    "pay": 0.18695180106518003,
@@ -698,6 +626,99 @@
    ],
    "sorgu": "Interior Design",
    "tarih": "2026-12-18T15:00:29+00:00"
+  },
+  "Funny Kids Content": {
+   "seviye": "bos",
+   "pay": 0.675158806128693,
+   "toplam": 280391729,
+   "video": 25,
+   "buyuk": 2,
+   "yeniler": [
+    {
+     "kanal_id": "UCsoMDcqxzNlJvCHwfs_NVaw",
+     "kanal": "AI Curious ListsAI",
+     "izl": 53374642
+    },
+    {
+     "kanal_id": "UChSvW0ZPtjHzvH3CB36RQ6Q",
+     "kanal": "xuezhenzhu",
+     "izl": 30278786
+    },
+    {
+     "kanal_id": "UCa9B0WoiRy1Dru9xiAhcywQ",
+     "kanal": "𝗧𝗶𝗻𝘆 𝗙𝗮𝗺𝗶𝗹𝘆 𝗙𝘂𝗻",
+     "izl": 20880892
+    },
+    {
+     "kanal_id": "UC3Vz1cFnFQHGjkarDbRKHMw",
+     "kanal": "EVERLY MOMENTS USA",
+     "izl": 14514229
+    }
+   ],
+   "sorgu": "Parenting Humor",
+   "tarih": "2026-12-19T14:10:41+00:00"
+  },
+  "Plant Grafting": {
+   "seviye": "bos",
+   "pay": 0.6035932525719059,
+   "toplam": 34170768,
+   "video": 25,
+   "buyuk": 0,
+   "yeniler": [
+    {
+     "kanal_id": "UCzmswVZ_p9RtONiM8x0ce0w",
+     "kanal": "Siti Muyasaroh",
+     "izl": 11291970
+    },
+    {
+     "kanal_id": "UCXBsxl7MntSVWFCyaY3E62A",
+     "kanal": "Chhaya Vibes ",
+     "izl": 3217066
+    },
+    {
+     "kanal_id": "UCNfnb_wzTScBQVpS3PtXuNA",
+     "kanal": "TunasMuda🌳",
+     "izl": 2051544
+    },
+    {
+     "kanal_id": "UC-WYHtS14or44Vj1T8EQIMQ",
+     "kanal": "Aura Adnans",
+     "izl": 921377
+    }
+   ],
+   "sorgu": "Plant Propagation",
+   "tarih": "2026-12-19T14:10:41+00:00"
+  },
+  "Historical City Development Documentaries": {
+   "seviye": "bos",
+   "pay": 0.5204841738932277,
+   "toplam": 6880751,
+   "video": 25,
+   "buyuk": 2,
+   "yeniler": [
+    {
+     "kanal_id": "UCzElUZEK3zZjN2GQdxUqmMQ",
+     "kanal": "WhoMan-History",
+     "izl": 1163358
+    },
+    {
+     "kanal_id": "UCDdZIJ4NeHAHV7KBecsx-Og",
+     "kanal": "urban globe",
+     "izl": 276585
+    },
+    {
+     "kanal_id": "UC0_RvJaYbmilgYuax8Zbtxg",
+     "kanal": "Colorado Revealed",
+     "izl": 184297
+    },
+    {
+     "kanal_id": "UCRCY_kJZdZUAI4S9IGRAFRQ",
+     "kanal": "Rural Travel TV",
+     "izl": 77713
+    }
+   ],
+   "sorgu": "Urban History",
+   "tarih": "2026-12-19T14:10:41+00:00"
   }
  },
  "ceviri": {
