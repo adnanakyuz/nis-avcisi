@@ -1,94 +1,6 @@
 {
- "ts": "2026-12-19T14:10:41+00:00",
+ "ts": "2026-12-20T14:32:49+00:00",
  "firsat": {
-  "Educational Animation": {
-   "seviye": "doymus",
-   "pay": 0.18695180106518003,
-   "toplam": 6823823,
-   "video": 25,
-   "buyuk": 4,
-   "yeniler": [
-    {
-     "kanal_id": "UCUtgu3y0PqQAuvQNADsNszw",
-     "kanal": "Scholvin360",
-     "izl": 530902
-    },
-    {
-     "kanal_id": "UCoyomlMGeT2dQWVveaQ-f5Q",
-     "kanal": "Eeswar Insights",
-     "izl": 195405
-    },
-    {
-     "kanal_id": "UCzVbZO0Vxy7a6RHpG691A_A",
-     "kanal": "Anatomica",
-     "izl": 185698
-    },
-    {
-     "kanal_id": "UCypJQfBRvHLjRr1CifI8L-Q",
-     "kanal": "Gautam's Campus",
-     "izl": 69260
-    }
-   ],
-   "sorgu": "Science Explanations",
-   "tarih": "2026-12-13T00:07:47+00:00"
-  },
-  "General Interest Fact Shorts": {
-   "seviye": "doymus",
-   "pay": 0.1325250924172604,
-   "toplam": 169973660,
-   "video": 25,
-   "buyuk": 3,
-   "yeniler": [
-    {
-     "kanal_id": "UCUaCSdls1K2IYBx-SLMzWTA",
-     "kanal": "Meanwhilefact",
-     "izl": 7252569
-    },
-    {
-     "kanal_id": "UCTbW_SfiOHpvNyrAa-GYgNQ",
-     "kanal": "Zap Facts",
-     "izl": 4614136
-    },
-    {
-     "kanal_id": "UCb2LqGao3_aEOQ9kuMRqIZg",
-     "kanal": "Dharmendra Sir Shorts",
-     "izl": 4104536
-    },
-    {
-     "kanal_id": "UCghljl4Dnu042ZFSUH-zyJw",
-     "kanal": "Earth in Shell",
-     "izl": 3562387
-    }
-   ],
-   "sorgu": "Science Facts",
-   "tarih": "2026-12-13T00:07:47+00:00"
-  },
-  "Educational Facts": {
-   "seviye": "doymus",
-   "pay": 0.13118507644226218,
-   "toplam": 203723432,
-   "video": 25,
-   "buyuk": 10,
-   "yeniler": [
-    {
-     "kanal_id": "UC1PIYruijr5jk5k6uyRZ_Lw",
-     "kanal": "How It Works 3D ",
-     "izl": 16091126
-    },
-    {
-     "kanal_id": "UCrPx1ptP1v1jufvU5LXNbBQ",
-     "kanal": "Timer Yoddha",
-     "izl": 5607016
-    },
-    {
-     "kanal_id": "UCIAJfxxSGtBZ_izj_lBJQ6g",
-     "kanal": "Astravexis",
-     "izl": 5027332
-    }
-   ],
-   "sorgu": "Science",
-   "tarih": "2026-12-13T00:07:47+00:00"
-  },
   "Industrial Manufacturing": {
    "seviye": "doymus",
    "pay": 0.15934468516227526,
@@ -719,6 +631,94 @@
    ],
    "sorgu": "Urban History",
    "tarih": "2026-12-19T14:10:41+00:00"
+  },
+  "Educational Animation": {
+   "seviye": "orta",
+   "pay": 0.46404977395378977,
+   "toplam": 5366823,
+   "video": 25,
+   "buyuk": 5,
+   "yeniler": [
+    {
+     "kanal_id": "UCoqGlk44MjwcmF9P06WbQ7A",
+     "kanal": "Infinity Tales ",
+     "izl": 760928
+    },
+    {
+     "kanal_id": "UCUtgu3y0PqQAuvQNADsNszw",
+     "kanal": "Scholvin360",
+     "izl": 552922
+    },
+    {
+     "kanal_id": "UCTIH131_oD_HOD27c8_z8Gg",
+     "kanal": "Roki Explains",
+     "izl": 305796
+    },
+    {
+     "kanal_id": "UCoyomlMGeT2dQWVveaQ-f5Q",
+     "kanal": "Eeswar Insights",
+     "izl": 206237
+    }
+   ],
+   "sorgu": "Science Explanations",
+   "tarih": "2026-12-20T14:32:49+00:00"
+  },
+  "General Interest Fact Shorts": {
+   "seviye": "orta",
+   "pay": 0.2618803623961263,
+   "toplam": 159326979,
+   "video": 25,
+   "buyuk": 3,
+   "yeniler": [
+    {
+     "kanal_id": "UCUaCSdls1K2IYBx-SLMzWTA",
+     "kanal": "Meanwhilefact",
+     "izl": 13190963
+    },
+    {
+     "kanal_id": "UCTbW_SfiOHpvNyrAa-GYgNQ",
+     "kanal": "Zap Facts",
+     "izl": 5778543
+    },
+    {
+     "kanal_id": "UCNoDZ-MV1WWudJn_72oEhxw",
+     "kanal": "Bhajna Curious",
+     "izl": 4704898
+    },
+    {
+     "kanal_id": "UCb2LqGao3_aEOQ9kuMRqIZg",
+     "kanal": "Dharmendra Sir Shorts",
+     "izl": 4324859
+    }
+   ],
+   "sorgu": "Science Facts",
+   "tarih": "2026-12-20T14:32:49+00:00"
+  },
+  "Educational Facts": {
+   "seviye": "doymus",
+   "pay": 0.12292267858399107,
+   "toplam": 177953143,
+   "video": 25,
+   "buyuk": 8,
+   "yeniler": [
+    {
+     "kanal_id": "UCUaCSdls1K2IYBx-SLMzWTA",
+     "kanal": "Meanwhilefact",
+     "izl": 13190963
+    },
+    {
+     "kanal_id": "UCLGLO67bfhxME-CI29-3jrA",
+     "kanal": "Until It's Made",
+     "izl": 4494883
+    },
+    {
+     "kanal_id": "UCG_F_VQNjuzPwJP2ETmCgVg",
+     "kanal": "OddMath",
+     "izl": 4188631
+    }
+   ],
+   "sorgu": "Science",
+   "tarih": "2026-12-20T14:32:49+00:00"
   }
  },
  "ceviri": {
