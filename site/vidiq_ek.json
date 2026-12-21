@@ -1,99 +1,6 @@
 {
- "ts": "2026-12-20T14:32:49+00:00",
+ "ts": "2026-12-21T17:55:07+00:00",
  "firsat": {
-  "Industrial Manufacturing": {
-   "seviye": "doymus",
-   "pay": 0.15934468516227526,
-   "toplam": 75557575,
-   "video": 25,
-   "buyuk": 6,
-   "yeniler": [
-    {
-     "kanal_id": "UCe5r5JY9g2DHB8C5qPajRqw",
-     "kanal": "AtlasVicky",
-     "izl": 5445543
-    },
-    {
-     "kanal_id": "UC-XIKh36b9I8Y9X6KqKUYIw",
-     "kanal": "Behind The Things 🔍",
-     "izl": 2437925
-    },
-    {
-     "kanal_id": "UCn0S5Zr3t7Q4uZ2XHzJ7kmw",
-     "kanal": "SHAKIR ASMR",
-     "izl": 2145880
-    },
-    {
-     "kanal_id": "UCl9pQTyZcrGFmcL01w1hl1g",
-     "kanal": "Process Hub",
-     "izl": 1649603
-    }
-   ],
-   "sorgu": "Food Processing",
-   "tarih": "2026-12-13T23:47:45+00:00"
-  },
-  "History Documentary": {
-   "seviye": "doymus",
-   "pay": 0.1925264711256661,
-   "toplam": 12390104,
-   "video": 25,
-   "buyuk": 4,
-   "yeniler": [
-    {
-     "kanal_id": "UClwAHdvmB8Zl8qLT1eCSoQg",
-     "kanal": "Artelic",
-     "izl": 767991
-    },
-    {
-     "kanal_id": "UCPv_S2tPyj8Nr5q-uXAkFJQ",
-     "kanal": "Forgotten Truths ",
-     "izl": 587284
-    },
-    {
-     "kanal_id": "UC177sDVYx0o7MgsZ-CJKIdw",
-     "kanal": "ICONIX",
-     "izl": 508412
-    },
-    {
-     "kanal_id": "UCHaE4WR7T9sDxk0CVq0T7fQ",
-     "kanal": "MUTE",
-     "izl": 268208
-    }
-   ],
-   "sorgu": "Historical Figures",
-   "tarih": "2026-12-13T23:47:45+00:00"
-  },
-  "Historical Documentary Shorts": {
-   "seviye": "orta",
-   "pay": 0.2620167997002797,
-   "toplam": 150035891,
-   "video": 25,
-   "buyuk": 7,
-   "yeniler": [
-    {
-     "kanal_id": "UCPHYLJ0gdwUx6b0-Aj67YIA",
-     "kanal": "MadeMind🧠🏭",
-     "izl": 12966449
-    },
-    {
-     "kanal_id": "UCmLreMvpBkeC36LVU31V9LA",
-     "kanal": "clio",
-     "izl": 8875434
-    },
-    {
-     "kanal_id": "UCfLswfQ2DV09kxiDYsnb08w",
-     "kanal": "Got It",
-     "izl": 5797155
-    },
-    {
-     "kanal_id": "UCmiXnJJE9anrpgQoUMf7WBw",
-     "kanal": "Stories Unarchived",
-     "izl": 2778450
-    }
-   ],
-   "sorgu": "Ancient History",
-   "tarih": "2026-12-13T23:47:45+00:00"
-  },
   "Science Education": {
    "seviye": "orta",
    "pay": 0.4137215864896401,
@@ -719,6 +626,99 @@
    ],
    "sorgu": "Science",
    "tarih": "2026-12-20T14:32:49+00:00"
+  },
+  "Industrial Manufacturing": {
+   "seviye": "doymus",
+   "pay": 0.1933474835108313,
+   "toplam": 75769132,
+   "video": 25,
+   "buyuk": 10,
+   "yeniler": [
+    {
+     "kanal_id": "UCdQu4yKh-n8QtrDf2DPnnxQ",
+     "kanal": "The Village Feast",
+     "izl": 3325470
+    },
+    {
+     "kanal_id": "UC-XIKh36b9I8Y9X6KqKUYIw",
+     "kanal": "Behind The Things 🔍",
+     "izl": 2655785
+    },
+    {
+     "kanal_id": "UCP6i8qWtK4cL3Cp2tiPqzXA",
+     "kanal": "Kumkum 009",
+     "izl": 2441835
+    },
+    {
+     "kanal_id": "UCwD7D64KLZTajO9ivgbjoZQ",
+     "kanal": "Twistzen",
+     "izl": 2264796
+    }
+   ],
+   "sorgu": "Food Processing",
+   "tarih": "2026-12-21T17:55:07+00:00"
+  },
+  "History Documentary": {
+   "seviye": "orta",
+   "pay": 0.32149743635651934,
+   "toplam": 4557576,
+   "video": 25,
+   "buyuk": 6,
+   "yeniler": [
+    {
+     "kanal_id": "UClwAHdvmB8Zl8qLT1eCSoQg",
+     "kanal": "Artelic",
+     "izl": 809681
+    },
+    {
+     "kanal_id": "UCHaE4WR7T9sDxk0CVq0T7fQ",
+     "kanal": "MUTE",
+     "izl": 340500
+    },
+    {
+     "kanal_id": "UCuX7Z8wwQ8V7lzyztT-IBcA",
+     "kanal": "Data Verse",
+     "izl": 108758
+    },
+    {
+     "kanal_id": "UCUoypoAAxkelj5dSmnCd0HQ",
+     "kanal": "Legends Revealed",
+     "izl": 104271
+    }
+   ],
+   "sorgu": "Historical Figures",
+   "tarih": "2026-12-21T17:55:07+00:00"
+  },
+  "Historical Documentary Shorts": {
+   "seviye": "orta",
+   "pay": 0.4336938257936708,
+   "toplam": 81819002,
+   "video": 25,
+   "buyuk": 2,
+   "yeniler": [
+    {
+     "kanal_id": "UCmLreMvpBkeC36LVU31V9LA",
+     "kanal": "clio",
+     "izl": 10937873
+    },
+    {
+     "kanal_id": "UCEH2uEGUZBTus_YGf_o_uQg",
+     "kanal": "Wilder Ages",
+     "izl": 3161453
+    },
+    {
+     "kanal_id": "UCmFkdGZ1mm4Az4hRL7-S_hw",
+     "kanal": "Ember & Fern",
+     "izl": 3043378
+    },
+    {
+     "kanal_id": "UCZESpAgoy-aXb_9abtM_GhA",
+     "kanal": "Empire Snacks",
+     "izl": 2664638
+    }
+   ],
+   "sorgu": "Ancient History",
+   "tarih": "2026-12-21T17:55:07+00:00"
   }
  },
  "ceviri": {
