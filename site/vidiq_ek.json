@@ -1,99 +1,6 @@
 {
- "ts": "2026-12-22T15:53:02+00:00",
+ "ts": "2026-12-23T15:47:45+00:00",
  "firsat": {
-  "Commentary": {
-   "seviye": "doymus",
-   "pay": 0.138557929461283,
-   "toplam": 2429049,
-   "video": 25,
-   "buyuk": 4,
-   "yeniler": [
-    {
-     "kanal_id": "UC01HUR7yvacaLPejyewbNjw",
-     "kanal": "jyn",
-     "izl": 60577
-    },
-    {
-     "kanal_id": "UCwgKwGHZh7J5JKLthzLyfbg",
-     "kanal": "Vance peters ",
-     "izl": 44647
-    },
-    {
-     "kanal_id": "UCAZg_TBzhQH52Ze5svV9tsg",
-     "kanal": "Lexi getlexxified",
-     "izl": 40151
-    },
-    {
-     "kanal_id": "UCHt3qPDpder0R_ZKsQ2JZuA",
-     "kanal": "Aditya army 100K",
-     "izl": 30588
-    }
-   ],
-   "sorgu": "Wholesome Content",
-   "tarih": "2026-12-16T03:44:06+00:00"
-  },
-  "Educational Documentary": {
-   "seviye": "bos",
-   "pay": 0.8159863530596251,
-   "toplam": 18196020,
-   "video": 25,
-   "buyuk": 1,
-   "yeniler": [
-    {
-     "kanal_id": "UCJzFr_JrN6XQipnzq-bJ8gA",
-     "kanal": "Brain Buffet ",
-     "izl": 10743202
-    },
-    {
-     "kanal_id": "UCNh9mysPkubYQl9bn2z6A1g",
-     "kanal": "The Unlearning Dad",
-     "izl": 1551448
-    },
-    {
-     "kanal_id": "UCBsnbJa5_dFTbS5DTZAhwIQ",
-     "kanal": "Watch Historical Events",
-     "izl": 931235
-    },
-    {
-     "kanal_id": "UCXc0khR5UkHYp5o0tyDaR_A",
-     "kanal": "Stories hub",
-     "izl": 436644
-    }
-   ],
-   "sorgu": "Natural History",
-   "tarih": "2026-12-16T03:44:06+00:00"
-  },
-  "Children's 3D Animal Animation": {
-   "seviye": "doymus",
-   "pay": 0.019593728165561937,
-   "toplam": 10774264,
-   "video": 25,
-   "buyuk": 4,
-   "yeniler": [
-    {
-     "kanal_id": "UCCCa2880yRT82AyYKrAwkBw",
-     "kanal": "WorldofCocoBaby🐣🐣",
-     "izl": 155912
-    },
-    {
-     "kanal_id": "UCi_2bww4LlXcUHiLacEhP0g",
-     "kanal": "UnravelVerse",
-     "izl": 34314
-    },
-    {
-     "kanal_id": "UCKE06gtEQMLC2VuW179Kdkg",
-     "kanal": "Animal Stories sound",
-     "izl": 4548
-    },
-    {
-     "kanal_id": "UCqyykjhE69rJ5AhUIHYrokg",
-     "kanal": "ZOOFUN TV ",
-     "izl": 2276
-    }
-   ],
-   "sorgu": "Educational Animal Content",
-   "tarih": "2026-12-16T03:44:06+00:00"
-  },
   "Educational Explainer Videos": {
    "seviye": "doymus",
    "pay": 0.14450383540970543,
@@ -719,6 +626,99 @@
    ],
    "sorgu": "Psychological Phenomena",
    "tarih": "2026-12-22T15:53:02+00:00"
+  },
+  "Commentary": {
+   "seviye": "doymus",
+   "pay": 0.13808482473264092,
+   "toplam": 3221136,
+   "video": 25,
+   "buyuk": 4,
+   "yeniler": [
+    {
+     "kanal_id": "UCjPmdK_5ZOmoilLd0IMf3sA",
+     "kanal": "Sadie",
+     "izl": 115888
+    },
+    {
+     "kanal_id": "UCwgKwGHZh7J5JKLthzLyfbg",
+     "kanal": "Vance peters ",
+     "izl": 70556
+    },
+    {
+     "kanal_id": "UCAZg_TBzhQH52Ze5svV9tsg",
+     "kanal": "Lexi getlexxified",
+     "izl": 40368
+    },
+    {
+     "kanal_id": "UCHt3qPDpder0R_ZKsQ2JZuA",
+     "kanal": "Aditya army 100K",
+     "izl": 31575
+    }
+   ],
+   "sorgu": "Wholesome Content",
+   "tarih": "2026-12-23T15:47:45+00:00"
+  },
+  "Educational Documentary": {
+   "seviye": "doymus",
+   "pay": 0.2278724316525493,
+   "toplam": 19861604,
+   "video": 25,
+   "buyuk": 2,
+   "yeniler": [
+    {
+     "kanal_id": "UCBsnbJa5_dFTbS5DTZAhwIQ",
+     "kanal": "Watch Historical Events",
+     "izl": 2206872
+    },
+    {
+     "kanal_id": "UCcGPzW8IjeBCn6tYkrGpx5g",
+     "kanal": "Curiozity166",
+     "izl": 829185
+    },
+    {
+     "kanal_id": "UCXc0khR5UkHYp5o0tyDaR_A",
+     "kanal": "Stories hub",
+     "izl": 736289
+    },
+    {
+     "kanal_id": "UCV8RnLtHn8BmOhqczMgK3pw",
+     "kanal": "Mo films",
+     "izl": 251960
+    }
+   ],
+   "sorgu": "Natural History",
+   "tarih": "2026-12-23T15:47:45+00:00"
+  },
+  "Children's 3D Animal Animation": {
+   "seviye": "doymus",
+   "pay": 0.009105684018568934,
+   "toplam": 20745833,
+   "video": 25,
+   "buyuk": 5,
+   "yeniler": [
+    {
+     "kanal_id": "UCCCa2880yRT82AyYKrAwkBw",
+     "kanal": "WorldofCocoBaby🐣🐣",
+     "izl": 167285
+    },
+    {
+     "kanal_id": "UCKE06gtEQMLC2VuW179Kdkg",
+     "kanal": "Real Animals Zoo_123",
+     "izl": 4751
+    },
+    {
+     "kanal_id": "UC4OflRUPSVwt6JwZjJF2uRQ",
+     "kanal": "Çocuk Sayfaları",
+     "izl": 3113
+    },
+    {
+     "kanal_id": "UCI-nm22nMa_Ne7LIaBqgmmw",
+     "kanal": "8K EARTH WILD",
+     "izl": 3056
+    }
+   ],
+   "sorgu": "Educational Animal Content",
+   "tarih": "2026-12-23T15:47:45+00:00"
   }
  },
  "ceviri": {
