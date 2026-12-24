@@ -402,7 +402,7 @@ def bolum_html(na, veri, simdi=None):
             return ""
         ad = max(adaylar)[3]
         f, v = alanlar[ad], ornek.get(ad)
-        ek = (f' Örneğin {kisa(v["abone"])} aboneli {e(v["kanal"])}, tek videoyla {kisa(v["izlenme"])} izlendi.' if v else "")
+        ek = (f' Örneğin {kisa(v["abone"])} aboneli {na.kanal_ad(v["kanal_id"], v["kanal"])}, tek videoyla {kisa(v["izlenme"])} izlendi.' if v else "")
         dugme_v = (f'<a class="gir" href="{na.video_link(v["id"])}" target="_blank" rel="noopener">Örnek videoyu aç</a>' if v else "")
         return (f'<div class="firsat">{gorunum.odul_html(f, sinif="para")}<div class="metin-ic"><span class="ust">Günün fırsatı</span>'
                 f'<h3>{e(ad)}</h3><p>Son 30 günde bu konudaki izlenmenin %{round(f["pay"] * 100)} kadarı küçük kanallara gitti.{ek}</p>'
@@ -421,7 +421,7 @@ def bolum_html(na, veri, simdi=None):
         l = [v for v in yz if v["etki"] == etki][:5]
         satirlar = "".join(
             f'<li><a href="{na.video_link(v["id"])}" target="_blank" rel="noopener"><b>{e(v.get("tr") or v["baslik"])}</b></a>'
-            f'<span class="kucuk">{kisa(v["abone"])} aboneyle {kisa(v["izlenme"])} izlenme · {e(v["kanal"])}</span></li>' for v in l)
+            f'<span class="kucuk">{kisa(v["abone"])} aboneyle {kisa(v["izlenme"])} izlenme · {na.kanal_ad(v["kanal_id"], v["kanal"])}</span></li>' for v in l)
         return (f'<article class="kart bolum"><h3>{baslik}</h3>'
                 + (f'<ul class="satirlar">{satirlar}</ul>' if l else '<p class="bos-not">Bu taramada çıkmadı.</p>') + '</article>')
 
@@ -447,7 +447,7 @@ def bolum_html(na, veri, simdi=None):
             f'<span class="vic" style="display:block">{na.baslik_html(v["baslik"], v.get("tr"))}</span></a>'
             f'<div class="sayilar"><div><b>{kisa(v["izlenme"])}</b>izlenme</div><div><b>{kisa(v["abone"])}</b>abone</div>'
             f'<div class="one"><b>{kisa(v["kat"])}×</b>abonesinin katı</div></div>'
-            f'<p class="kunye"><b>{e(v["kanal"])}</b>, {_gun_once(na, v["yayin_ts"], simdi)}{normal_metni}</p>'
+            f'<p class="kunye"><b>{na.kanal_ad(v["kanal_id"], v["kanal"])}</b>, {_gun_once(na, v["yayin_ts"], simdi)}{normal_metni}</p>'
             f'<div class="rzs" style="margin-top:10px">'
             + {"arti": '<span class="rz yeni">🟢 Artısı</span>', "eksi": '<span class="rz hiz">🔴 Eksisi</span>'}.get(v["etki"], "")
             + ('<span class="rz yeni">🆕 Bugün bulundu</span>' if yeni else "") + "</div>" + alan_serit(alan) +

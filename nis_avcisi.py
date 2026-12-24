@@ -1097,6 +1097,12 @@ def kanal_link(kid):
     return f"https://www.youtube.com/channel/{kid}"
 
 
+def kanal_ad(kid, ad):
+    """Kanal adı: her yerde tıklanınca doğrudan kanalın YouTube sayfasına gider."""
+    ad = html.escape(ad or "")
+    return f'<a class="kanal-ad" href="{kanal_link(kid)}" target="_blank" rel="noopener">{ad}</a>' if kid else ad
+
+
 def video_link(vid):
     return f"https://www.youtube.com/watch?v={vid}"
 
@@ -1900,7 +1906,7 @@ def rapor(sonuc, nisler, a, yol, harcanan, kok=""):
                 f'<img src="{e(x["kapak"])}" alt="" loading="lazy"><span>' + baslik_html(x["baslik"], tr.get(x["baslik"]))
                 + f'<span class="kucuk">🌲 <b>{ay} ay önce</b> yüklendi · {kisa(x["izlenme"])} izlenme · '
                   f'ortalama günde {kisa(x["gunluk_ort"])}</span>{canli}</span></a>'
-                f'<p class="one-neden">{bayrak(x["ulke"])} <b>{e(x["kanal"])}</b> · {abone} · '
+                f'<p class="one-neden">{bayrak(x["ulke"])} <b>{kanal_ad(x["kanal_id"], x["kanal"])}</b> · {abone} · '
                 f'Konusu: <b>{cevirili(konusu)}</b>'
                 + (f' · <span class="rz kz {kazanc}">{KAZANC_ETIKET[kazanc]}</span>' if kazanc else "") + '</p>'
                 f'<div class="eylem"><a class="gir" href="{kanal_link(x["kanal_id"])}" target="_blank" rel="noopener">'
@@ -2019,9 +2025,9 @@ def rapor(sonuc, nisler, a, yol, harcanan, kok=""):
         return (f'<article class="kart nis"><div class="nis-ust"><span class="nis-ad">{cevirili(n["terim"])}</span>{durum}{gorunum.odul_html(n.get("firsat"), kok)}</div>'
                 f'<dl class="bilgi">{firsat}'
                 f'<dt>Nereden çıktı</dt><dd><a href="{video_link(ilk["id"])}" target="_blank" rel="noopener">“{e((tr.get(ilk["baslik"]) or ilk["baslik"])[:90])}”</a>'
-                f' · {e(ilk["kanal"])} · {gun_once(ilk["yayin_ts"])}</dd>'
+                f' · {kanal_ad(ilk["kanal_id"], ilk["kanal"])} · {gun_once(ilk["yayin_ts"])}</dd>'
                 f'<dt>Kaç kanal yapıyor</dt><dd><b>{n["kanal_sayisi"]} küçük kanal</b> · {n["video_sayisi"]} video · toplam {kisa(n["toplam"])} izlenme</dd>'
-                f'<dt>En hızlısı</dt><dd>{e(hizli["kanal"])} · saatte {kisa(hizli["saatlik"])} izlenme</dd>'
+                f'<dt>En hızlısı</dt><dd>{kanal_ad(hizli["kanal_id"], hizli["kanal"])} · saatte {kisa(hizli["saatlik"])} izlenme</dd>'
                 f'<dt>Tür</dt><dd>{tur} · {e(n["kategori"])}</dd>'
                 f'</dl><div class="cipler">{cipler}</div>{fikir_html(n["terim"])}</article>')
 
@@ -2087,10 +2093,11 @@ def rapor(sonuc, nisler, a, yol, harcanan, kok=""):
         # Sıra dışı videolar + kapak ilhamı
         sd = sira_disi(sonuc)
         sd_html = "".join(
-            f'<a class="video sd" href="{video_link(v["id"])}" target="_blank" rel="noopener">'
+            f'<div class="sd-oge"><a class="video sd" href="{video_link(v["id"])}" target="_blank" rel="noopener">'
             f'<img src="{e(v["kapak"])}" alt="" loading="lazy"><span>' + baslik_html(v["baslik"], tr.get(v["baslik"]))
             + f'<span class="kucuk"><b class="kat">{v["oran"]:.0f}× normal</b> · {kisa(v["izlenme"])} izlenme · '
-              f'kanalın normali {kisa(v["normal"])} · {bayrak(v["ulke"])} {e(v["kanal"])}</span></span></a>'
+              f'kanalın normali {kisa(v["normal"])}</span></span></a>'
+              f'<p class="sd-kanal">{bayrak(v["ulke"])} {kanal_ad(v["kanal_id"], v["kanal"])}</p></div>'
             for v in sd)
         govde += ('<section id="sira-disi"><h2>🎯 Sıra dışı videolar</h2><p class="alt-baslik">Kanalının normalinin '
                   'kat kat üstünde izlenen videolar. Bir konunun tuttuğunun en net işareti.</p>'

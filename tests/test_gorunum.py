@@ -1,5 +1,6 @@
 """Görünüm: para ödülü eşikleri, emoji sadeleştirme, menü ve hazır sayfayı yeniden giydirme."""
 import os
+import re
 import sys
 import unittest
 
@@ -56,6 +57,29 @@ class Sayfa(unittest.TestCase):
             self.assertEqual(bir.count(parca), ilk.count(parca), parca)
         self.assertEqual(bir.count("data-id="), ilk.count("data-id="))
         self.assertNotIn("@KOK@", bir)
+
+
+class Baglanti(unittest.TestCase):
+    def test_kanal_ad(self):
+        a = NA.kanal_ad("UC" + "x" * 22, "A & <B>")
+        self.assertIn('href="https://www.youtube.com/channel/UC' + "x" * 22 + '"', a)
+        self.assertIn(">A &amp; &lt;B&gt;</a>", a)
+        self.assertEqual(NA.kanal_ad("", "Ad"), "Ad")
+
+    def test_sayfada_duz_yazi_kanal_adi_kalmadi(self):
+        with open(os.path.join(KOK, "site", "index.html"), encoding="utf8") as d:
+            s = d.read()
+        for desen in (r'<dt>En hızlısı</dt><dd>(?!<a )', r'<p class="kunye"><b>(?!<a )', r'<p class="sd-kanal">\S+ (?!<a )',
+                      r'kanalın normali [\d.]+[KM]? · '):
+            self.assertIsNone(re.search(desen, s), desen)
+
+    def test_ic_ice_baglanti_yok(self):
+        with open(os.path.join(KOK, "site", "index.html"), encoding="utf8") as d:
+            s = re.sub(r"<script>.*?</script>", "", d.read(), flags=re.S)
+        acik = 0
+        for et in re.findall(r"<a[ >]|</a>", s):
+            acik += -1 if et == "</a>" else 1
+            self.assertIn(acik, (0, 1))
 
 
 if __name__ == "__main__":
