@@ -1,94 +1,6 @@
 {
- "ts": "2026-12-24T08:30:05+00:00",
+ "ts": "2026-12-24T15:42:31+00:00",
  "firsat": {
-  "Animation": {
-   "seviye": "orta",
-   "pay": 0.30798866946202413,
-   "toplam": 292163709,
-   "video": 25,
-   "buyuk": 3,
-   "yeniler": [
-    {
-     "kanal_id": "UCpzBGCKMx7ZH1csLCg--4tA",
-     "kanal": "Fact Me? Fact You!",
-     "izl": 45240340
-    },
-    {
-     "kanal_id": "UCwre0LhnUI__JfHLNgvblmQ",
-     "kanal": "Survival 3D Indonesia",
-     "izl": 12755731
-    },
-    {
-     "kanal_id": "UCKowxVj-tVsPM_W8-yfV3qg",
-     "kanal": "Jawed Guns",
-     "izl": 11656094
-    },
-    {
-     "kanal_id": "UCmVcHkIyotu37VgyPi0W0Fg",
-     "kanal": "Mufflet family",
-     "izl": 10589851
-    }
-   ],
-   "sorgu": "3D Animation",
-   "tarih": "2026-12-17T15:04:59+00:00"
-  },
-  "Roblox Animation Shorts": {
-   "seviye": "doymus",
-   "pay": 0.23115142834246935,
-   "toplam": 182290736,
-   "video": 25,
-   "buyuk": 3,
-   "yeniler": [
-    {
-     "kanal_id": "UCi59sOeiZlm-VIL3H-HaRmg",
-     "kanal": "Seyna Ai Story",
-     "izl": 13866466
-    },
-    {
-     "kanal_id": "UCL-1o4MtJO7DNDwoqvqJclA",
-     "kanal": "HelloBasir",
-     "izl": 11286085
-    },
-    {
-     "kanal_id": "UC4ZkGSSki7fMK03n_fVCjaw",
-     "kanal": "Charlie Thomas",
-     "izl": 6124345
-    },
-    {
-     "kanal_id": "UCwihoOV_NhSUq_L-ZxysJkg",
-     "kanal": "Hearthside Drama",
-     "izl": 5925672
-    }
-   ],
-   "sorgu": "Drama Stories",
-   "tarih": "2026-12-17T15:04:59+00:00"
-  },
-  "3D Satisfying Animation": {
-   "seviye": "doymus",
-   "pay": 0.19264845200591543,
-   "toplam": 415160372,
-   "video": 25,
-   "buyuk": 9,
-   "yeniler": [
-    {
-     "kanal_id": "UC8f_Ag0gc3QyJrPuaOzJXNg",
-     "kanal": "SparklePaws | ASMR",
-     "izl": 41887170
-    },
-    {
-     "kanal_id": "UCWXAsCShVUYUfPKJ3WbWlVg",
-     "kanal": "Oreo's Paws",
-     "izl": 16221520
-    },
-    {
-     "kanal_id": "UCYgiZCDBDcv5Zt4nMY4mkcA",
-     "kanal": "Tiaroo Studio",
-     "izl": 7553616
-    }
-   ],
-   "sorgu": "ASMR",
-   "tarih": "2026-12-17T15:04:59+00:00"
-  },
   "DIY Crafts": {
    "seviye": "doymus",
    "pay": 0.058698194292104065,
@@ -719,6 +631,99 @@
    ],
    "sorgu": "Industrial Process",
    "tarih": "2026-12-24T08:30:05+00:00"
+  },
+  "Animation": {
+   "seviye": "orta",
+   "pay": 0.4151380389623023,
+   "toplam": 374819791,
+   "video": 25,
+   "buyuk": 1,
+   "yeniler": [
+    {
+     "kanal_id": "UCpzBGCKMx7ZH1csLCg--4tA",
+     "kanal": "Fact Me? Fact You!",
+     "izl": 48555007
+    },
+    {
+     "kanal_id": "UC1GTPAEts7Rda3-O6PmcFTw",
+     "kanal": "Oddlume",
+     "izl": 41804745
+    },
+    {
+     "kanal_id": "UCfh5zXxSnXqoYeNjRT0JSLQ",
+     "kanal": "Who Built It?",
+     "izl": 23982514
+    },
+    {
+     "kanal_id": "UCPva8zGUXCT1C02zbfWpzmg",
+     "kanal": "Hefferan Kapke",
+     "izl": 15510115
+    }
+   ],
+   "sorgu": "3D Animation",
+   "tarih": "2026-12-24T15:42:31+00:00"
+  },
+  "Roblox Animation Shorts": {
+   "seviye": "doymus",
+   "pay": 0.12828523841579112,
+   "toplam": 134198137,
+   "video": 25,
+   "buyuk": 2,
+   "yeniler": [
+    {
+     "kanal_id": "UCwihoOV_NhSUq_L-ZxysJkg",
+     "kanal": "Hearthside Drama",
+     "izl": 6630542
+    },
+    {
+     "kanal_id": "UC5BrEbDWjAHRUdZ182CQRqg",
+     "kanal": "Fate Comes Back",
+     "izl": 3153881
+    },
+    {
+     "kanal_id": "UCrBLURqB-jYFEOtMXQFvv3A",
+     "kanal": "Explain K-drama ",
+     "izl": 3021103
+    },
+    {
+     "kanal_id": "UCkdeLL74gX8zOjD37FXGfWA",
+     "kanal": "saas bahu kahani",
+     "izl": 2233349
+    }
+   ],
+   "sorgu": "Drama Stories",
+   "tarih": "2026-12-24T15:42:31+00:00"
+  },
+  "3D Satisfying Animation": {
+   "seviye": "orta",
+   "pay": 0.29869472942288655,
+   "toplam": 328024325,
+   "video": 25,
+   "buyuk": 7,
+   "yeniler": [
+    {
+     "kanal_id": "UC8f_Ag0gc3QyJrPuaOzJXNg",
+     "kanal": "SparklePaws | ASMR",
+     "izl": 45048575
+    },
+    {
+     "kanal_id": "UCWXAsCShVUYUfPKJ3WbWlVg",
+     "kanal": "Oreo's Paws",
+     "izl": 21147848
+    },
+    {
+     "kanal_id": "UCYgiZCDBDcv5Zt4nMY4mkcA",
+     "kanal": "Tiaroo Studio",
+     "izl": 9211906
+    },
+    {
+     "kanal_id": "UC1HIVoI2lwaJJ3YbrpSoZag",
+     "kanal": "Soft Haven ASMR",
+     "izl": 6245494
+    }
+   ],
+   "sorgu": "ASMR",
+   "tarih": "2026-12-24T15:42:31+00:00"
   }
  },
  "ceviri": {
