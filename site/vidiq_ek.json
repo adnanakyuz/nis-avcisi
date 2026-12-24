@@ -1,99 +1,6 @@
 {
- "ts": "2026-12-23T15:47:45+00:00",
+ "ts": "2026-12-24T08:30:05+00:00",
  "firsat": {
-  "Educational Explainer Videos": {
-   "seviye": "doymus",
-   "pay": 0.14450383540970543,
-   "toplam": 29511971,
-   "video": 25,
-   "buyuk": 4,
-   "yeniler": [
-    {
-     "kanal_id": "UCfS7qE6uwLUXwhQexpLq44A",
-     "kanal": "DZ Quiz",
-     "izl": 1975639
-    },
-    {
-     "kanal_id": "UCN2pbKnu-QWoqkW8Kxq84gA",
-     "kanal": "Prabhat Study Munch ",
-     "izl": 945778
-    },
-    {
-     "kanal_id": "UCHfjRkE0ORecnVUMH2ibvDw",
-     "kanal": "Hagwow",
-     "izl": 735922
-    },
-    {
-     "kanal_id": "UCynnHVdfM9x9KY94oLIAVZQ",
-     "kanal": "study education with Bhaskar ",
-     "izl": 607254
-    }
-   ],
-   "sorgu": "General Knowledge",
-   "tarih": "2026-12-16T18:57:08+00:00"
-  },
-  "Cannabis Cultivation Tutorials": {
-   "seviye": "orta",
-   "pay": 0.3309232702757679,
-   "toplam": 1101216,
-   "video": 25,
-   "buyuk": 1,
-   "yeniler": [
-    {
-     "kanal_id": "UCEDwW9Wh-59uELQHgoNyQ7g",
-     "kanal": "The Couch Lock Academy",
-     "izl": 85081
-    },
-    {
-     "kanal_id": "UCuGoIyNP8LFNPJgOwumDZ1g",
-     "kanal": "Otis Grows",
-     "izl": 52524
-    },
-    {
-     "kanal_id": "UCjmTuA4eo_57zdoLLLbwqWQ",
-     "kanal": "Grace Garden",
-     "izl": 48396
-    },
-    {
-     "kanal_id": "UCVKgJnSn8MJeRRwhEZGDKMw",
-     "kanal": "Green Library",
-     "izl": 26993
-    }
-   ],
-   "sorgu": "Cannabis Grow Guides",
-   "tarih": "2026-12-16T18:57:08+00:00"
-  },
-  "Manufacturing": {
-   "seviye": "bos",
-   "pay": 0.5705928818202787,
-   "toplam": 49762666,
-   "video": 25,
-   "buyuk": 0,
-   "yeniler": [
-    {
-     "kanal_id": "UCMZkVGlGueD560yLjOu2NoQ",
-     "kanal": "Manufacturing World",
-     "izl": 7111174
-    },
-    {
-     "kanal_id": "UCtwuASoe9CckD8cY0O4He0w",
-     "kanal": "How It's Processed ",
-     "izl": 5496883
-    },
-    {
-     "kanal_id": "UCJTvvP9tZDwyMnEUeWEOzqg",
-     "kanal": "Discover Mechanical 99",
-     "izl": 2597128
-    },
-    {
-     "kanal_id": "UC2kh3iCmixgCzrNpFD-aFfQ",
-     "kanal": "AI Spark",
-     "izl": 2264631
-    }
-   ],
-   "sorgu": "Industrial Process",
-   "tarih": "2026-12-16T18:57:08+00:00"
-  },
   "Animation": {
    "seviye": "orta",
    "pay": 0.30798866946202413,
@@ -719,6 +626,99 @@
    ],
    "sorgu": "Educational Animal Content",
    "tarih": "2026-12-23T15:47:45+00:00"
+  },
+  "Educational Explainer Videos": {
+   "seviye": "orta",
+   "pay": 0.3485992119929708,
+   "toplam": 32977117,
+   "video": 25,
+   "buyuk": 6,
+   "yeniler": [
+    {
+     "kanal_id": "UCq2s56wXWEUKikTZg6xPwzw",
+     "kanal": "Viral GK Club",
+     "izl": 6921996
+    },
+    {
+     "kanal_id": "UCFgB3LMzLt1sMXVbtQLn5BQ",
+     "kanal": "Priya GK Study ",
+     "izl": 1264621
+    },
+    {
+     "kanal_id": "UCynnHVdfM9x9KY94oLIAVZQ",
+     "kanal": "study education with Bhaskar ",
+     "izl": 1181897
+    },
+    {
+     "kanal_id": "UCHfjRkE0ORecnVUMH2ibvDw",
+     "kanal": "Hagwow",
+     "izl": 906305
+    }
+   ],
+   "sorgu": "General Knowledge",
+   "tarih": "2026-12-24T08:30:05+00:00"
+  },
+  "Cannabis Cultivation Tutorials": {
+   "seviye": "orta",
+   "pay": 0.39213257724084255,
+   "toplam": 1034265,
+   "video": 25,
+   "buyuk": 0,
+   "yeniler": [
+    {
+     "kanal_id": "UCkaQ6B4TTFjZAeIYZM6_GyQ",
+     "kanal": "MalluGrowmie",
+     "izl": 140937
+    },
+    {
+     "kanal_id": "UCuGoIyNP8LFNPJgOwumDZ1g",
+     "kanal": "Otis Grows",
+     "izl": 76393
+    },
+    {
+     "kanal_id": "UCmxbWMNKxnIMjk2DzYr7cPQ",
+     "kanal": "The Cannabis Guide",
+     "izl": 33800
+    },
+    {
+     "kanal_id": "UCVKgJnSn8MJeRRwhEZGDKMw",
+     "kanal": "Green Library",
+     "izl": 33582
+    }
+   ],
+   "sorgu": "Cannabis Grow Guides",
+   "tarih": "2026-12-24T08:30:05+00:00"
+  },
+  "Manufacturing": {
+   "seviye": "bos",
+   "pay": 0.711965658114766,
+   "toplam": 43281957,
+   "video": 25,
+   "buyuk": 1,
+   "yeniler": [
+    {
+     "kanal_id": "UCMZkVGlGueD560yLjOu2NoQ",
+     "kanal": "Manufacturing World",
+     "izl": 7117282
+    },
+    {
+     "kanal_id": "UCScoio0hvhRE9Z-yFYKyE7g",
+     "kanal": "Fact Rice",
+     "izl": 4171238
+    },
+    {
+     "kanal_id": "UCECN3uttMdyAX0qkq2a__4w",
+     "kanal": "Dato Flash Explica",
+     "izl": 2734367
+    },
+    {
+     "kanal_id": "UC2kh3iCmixgCzrNpFD-aFfQ",
+     "kanal": "AI Spark",
+     "izl": 2265961
+    }
+   ],
+   "sorgu": "Industrial Process",
+   "tarih": "2026-12-24T08:30:05+00:00"
   }
  },
  "ceviri": {

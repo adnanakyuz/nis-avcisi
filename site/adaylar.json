@@ -1,6 +1,6 @@
 {
  "surum": 1,
- "ts": "2026-12-23T15:47:53+00:00",
+ "ts": "2026-12-24T08:30:38+00:00",
  "videolar": [
   {
    "id": "1iWGU2HKwtc",
@@ -9,10 +9,10 @@
    "kanal_id": "UCM4kRTBcGYrqCijZ1R1J5sA",
    "ulke": "ME",
    "dil": "en",
-   "izlenme": 10554338,
-   "abone": 4040,
+   "izlenme": 10600442,
+   "abone": 4050,
    "video_sayisi": 4,
-   "kanal_izlenme": 10918727,
+   "kanal_izlenme": 10967898,
    "yayin_ts": "2026-12-17T05:34:05Z",
    "sure": 71,
    "etiketler": [
@@ -32,52 +32,12 @@
     "stanley park stadium"
    ],
    "kaynak": "Eğitim",
-   "puan": 19.154764424844338,
+   "puan": 19.115561784349687,
    "kapak": "https://i.ytimg.com/vi/1iWGU2HKwtc/mqdefault.jpg",
    "kanal_yasi": 23,
    "yt_konular": [
     "sport",
     "video game culture"
-   ]
-  },
-  {
-   "id": "YL7qMlHJgoc",
-   "baslik": "You Can't Build This Animal",
-   "kanal": "Who Built It?",
-   "kanal_id": "UCfh5zXxSnXqoYeNjRT0JSLQ",
-   "ulke": "NO",
-   "dil": "en",
-   "izlenme": 23495456,
-   "abone": 59800,
-   "video_sayisi": 8,
-   "kanal_izlenme": 25205892,
-   "yayin_ts": "2026-12-14T15:30:27Z",
-   "sure": 75,
-   "etiketler": [
-    "Who Built It",
-    "How God Built It",
-    "how things work",
-    "how it's made",
-    "how things are made",
-    "engineering",
-    "engineering explained",
-    "natural engineering",
-    "science animation",
-    "biomechanics",
-    "biomimicry",
-    "science shorts",
-    "engineering shorts",
-    "biology",
-    "physics"
-   ],
-   "kaynak": "Bilim & Teknoloji",
-   "puan": 18.14996879043958,
-   "kapak": "https://i.ytimg.com/vi/YL7qMlHJgoc/mqdefault.jpg",
-   "kanal_yasi": 16,
-   "yt_konular": [
-    "entertainment",
-    "knowledge",
-    "lifestyle"
    ]
   },
   {
@@ -87,10 +47,10 @@
    "kanal_id": "UCFvH2bd_BruMKa65Y7hwa9Q",
    "ulke": "",
    "dil": "en",
-   "izlenme": 5637275,
-   "abone": 1410,
+   "izlenme": 5811209,
+   "abone": 1460,
    "video_sayisi": 17,
-   "kanal_izlenme": 5902653,
+   "kanal_izlenme": 7030818,
    "yayin_ts": "2026-12-19T20:07:11Z",
    "sure": 32,
    "etiketler": [
@@ -111,7 +71,7 @@
     "why scribbling works"
    ],
    "kaynak": "Bilim & Teknoloji",
-   "puan": 18.11058864751166,
+   "puan": 18.139328577817587,
    "kapak": "https://i.ytimg.com/vi/r1z8m18d5Ls/mqdefault.jpg",
    "kanal_yasi": 17,
    "yt_konular": [
@@ -122,16 +82,56 @@
    ]
   },
   {
+   "id": "YL7qMlHJgoc",
+   "baslik": "You Can't Build This Animal",
+   "kanal": "Who Built It?",
+   "kanal_id": "UCfh5zXxSnXqoYeNjRT0JSLQ",
+   "ulke": "NO",
+   "dil": "en",
+   "izlenme": 23828854,
+   "abone": 69500,
+   "video_sayisi": 8,
+   "kanal_izlenme": 25919048,
+   "yayin_ts": "2026-12-14T15:30:27Z",
+   "sure": 75,
+   "etiketler": [
+    "Who Built It",
+    "How God Built It",
+    "how things work",
+    "how it's made",
+    "how things are made",
+    "engineering",
+    "engineering explained",
+    "natural engineering",
+    "science animation",
+    "biomechanics",
+    "biomimicry",
+    "science shorts",
+    "engineering shorts",
+    "biology",
+    "physics"
+   ],
+   "kaynak": "Bilim & Teknoloji",
+   "puan": 18.049810615380476,
+   "kapak": "https://i.ytimg.com/vi/YL7qMlHJgoc/mqdefault.jpg",
+   "kanal_yasi": 16,
+   "yt_konular": [
+    "lifestyle",
+    "knowledge",
+    "entertainment"
+   ]
+  },
+  {
    "id": "fO3sXJ4E5Vo",
    "baslik": "How a Cloth Cap Becomes the F1 Halo",
    "kanal": "Itera Explains",
    "kanal_id": "UCQJRFj3qYBww3YM9dGj1zfw",
    "ulke": "",
    "dil": "en-US",
-   "izlenme": 5378993,
-   "abone": 2780,
-   "video_sayisi": 12,
-   "kanal_izlenme": 6695266,
+   "izlenme": 5426349,
+   "abone": 2960,
+   "video_sayisi": 13,
+   "kanal_izlenme": 7388188,
    "yayin_ts": "2026-12-15T15:30:01Z",
    "sure": 133,
    "etiketler": [
@@ -148,13 +148,13 @@
     "how it works"
    ],
    "kaynak": "Eğitim",
-   "puan": 17.62914671637956,
+   "puan": 17.551835210562256,
    "kapak": "https://i.ytimg.com/vi/fO3sXJ4E5Vo/mqdefault.jpg",
-   "kanal_yasi": 16,
+   "kanal_yasi": 17,
    "yt_konular": [
-    "lifestyle",
+    "technology",
     "video game culture",
-    "technology"
+    "lifestyle"
    ]
   },
   {
@@ -164,10 +164,10 @@
    "kanal_id": "UCGteEbzcCZC3v8eXzsuTsug",
    "ulke": "PK",
    "dil": "en",
-   "izlenme": 7610671,
-   "abone": 2650,
+   "izlenme": 8179991,
+   "abone": 2860,
    "video_sayisi": 9,
-   "kanal_izlenme": 8401578,
+   "kanal_izlenme": 9002828,
    "yayin_ts": "2026-12-17T15:00:17Z",
    "sure": 32,
    "etiketler": [
@@ -184,9 +184,9 @@
     "how machines work"
    ],
    "kaynak": "Eğitim",
-   "puan": 17.526446319038662,
+   "puan": 17.540949798741178,
    "kapak": "https://i.ytimg.com/vi/czgg0lQRY1k/mqdefault.jpg",
-   "kanal_yasi": 35,
+   "kanal_yasi": 36,
    "yt_konular": [
     "military",
     "entertainment",
@@ -198,16 +198,56 @@
    ]
   },
   {
+   "id": "ZsOwBVSrPLo",
+   "baslik": "Su cabeza NO tiene amortiguadores… ¿cómo sobrevive? 🤯",
+   "kanal": "CasiEncaja",
+   "kanal_id": "UCQUIPIQZR0IP-zKpGI9YpHg",
+   "ulke": "",
+   "dil": "es",
+   "izlenme": 7984139,
+   "abone": 8470,
+   "video_sayisi": 9,
+   "kanal_izlenme": 10997090,
+   "yayin_ts": "2026-12-16T23:16:19Z",
+   "sure": 73,
+   "etiketler": [
+    "pájaro carpintero",
+    "pajaro carpintero",
+    "curiosidades del pájaro carpintero",
+    "como funciona el pajaro carpintero",
+    "pico del pajaro carpintero",
+    "animales sorprendentes",
+    "curiosidades de animales",
+    "datos curiosos",
+    "biología animal",
+    "naturaleza",
+    "ciencia",
+    "animación 3D",
+    "experimentos 3D",
+    "animales increíbles",
+    "anatomía animal"
+   ],
+   "kaynak": "Eğitim",
+   "puan": 17.23748467602346,
+   "kapak": "https://i.ytimg.com/vi/ZsOwBVSrPLo/mqdefault.jpg",
+   "kanal_yasi": 12,
+   "yt_konular": [
+    "knowledge",
+    "film",
+    "entertainment"
+   ]
+  },
+  {
    "id": "-igRp2_s9Ig",
    "baslik": "MCI Triage: Quick Neuro and Vision Check",
    "kanal": "Lake Jackson Vol Fire Deparment ",
    "kanal_id": "UCcVN6rXcfynOQheVN8zBEqg",
    "ulke": "",
    "dil": "en",
-   "izlenme": 5532341,
-   "abone": 2780,
-   "video_sayisi": 13,
-   "kanal_izlenme": 5358639,
+   "izlenme": 5986746,
+   "abone": 2950,
+   "video_sayisi": 14,
+   "kanal_izlenme": 6101883,
    "yayin_ts": "2026-12-17T21:02:57Z",
    "sure": 49,
    "etiketler": [
@@ -217,13 +257,52 @@
     "triage"
    ],
    "kaynak": "Eğitim",
-   "puan": 17.194089383683252,
+   "puan": 17.201408454211304,
    "kapak": "https://i.ytimg.com/vi/-igRp2_s9Ig/mqdefault.jpg",
-   "kanal_yasi": 174,
+   "kanal_yasi": 175,
    "yt_konular": [
-    "knowledge",
+    "lifestyle",
     "health",
-    "lifestyle"
+    "knowledge"
+   ]
+  },
+  {
+   "id": "u2lfktaAdeM",
+   "baslik": "Turn a Plastic Bottle Into a Projector 🤯",
+   "kanal": "The Think Crate",
+   "kanal_id": "UCaXF9U7zCwHqWG9FotM_Kjw",
+   "ulke": "IN",
+   "dil": "en-US",
+   "izlenme": 7225811,
+   "abone": 13400,
+   "video_sayisi": 5,
+   "kanal_izlenme": 5890329,
+   "yayin_ts": "2026-12-22T08:02:20Z",
+   "sure": 52,
+   "etiketler": [
+    "the think crate",
+    "think crate",
+    "thethinkcrate",
+    "3d animation",
+    "animated shorts",
+    "curiosity",
+    "science facts",
+    "DIY projector",
+    "homemade projector",
+    "phone projector",
+    "plastic bottle projector",
+    "cardboard projector",
+    "how to make a projector",
+    "DIY convex lens",
+    "water lens"
+   ],
+   "kaynak": "Eğitim",
+   "puan": 17.163508107130358,
+   "kapak": "https://i.ytimg.com/vi/u2lfktaAdeM/mqdefault.jpg",
+   "kanal_yasi": 4,
+   "yt_konular": [
+    "film",
+    "entertainment"
    ]
   },
   {
@@ -233,10 +312,10 @@
    "kanal_id": "UCDGIg0AJYKkdB_VVZzkverw",
    "ulke": "EC",
    "dil": "en",
-   "izlenme": 17273306,
-   "abone": 73900,
+   "izlenme": 17787663,
+   "abone": 75200,
    "video_sayisi": 26,
-   "kanal_izlenme": 39764055,
+   "kanal_izlenme": 41425150,
    "yayin_ts": "2026-12-17T17:01:06Z",
    "sure": 124,
    "etiketler": [
@@ -257,13 +336,40 @@
     "interesting facts"
    ],
    "kaynak": "Bilim & Teknoloji",
-   "puan": 17.08971102809179,
+   "puan": 17.080707991118146,
    "kapak": "https://i.ytimg.com/vi/YvYVW94Y8NI/mqdefault.jpg",
-   "kanal_yasi": 50,
+   "kanal_yasi": 51,
    "yt_konular": [
+    "technology",
+    "knowledge",
+    "lifestyle"
+   ]
+  },
+  {
+   "id": "oMiRTbHbYaY",
+   "baslik": "The engineering behind Mountain Dwellings in Copenhagen",
+   "kanal": "Timmy",
+   "kanal_id": "UCqW95xAEy9nb7dy3M5JL3vg",
+   "ulke": "US",
+   "dil": "en",
+   "izlenme": 12782804,
+   "abone": 70900,
+   "video_sayisi": 27,
+   "kanal_izlenme": 78567223,
+   "yayin_ts": "2026-12-16T23:25:55Z",
+   "sure": 72,
+   "etiketler": [],
+   "kaynak": "Eğitim",
+   "puan": 16.996559629219774,
+   "kapak": "https://i.ytimg.com/vi/oMiRTbHbYaY/mqdefault.jpg",
+   "kanal_yasi": 57,
+   "yt_konular": [
+    "technology",
     "lifestyle",
     "knowledge",
-    "technology"
+    "video game culture",
+    "entertainment",
+    "film"
    ]
   },
   {
@@ -273,10 +379,10 @@
    "kanal_id": "UCSH9dE1h1H0esFpJkjMJ7tA",
    "ulke": "KR",
    "dil": "ko",
-   "izlenme": 7419424,
-   "abone": 21700,
-   "video_sayisi": 26,
-   "kanal_izlenme": 50731815,
+   "izlenme": 7495375,
+   "abone": 23900,
+   "video_sayisi": 27,
+   "kanal_izlenme": 55308756,
    "yayin_ts": "2026-12-20T00:00:16Z",
    "sure": 16,
    "etiketler": [
@@ -297,40 +403,51 @@
     "인성교육"
    ],
    "kaynak": "Eğitim",
-   "puan": 17.07077492521176,
+   "puan": 16.94938235422542,
    "kapak": "https://i.ytimg.com/vi/EzR9BA2bhxQ/mqdefault.jpg",
-   "kanal_yasi": 27,
+   "kanal_yasi": 28,
    "yt_konular": [
-    "music",
+    "film",
     "entertainment",
-    "film"
+    "music"
    ]
   },
   {
-   "id": "oMiRTbHbYaY",
-   "baslik": "The engineering behind Mountain Dwellings in Copenhagen",
-   "kanal": "Timmy",
-   "kanal_id": "UCqW95xAEy9nb7dy3M5JL3vg",
-   "ulke": "US",
-   "dil": "en",
-   "izlenme": 10950356,
-   "abone": 69800,
-   "video_sayisi": 27,
-   "kanal_izlenme": 76324667,
-   "yayin_ts": "2026-12-16T23:25:55Z",
-   "sure": 72,
-   "etiketler": [],
+   "id": "0K4DQPha3EM",
+   "baslik": "Raat 1:30, Sunsaan Sadak: Gaadi Rokoge Ya 112 Karoge? #shorts",
+   "kanal": "Kaagaz Lab",
+   "kanal_id": "UC3VswsznUdS4NUnDaG24bCw",
+   "ulke": "IN",
+   "dil": "hi",
+   "izlenme": 19012942,
+   "abone": 63300,
+   "video_sayisi": 22,
+   "kanal_izlenme": 69246465,
+   "yayin_ts": "2026-12-19T04:30:30Z",
+   "sure": 85,
+   "etiketler": [
+    "gaadi mat roko",
+    "raat ko gaadi mat roko",
+    "highway loot",
+    "highway robbery india",
+    "dial 112",
+    "112 emergency number",
+    "night driving safety",
+    "sunsaan sadak",
+    "road safety hindi",
+    "short film hindi",
+    "desi family",
+    "hindi story",
+    "kaagaz lab"
+   ],
    "kaynak": "Eğitim",
-   "puan": 16.869974638456437,
-   "kapak": "https://i.ytimg.com/vi/oMiRTbHbYaY/mqdefault.jpg",
-   "kanal_yasi": 56,
+   "puan": 16.870821246437494,
+   "kapak": "https://i.ytimg.com/vi/0K4DQPha3EM/mqdefault.jpg",
+   "kanal_yasi": 60,
    "yt_konular": [
-    "entertainment",
-    "video game culture",
-    "knowledge",
     "lifestyle",
-    "film",
-    "technology"
+    "entertainment",
+    "film"
    ]
   },
   {
@@ -340,10 +457,10 @@
    "kanal_id": "UCnCuxDmxZ3RC8a98SUu9FyA",
    "ulke": "",
    "dil": "en-US",
-   "izlenme": 11080531,
-   "abone": 6740,
+   "izlenme": 11094634,
+   "abone": 6910,
    "video_sayisi": 37,
-   "kanal_izlenme": 16279572,
+   "kanal_izlenme": 16519495,
    "yayin_ts": "2026-12-11T14:36:29Z",
    "sure": 64,
    "etiketler": [
@@ -364,9 +481,9 @@
     "35 feet rule"
    ],
    "kaynak": "Bilim & Teknoloji",
-   "puan": 16.85352033651036,
+   "puan": 16.819177974865138,
    "kapak": "https://i.ytimg.com/vi/uVemJaRgVn4/mqdefault.jpg",
-   "kanal_yasi": 113,
+   "kanal_yasi": 114,
    "yt_konular": [
     "entertainment",
     "knowledge",
@@ -380,10 +497,10 @@
    "kanal_id": "UC3VswsznUdS4NUnDaG24bCw",
    "ulke": "IN",
    "dil": "hi",
-   "izlenme": 17934969,
-   "abone": 55700,
-   "video_sayisi": 21,
-   "kanal_izlenme": 62950430,
+   "izlenme": 19567012,
+   "abone": 63300,
+   "video_sayisi": 22,
+   "kanal_izlenme": 69246465,
    "yayin_ts": "2026-12-17T04:30:19Z",
    "sure": 86,
    "etiketler": [
@@ -402,9 +519,9 @@
     "kaagaz lab"
    ],
    "kaynak": "Eğitim",
-   "puan": 16.786850745086255,
+   "puan": 16.75982411331308,
    "kapak": "https://i.ytimg.com/vi/EwQMZXm9M_s/mqdefault.jpg",
-   "kanal_yasi": 59,
+   "kanal_yasi": 60,
    "yt_konular": [
     "lifestyle",
     "entertainment",
@@ -418,10 +535,10 @@
    "kanal_id": "UC_Fen4io5HBCOZ8JDqtrWjQ",
    "ulke": "IN",
    "dil": "hi",
-   "izlenme": 4475004,
-   "abone": 2310,
-   "video_sayisi": 8,
-   "kanal_izlenme": 4598536,
+   "izlenme": 4598958,
+   "abone": 2360,
+   "video_sayisi": 9,
+   "kanal_izlenme": 4718984,
    "yayin_ts": "2026-12-16T08:47:34Z",
    "sure": 80,
    "etiketler": [
@@ -442,39 +559,13 @@
     "expressway"
    ],
    "kaynak": "Bilim & Teknoloji",
-   "puan": 16.72931529326916,
+   "puan": 16.640856614947044,
    "kapak": "https://i.ytimg.com/vi/2f5FAYfuVtE/mqdefault.jpg",
    "kanal_yasi": 32,
    "yt_konular": [
-    "technology",
-    "knowledge",
-    "lifestyle"
-   ]
-  },
-  {
-   "id": "EIZ9Pj90pW4",
-   "baslik": "Why Singapore Built Its Airport Waterfall Off-Center",
-   "kanal": "Milo",
-   "kanal_id": "UCz_O1K577J0AlXWzkIYxDSw",
-   "ulke": "",
-   "dil": "en",
-   "izlenme": 2083722,
-   "abone": 2130,
-   "video_sayisi": 10,
-   "kanal_izlenme": 3792052,
-   "yayin_ts": "2026-12-14T18:09:03Z",
-   "sure": 63,
-   "etiketler": [],
-   "kaynak": "Mühendislik",
-   "puan": 16.567923237406486,
-   "kapak": "https://i.ytimg.com/vi/EIZ9Pj90pW4/mqdefault.jpg",
-   "kanal_yasi": 13,
-   "yt_konular": [
-    "knowledge",
-    "video game culture",
     "lifestyle",
-    "entertainment",
-    "film"
+    "knowledge",
+    "technology"
    ]
   },
   {
@@ -484,22 +575,48 @@
    "kanal_id": "UCMOJg1ZFLRa9fCgm1OA-prQ",
    "ulke": "",
    "dil": "tr",
-   "izlenme": 3842062,
-   "abone": 2880,
-   "video_sayisi": 22,
-   "kanal_izlenme": 7924868,
+   "izlenme": 4232051,
+   "abone": 3060,
+   "video_sayisi": 23,
+   "kanal_izlenme": 8647601,
    "yayin_ts": "2026-12-19T15:00:02Z",
    "sure": 25,
    "etiketler": [],
    "kaynak": "Finans",
-   "puan": 16.558066720944435,
+   "puan": 16.560025110453235,
    "kapak": "https://i.ytimg.com/vi/bk3Z0hJ56dk/mqdefault.jpg",
    "kanal_yasi": 11,
    "yt_konular": [
-    "entertainment",
-    "humour",
+    "video game culture",
     "film",
-    "video game culture"
+    "humour",
+    "entertainment"
+   ]
+  },
+  {
+   "id": "EIZ9Pj90pW4",
+   "baslik": "Why Singapore Built Its Airport Waterfall Off-Center",
+   "kanal": "Milo",
+   "kanal_id": "UCz_O1K577J0AlXWzkIYxDSw",
+   "ulke": "",
+   "dil": "en",
+   "izlenme": 2153451,
+   "abone": 2290,
+   "video_sayisi": 11,
+   "kanal_izlenme": 4098317,
+   "yayin_ts": "2026-12-14T18:09:03Z",
+   "sure": 63,
+   "etiketler": [],
+   "kaynak": "Mühendislik",
+   "puan": 16.495208129506896,
+   "kapak": "https://i.ytimg.com/vi/EIZ9Pj90pW4/mqdefault.jpg",
+   "kanal_yasi": 14,
+   "yt_konular": [
+    "knowledge",
+    "video game culture",
+    "lifestyle",
+    "entertainment",
+    "film"
    ]
   },
   {
@@ -509,15 +626,15 @@
    "kanal_id": "UCTmtvPnXWJ5ksJ9E9qBnYfQ",
    "ulke": "BE",
    "dil": "en-US",
-   "izlenme": 4998126,
-   "abone": 7830,
-   "video_sayisi": 22,
-   "kanal_izlenme": 6539864,
+   "izlenme": 5291769,
+   "abone": 8030,
+   "video_sayisi": 23,
+   "kanal_izlenme": 7502767,
    "yayin_ts": "2026-12-19T11:31:37Z",
    "sure": 70,
    "etiketler": [],
    "kaynak": "Eğitim",
-   "puan": 16.422434390045215,
+   "puan": 16.432778082282955,
    "kapak": "https://i.ytimg.com/vi/R7mRoFYUB_c/mqdefault.jpg",
    "kanal_yasi": 104,
    "yt_konular": [
@@ -529,16 +646,40 @@
    ]
   },
   {
+   "id": "x_jYHE6b0LE",
+   "baslik": "Why Is This Gaming Laptop Charger So Big?",
+   "kanal": "BareMetal3D",
+   "kanal_id": "UCbEHqdviHY7_IPF3avjilVQ",
+   "ulke": "IN",
+   "dil": "en",
+   "izlenme": 4024908,
+   "abone": 5670,
+   "video_sayisi": 28,
+   "kanal_izlenme": 17750242,
+   "yayin_ts": "2026-12-20T11:25:15Z",
+   "sure": 42,
+   "etiketler": [],
+   "kaynak": "Bilim & Teknoloji",
+   "puan": 16.062814979829025,
+   "kapak": "https://i.ytimg.com/vi/x_jYHE6b0LE/mqdefault.jpg",
+   "kanal_yasi": 17,
+   "yt_konular": [
+    "video game culture",
+    "technology",
+    "lifestyle"
+   ]
+  },
+  {
    "id": "JOJQV2eJwk4",
    "baslik": "La malla de tu gallinero NO detiene a un mapache 🐔",
    "kanal": "Bien Sabido",
    "kanal_id": "UCZo04QCSeAQOvovYpj2ZDdA",
    "ulke": "",
    "dil": "es",
-   "izlenme": 8379589,
-   "abone": 24000,
-   "video_sayisi": 11,
-   "kanal_izlenme": 12671505,
+   "izlenme": 8492982,
+   "abone": 28300,
+   "video_sayisi": 14,
+   "kanal_izlenme": 13184012,
    "yayin_ts": "2026-12-13T05:55:34Z",
    "sure": 180,
    "etiketler": [
@@ -550,12 +691,12 @@
     "gallinas ponedoras"
    ],
    "kaynak": "Eğitim",
-   "puan": 16.29805274394682,
+   "puan": 16.019722117335295,
    "kapak": "https://i.ytimg.com/vi/JOJQV2eJwk4/mqdefault.jpg",
-   "kanal_yasi": 49,
+   "kanal_yasi": 50,
    "yt_konular": [
-    "lifestyle",
-    "pet"
+    "pet",
+    "lifestyle"
    ]
   },
   {
@@ -565,10 +706,10 @@
    "kanal_id": "UCs3fVekmZhQ9_yPhm7dLONQ",
    "ulke": "BD",
    "dil": "bn",
-   "izlenme": 10349482,
-   "abone": 39600,
-   "video_sayisi": 21,
-   "kanal_izlenme": 49746490,
+   "izlenme": 10472485,
+   "abone": 40500,
+   "video_sayisi": 22,
+   "kanal_izlenme": 50950326,
    "yayin_ts": "2026-12-11T01:00:28Z",
    "sure": 72,
    "etiketler": [
@@ -589,54 +730,49 @@
     "mythbusting"
    ],
    "kaynak": "Bilim & Teknoloji",
-   "puan": 16.060203644395727,
+   "puan": 16.003905482747424,
    "kapak": "https://i.ytimg.com/vi/ksurkvZjH3M/mqdefault.jpg",
-   "kanal_yasi": 37,
+   "kanal_yasi": 38,
    "yt_konular": [
-    "entertainment",
-    "knowledge",
+    "lifestyle",
     "technology",
-    "lifestyle"
+    "knowledge",
+    "entertainment"
    ]
   },
   {
-   "id": "RnA7YpimS4Y",
-   "baslik": "Mitti De Baway Ep 24 (Sub) 14 Dec 26, Digitally VGO TEL, Happilac Paints & Vince Shampoo | Green TV",
-   "kanal": "Mitti De Baway Fan",
-   "kanal_id": "UCKNUWo6C5EeV6zlwfb9aL0A",
-   "ulke": "",
-   "dil": "en",
-   "izlenme": 5804904,
-   "abone": 28700,
-   "video_sayisi": 22,
-   "kanal_izlenme": 16254611,
-   "yayin_ts": "2026-12-14T09:12:10Z",
-   "sure": 2183,
+   "id": "fV_tl1ocx_s",
+   "baslik": "-50°C ठंड में भी अलास्का की तेल की पाइपलाइन क्यों नहीं जमती ? 😱 #shorts #shortsfeed",
+   "kanal": "FACT EXPLAINS",
+   "kanal_id": "UCLfU23u9pMnQhP5gYcCWMZw",
+   "ulke": "IN",
+   "dil": "zxx",
+   "izlenme": 9197473,
+   "abone": 39100,
+   "video_sayisi": 14,
+   "kanal_izlenme": 15932663,
+   "yayin_ts": "2026-12-15T05:55:11Z",
+   "sure": 170,
    "etiketler": [
-    "Wahaj Ali",
-    "Mahira Khan",
-    "Mitti De Baway",
-    "Mitti De Baway Episode 24",
-    "MDB Episode 24",
-    "Green TV Entertainment",
-    "Mitti De Baway Drama",
-    "MDB Drama",
-    "Wahaj Ali New Drama",
-    "Mahira Khan New Drama",
-    "Green TV Drama",
-    "Pakistani Drama",
-    "MDB Latest Episode",
-    "Mitti De Baway Green TV",
-    "Mitti De Baway Ep 24"
+    "Alaska oil pipeline",
+    "winter",
+    "Alaska pipeline",
+    "Trans Alaska pipeline",
+    "Amazing facts hindi",
+    "Winter Coming",
+    "civil engineering",
+    "Crude oil freezing point",
+    "Tthand mein petrol kaise bahta hai",
+    "science facts hindi"
    ],
-   "kaynak": "Bilim & Teknoloji",
-   "puan": 15.836181243983999,
-   "kapak": "https://i.ytimg.com/vi/RnA7YpimS4Y/mqdefault.jpg",
-   "kanal_yasi": 116,
+   "kaynak": "Eğitim",
+   "puan": 15.855119438083971,
+   "kapak": "https://i.ytimg.com/vi/fV_tl1ocx_s/mqdefault.jpg",
+   "kanal_yasi": 23,
    "yt_konular": [
-    "television program",
-    "film",
-    "entertainment"
+    "lifestyle",
+    "knowledge",
+    "technology"
    ]
   },
   {
@@ -646,17 +782,41 @@
    "kanal_id": "UCH0rfVw2FWo28a23pAvBwEg",
    "ulke": "IN",
    "dil": "hi",
-   "izlenme": 8125800,
-   "abone": 23000,
+   "izlenme": 9320193,
+   "abone": 25400,
    "video_sayisi": 18,
-   "kanal_izlenme": 8278553,
+   "kanal_izlenme": 9443565,
    "yayin_ts": "2026-12-17T12:31:35Z",
    "sure": 181,
    "etiketler": [],
    "kaynak": "Bilim & Teknoloji",
-   "puan": 15.695288334613153,
+   "puan": 15.798668412580497,
    "kapak": "https://i.ytimg.com/vi/uqrgOHA0HyE/mqdefault.jpg",
-   "kanal_yasi": 24,
+   "kanal_yasi": 25,
+   "yt_konular": [
+    "lifestyle",
+    "knowledge",
+    "technology"
+   ]
+  },
+  {
+   "id": "-dlHuowPc9k",
+   "baslik": "300 Tons of Water Stop This Tower From Swaying",
+   "kanal": "Simply Sliced 3d",
+   "kanal_id": "UC8Ag17iKr03zgS4esJaviww",
+   "ulke": "MD",
+   "dil": "en-GB",
+   "izlenme": 1862364,
+   "abone": 1590,
+   "video_sayisi": 19,
+   "kanal_izlenme": 2245480,
+   "yayin_ts": "2026-12-13T17:00:12Z",
+   "sure": 69,
+   "etiketler": [],
+   "kaynak": "Mühendislik",
+   "puan": 15.779170125268948,
+   "kapak": "https://i.ytimg.com/vi/-dlHuowPc9k/mqdefault.jpg",
+   "kanal_yasi": 21,
    "yt_konular": [
     "technology",
     "knowledge",
@@ -670,10 +830,10 @@
    "kanal_id": "UCs3fVekmZhQ9_yPhm7dLONQ",
    "ulke": "BD",
    "dil": "bn",
-   "izlenme": 6848119,
-   "abone": 39600,
-   "video_sayisi": 21,
-   "kanal_izlenme": 49746490,
+   "izlenme": 7017239,
+   "abone": 40500,
+   "video_sayisi": 22,
+   "kanal_izlenme": 50950326,
    "yayin_ts": "2026-12-13T01:33:13Z",
    "sure": 80,
    "etiketler": [
@@ -694,14 +854,14 @@
     "fiction"
    ],
    "kaynak": "Bilim & Teknoloji",
-   "puan": 15.68899931547658,
+   "puan": 15.642012330961979,
    "kapak": "https://i.ytimg.com/vi/LlonXRqH2Z0/mqdefault.jpg",
-   "kanal_yasi": 37,
+   "kanal_yasi": 38,
    "yt_konular": [
-    "entertainment",
-    "knowledge",
+    "lifestyle",
     "technology",
-    "lifestyle"
+    "knowledge",
+    "entertainment"
    ]
   },
   {
@@ -711,10 +871,10 @@
    "kanal_id": "UCs3fVekmZhQ9_yPhm7dLONQ",
    "ulke": "BD",
    "dil": "bn",
-   "izlenme": 4511950,
-   "abone": 39600,
-   "video_sayisi": 21,
-   "kanal_izlenme": 49746490,
+   "izlenme": 4823600,
+   "abone": 40500,
+   "video_sayisi": 22,
+   "kanal_izlenme": 50950326,
    "yayin_ts": "2026-12-19T02:05:27Z",
    "sure": 76,
    "etiketler": [
@@ -735,14 +895,14 @@
     "fiction"
    ],
    "kaynak": "Bilim & Teknoloji",
-   "puan": 15.602943162292975,
+   "puan": 15.5678263344716,
    "kapak": "https://i.ytimg.com/vi/AmXXLSb3UfY/mqdefault.jpg",
-   "kanal_yasi": 37,
+   "kanal_yasi": 38,
    "yt_konular": [
-    "entertainment",
-    "knowledge",
+    "lifestyle",
     "technology",
-    "lifestyle"
+    "knowledge",
+    "entertainment"
    ]
   },
   {
@@ -752,10 +912,10 @@
    "kanal_id": "UCnMR5RENaNGNhL5rizqCBQQ",
    "ulke": "TR",
    "dil": "tr",
-   "izlenme": 2957098,
-   "abone": 3620,
+   "izlenme": 3038567,
+   "abone": 3700,
    "video_sayisi": 16,
-   "kanal_izlenme": 5189855,
+   "kanal_izlenme": 5315876,
    "yayin_ts": "2026-12-11T17:15:19Z",
    "sure": 123,
    "etiketler": [
@@ -776,9 +936,9 @@
     "ekonomi"
    ],
    "kaynak": "Finans",
-   "puan": 15.408789978028612,
+   "puan": 15.409208670326587,
    "kapak": "https://i.ytimg.com/vi/BzGxzmoaB3o/mqdefault.jpg",
-   "kanal_yasi": 117,
+   "kanal_yasi": 118,
    "yt_konular": [
     "knowledge"
    ]
@@ -790,15 +950,15 @@
    "kanal_id": "UCdVvYkO_MchglrRiOUw1lLg",
    "ulke": "ID",
    "dil": "id",
-   "izlenme": 8697207,
-   "abone": 67100,
+   "izlenme": 9012228,
+   "abone": 71900,
    "video_sayisi": 38,
-   "kanal_izlenme": 46853328,
+   "kanal_izlenme": 49108313,
    "yayin_ts": "2026-12-18T09:01:16Z",
    "sure": 180,
    "etiketler": [],
    "kaynak": "Eğitim",
-   "puan": 15.282065982734562,
+   "puan": 15.246592768026073,
    "kapak": "https://i.ytimg.com/vi/Z_xM9agZE1w/mqdefault.jpg",
    "kanal_yasi": 38,
    "yt_konular": [
@@ -808,16 +968,40 @@
    ]
   },
   {
+   "id": "fo7SD9rGSzg",
+   "baslik": "Bathroom Waterproofing के बाद भी Bedroom की Wall में सीलन क्यों आती है? 😱 #shorts #shortsfeed",
+   "kanal": "FACT TECTIX",
+   "kanal_id": "UCd3DTp-lUyS4YLcBjBdIr2w",
+   "ulke": "IN",
+   "dil": "hi",
+   "izlenme": 5205572,
+   "abone": 40000,
+   "video_sayisi": 10,
+   "kanal_izlenme": 11355230,
+   "yayin_ts": "2026-12-11T14:00:33Z",
+   "sure": 141,
+   "etiketler": [],
+   "kaynak": "Bilim & Teknoloji",
+   "puan": 15.170631569343788,
+   "kapak": "https://i.ytimg.com/vi/fo7SD9rGSzg/mqdefault.jpg",
+   "kanal_yasi": 13,
+   "yt_konular": [
+    "knowledge",
+    "lifestyle",
+    "technology"
+   ]
+  },
+  {
    "id": "9ovaWi5_7XQ",
    "baslik": "This Town Never Plows Its Downtown",
    "kanal": "Odd Specs",
    "kanal_id": "UC173CM7f8B5BHgMCZpUdRkA",
    "ulke": "",
    "dil": "en-US",
-   "izlenme": 348260,
-   "abone": 153,
-   "video_sayisi": 13,
-   "kanal_izlenme": 555357,
+   "izlenme": 358187,
+   "abone": 162,
+   "video_sayisi": 15,
+   "kanal_izlenme": 661941,
    "yayin_ts": "2026-12-15T20:58:36Z",
    "sure": 56,
    "etiketler": [
@@ -833,39 +1017,15 @@
     "odd specs"
    ],
    "kaynak": "Mühendislik",
-   "puan": 15.203093681039887,
+   "puan": 15.140044091356819,
    "kapak": "https://i.ytimg.com/vi/9ovaWi5_7XQ/mqdefault.jpg",
-   "kanal_yasi": 16,
+   "kanal_yasi": 17,
    "yt_konular": [
-    "technology",
+    "film",
+    "lifestyle",
     "knowledge",
-    "lifestyle",
-    "entertainment",
-    "film"
-   ]
-  },
-  {
-   "id": "fo7SD9rGSzg",
-   "baslik": "Bathroom Waterproofing के बाद भी Bedroom की Wall में सीलन क्यों आती है? 😱 #shorts #shortsfeed",
-   "kanal": "FACT TECTIX",
-   "kanal_id": "UCd3DTp-lUyS4YLcBjBdIr2w",
-   "ulke": "IN",
-   "dil": "hi",
-   "izlenme": 5098041,
-   "abone": 39300,
-   "video_sayisi": 10,
-   "kanal_izlenme": 11123774,
-   "yayin_ts": "2026-12-11T14:00:33Z",
-   "sure": 141,
-   "etiketler": [],
-   "kaynak": "Bilim & Teknoloji",
-   "puan": 15.175834266257045,
-   "kapak": "https://i.ytimg.com/vi/fo7SD9rGSzg/mqdefault.jpg",
-   "kanal_yasi": 12,
-   "yt_konular": [
     "technology",
-    "lifestyle",
-    "knowledge"
+    "entertainment"
    ]
   },
   {
@@ -875,15 +1035,15 @@
    "kanal_id": "UCdVvYkO_MchglrRiOUw1lLg",
    "ulke": "ID",
    "dil": "id",
-   "izlenme": 6468507,
-   "abone": 67100,
+   "izlenme": 6822351,
+   "abone": 71900,
    "video_sayisi": 38,
-   "kanal_izlenme": 46853328,
+   "kanal_izlenme": 49108313,
    "yayin_ts": "2026-12-20T09:02:10Z",
    "sure": 180,
    "etiketler": [],
    "kaynak": "Eğitim",
-   "puan": 15.16907885803941,
+   "puan": 15.122951978563972,
    "kapak": "https://i.ytimg.com/vi/coq6QdxMswo/mqdefault.jpg",
    "kanal_yasi": 38,
    "yt_konular": [
@@ -899,21 +1059,21 @@
    "kanal_id": "UCd3DTp-lUyS4YLcBjBdIr2w",
    "ulke": "IN",
    "dil": "hi",
-   "izlenme": 3562222,
-   "abone": 39300,
+   "izlenme": 3641012,
+   "abone": 40000,
    "video_sayisi": 10,
-   "kanal_izlenme": 11123774,
+   "kanal_izlenme": 11355230,
    "yayin_ts": "2026-12-17T14:57:47Z",
    "sure": 147,
    "etiketler": [],
    "kaynak": "Bilim & Teknoloji",
-   "puan": 15.089984170544273,
+   "puan": 15.062789046583811,
    "kapak": "https://i.ytimg.com/vi/n8SeQ38IcJw/mqdefault.jpg",
-   "kanal_yasi": 12,
+   "kanal_yasi": 13,
    "yt_konular": [
-    "technology",
+    "knowledge",
     "lifestyle",
-    "knowledge"
+    "technology"
    ]
   },
   {
@@ -923,15 +1083,15 @@
    "kanal_id": "UCdVvYkO_MchglrRiOUw1lLg",
    "ulke": "ID",
    "dil": "id",
-   "izlenme": 9098130,
-   "abone": 67100,
+   "izlenme": 9296998,
+   "abone": 71900,
    "video_sayisi": 38,
-   "kanal_izlenme": 46853328,
+   "kanal_izlenme": 49108313,
    "yayin_ts": "2026-12-14T09:01:53Z",
    "sure": 156,
    "etiketler": [],
    "kaynak": "Eğitim",
-   "puan": 15.085961969522458,
+   "puan": 15.057752120187137,
    "kapak": "https://i.ytimg.com/vi/rqLAvldtd6A/mqdefault.jpg",
    "kanal_yasi": 38,
    "yt_konular": [
@@ -947,10 +1107,10 @@
    "kanal_id": "UCz6PHAX2VxTBrDoNUX7qLzg",
    "ulke": "BD",
    "dil": "en-US",
-   "izlenme": 9326240,
-   "abone": 72100,
+   "izlenme": 9531361,
+   "abone": 73500,
    "video_sayisi": 20,
-   "kanal_izlenme": 22812159,
+   "kanal_izlenme": 23520508,
    "yayin_ts": "2026-12-10T12:30:54Z",
    "sure": 113,
    "etiketler": [
@@ -971,13 +1131,37 @@
     "Vortex Lab"
    ],
    "kaynak": "Eğitim",
-   "puan": 15.00222170919045,
+   "puan": 15.004075312275827,
    "kapak": "https://i.ytimg.com/vi/hg2yMpW9eu4/mqdefault.jpg",
-   "kanal_yasi": 101,
+   "kanal_yasi": 102,
    "yt_konular": [
-    "entertainment",
+    "film",
     "knowledge",
-    "film"
+    "entertainment"
+   ]
+  },
+  {
+   "id": "Sah1XxALfmQ",
+   "baslik": "How Train Tunnels Are Built through Mountains 🚆",
+   "kanal": "The Origin Project",
+   "kanal_id": "UC8uRLhPG4Z5Qy1Ks1lvIFDA",
+   "ulke": "",
+   "dil": "en",
+   "izlenme": 1017342,
+   "abone": 5340,
+   "video_sayisi": 15,
+   "kanal_izlenme": 3162915,
+   "yayin_ts": "2026-12-18T11:55:37Z",
+   "sure": 52,
+   "etiketler": [],
+   "kaynak": "Mühendislik",
+   "puan": 14.977893412929317,
+   "kapak": "https://i.ytimg.com/vi/Sah1XxALfmQ/mqdefault.jpg",
+   "kanal_yasi": 16,
+   "yt_konular": [
+    "lifestyle",
+    "knowledge",
+    "technology"
    ]
   },
   {
@@ -987,10 +1171,10 @@
    "kanal_id": "UCqYkAPkcYkNI9qK2-SGJt0A",
    "ulke": "CL",
    "dil": "es-419",
-   "izlenme": 5867021,
-   "abone": 69300,
-   "video_sayisi": 24,
-   "kanal_izlenme": 6803167,
+   "izlenme": 6059165,
+   "abone": 72100,
+   "video_sayisi": 25,
+   "kanal_izlenme": 7074360,
    "yayin_ts": "2026-12-18T19:00:00Z",
    "sure": 51,
    "etiketler": [
@@ -1011,9 +1195,9 @@
     "supervivencia humana"
    ],
    "kaynak": "Eğitim",
-   "puan": 14.985658028688523,
+   "puan": 14.91652858982504,
    "kapak": "https://i.ytimg.com/vi/AfYbZDkgdDE/mqdefault.jpg",
-   "kanal_yasi": 21,
+   "kanal_yasi": 22,
    "yt_konular": [
     "lifestyle",
     "health",
@@ -1027,68 +1211,49 @@
    "kanal_id": "UCeNNBJ7i923pBYFSWLFDkTQ",
    "ulke": "",
    "dil": "es",
-   "izlenme": 6364664,
-   "abone": 67900,
-   "video_sayisi": 31,
-   "kanal_izlenme": 18514094,
+   "izlenme": 6523487,
+   "abone": 71800,
+   "video_sayisi": 33,
+   "kanal_izlenme": 19214468,
    "yayin_ts": "2026-12-16T01:33:07Z",
    "sure": 63,
    "etiketler": [],
    "kaynak": "Eğitim",
-   "puan": 14.867824945073576,
+   "puan": 14.771026215947074,
    "kapak": "https://i.ytimg.com/vi/CBX7UYjFJVk/mqdefault.jpg",
-   "kanal_yasi": 20,
+   "kanal_yasi": 21,
    "yt_konular": [
     "lifestyle"
    ]
   },
   {
-   "id": "Sah1XxALfmQ",
-   "baslik": "How Train Tunnels Are Built through Mountains 🚆",
-   "kanal": "The Origin Project",
-   "kanal_id": "UC8uRLhPG4Z5Qy1Ks1lvIFDA",
-   "ulke": "",
-   "dil": "en",
-   "izlenme": 817163,
-   "abone": 4830,
-   "video_sayisi": 15,
-   "kanal_izlenme": 2914291,
-   "yayin_ts": "2026-12-18T11:55:37Z",
-   "sure": 52,
-   "etiketler": [],
-   "kaynak": "Mühendislik",
-   "puan": 14.81810534951549,
-   "kapak": "https://i.ytimg.com/vi/Sah1XxALfmQ/mqdefault.jpg",
-   "kanal_yasi": 16,
+   "id": "fKEnEZ6iTNM",
+   "baslik": "Como derrubar uma casa colada na do vizinho? 🏠🔨",
+   "kanal": "Desvenda Coisas",
+   "kanal_id": "UCUNRPk_6biFMY8TV1P-lwRw",
+   "ulke": "BR",
+   "dil": "pt-BR",
+   "izlenme": 4210926,
+   "abone": 58900,
+   "video_sayisi": 37,
+   "kanal_izlenme": 27287965,
+   "yayin_ts": "2026-12-20T15:00:17Z",
+   "sure": 180,
+   "etiketler": [
+    "shorts",
+    "demolicao",
+    "casa",
+    "construcao",
+    "engenharia",
+    "como derrubar uma casa",
+    "casa geminada"
+   ],
+   "kaynak": "Eğitim",
+   "puan": 14.761670175501983,
+   "kapak": "https://i.ytimg.com/vi/fKEnEZ6iTNM/mqdefault.jpg",
+   "kanal_yasi": 46,
    "yt_konular": [
-    "lifestyle",
-    "knowledge",
-    "technology"
-   ]
-  },
-  {
-   "id": "RHdI0NRODgM",
-   "baslik": "The Colosseum Could Lift a Lion Through Its Floor",
-   "kanal": "Counterweight",
-   "kanal_id": "UCy34YkTqOUcDi-Qt3W4SRIg",
-   "ulke": "US",
-   "dil": "en",
-   "izlenme": 1785959,
-   "abone": 4040,
-   "video_sayisi": 38,
-   "kanal_izlenme": 5335149,
-   "yayin_ts": "2026-12-10T16:12:26Z",
-   "sure": 99,
-   "etiketler": [],
-   "kaynak": "Mühendislik",
-   "puan": 14.811310538366318,
-   "kapak": "https://i.ytimg.com/vi/RHdI0NRODgM/mqdefault.jpg",
-   "kanal_yasi": 22,
-   "yt_konular": [
-    "lifestyle",
-    "knowledge",
-    "film",
-    "entertainment"
+    "video game culture"
    ]
   },
   {
@@ -1098,17 +1263,17 @@
    "kanal_id": "UCeNNBJ7i923pBYFSWLFDkTQ",
    "ulke": "",
    "dil": "es",
-   "izlenme": 5221347,
-   "abone": 67900,
-   "video_sayisi": 31,
-   "kanal_izlenme": 18514094,
+   "izlenme": 5701812,
+   "abone": 71800,
+   "video_sayisi": 33,
+   "kanal_izlenme": 19214468,
    "yayin_ts": "2026-12-17T16:01:33Z",
    "sure": 55,
    "etiketler": [],
    "kaynak": "Eğitim",
-   "puan": 14.757333487175444,
+   "puan": 14.719214905933002,
    "kapak": "https://i.ytimg.com/vi/9ErM4Z295W8/mqdefault.jpg",
-   "kanal_yasi": 20,
+   "kanal_yasi": 21,
    "yt_konular": [
     "lifestyle"
    ]
@@ -1120,15 +1285,15 @@
    "kanal_id": "UCdVvYkO_MchglrRiOUw1lLg",
    "ulke": "ID",
    "dil": "id",
-   "izlenme": 4864164,
-   "abone": 67100,
+   "izlenme": 5021674,
+   "abone": 71900,
    "video_sayisi": 38,
-   "kanal_izlenme": 46853328,
+   "kanal_izlenme": 49108313,
    "yayin_ts": "2026-12-19T09:01:11Z",
    "sure": 174,
    "etiketler": [],
    "kaynak": "Eğitim",
-   "puan": 14.746202041975208,
+   "puan": 14.69521477628304,
    "kapak": "https://i.ytimg.com/vi/1KIiwmxwIcU/mqdefault.jpg",
    "kanal_yasi": 38,
    "yt_konular": [
@@ -1144,10 +1309,10 @@
    "kanal_id": "UC4bYcZB7kc4CYGGFg5dcquw",
    "ulke": "",
    "dil": "en-US",
-   "izlenme": 358911,
-   "abone": 656,
-   "video_sayisi": 12,
-   "kanal_izlenme": 1098096,
+   "izlenme": 381256,
+   "abone": 703,
+   "video_sayisi": 13,
+   "kanal_izlenme": 1174848,
    "yayin_ts": "2026-12-16T15:00:29Z",
    "sure": 65,
    "etiketler": [
@@ -1168,12 +1333,99 @@
     "clutch disc"
    ],
    "kaynak": "Mühendislik",
-   "puan": 14.718698302893758,
+   "puan": 14.672312896536084,
    "kapak": "https://i.ytimg.com/vi/YgfFpZKw3kE/mqdefault.jpg",
-   "kanal_yasi": 26,
+   "kanal_yasi": 27,
+   "yt_konular": [
+    "lifestyle",
+    "vehicle",
+    "technology"
+   ]
+  },
+  {
+   "id": "S2_l_3mNKRQ",
+   "baslik": "The SR-71's engine gave only 17% of the push at Mach 3.2",
+   "kanal": "Everything Ion",
+   "kanal_id": "UCUNGeJ4PHUz4wDY4m-SwnNg",
+   "ulke": "",
+   "dil": "en",
+   "izlenme": 747595,
+   "abone": 1110,
+   "video_sayisi": 18,
+   "kanal_izlenme": 845484,
+   "yayin_ts": "2026-12-11T17:00:13Z",
+   "sure": 176,
+   "etiketler": [],
+   "kaynak": "Mühendislik",
+   "puan": 14.47289146959011,
+   "kapak": "https://i.ytimg.com/vi/S2_l_3mNKRQ/mqdefault.jpg",
+   "kanal_yasi": 25,
+   "yt_konular": [
+    "lifestyle",
+    "knowledge",
+    "technology"
+   ]
+  },
+  {
+   "id": "K-MTvRoIi10",
+   "baslik": "How do you build a bridge pillar in the sea? It starts as a tree trunk. #bridge #engineering #shorts",
+   "kanal": "Know Why",
+   "kanal_id": "UCd_kwmduopiNQKvVxO8Z8tg",
+   "ulke": "IN",
+   "dil": "en",
+   "izlenme": 2109575,
+   "abone": 1950,
+   "video_sayisi": 36,
+   "kanal_izlenme": 3470058,
+   "yayin_ts": "2026-12-11T13:30:05Z",
+   "sure": 86,
+   "etiketler": [
+    "bridge pillar",
+    "how bridge pillars are built in the sea",
+    "how are bridge pillars built underwater",
+    "cofferdam",
+    "how a cofferdam works",
+    "sheet piles",
+    "sheet pile cofferdam",
+    "underwater construction",
+    "bridge construction",
+    "how bridges are built over water",
+    "bridge foundation",
+    "pier construction",
+    "tremie concrete",
+    "concrete underwater",
+    "shipworms"
+   ],
+   "kaynak": "Mühendislik",
+   "puan": 14.360224884424795,
+   "kapak": "https://i.ytimg.com/vi/K-MTvRoIi10/mqdefault.jpg",
+   "kanal_yasi": 40,
    "yt_konular": [
     "technology",
-    "vehicle",
+    "knowledge",
+    "lifestyle"
+   ]
+  },
+  {
+   "id": "i-PjDPt5ZLY",
+   "baslik": "One of the Greatest Comebacks in MotoGP History! 🐐🔥",
+   "kanal": "Factochan",
+   "kanal_id": "UCqA2kH8DA2HzgNpCWsn0u2A",
+   "ulke": "IN",
+   "dil": "en",
+   "izlenme": 6639433,
+   "abone": 19900,
+   "video_sayisi": 39,
+   "kanal_izlenme": 7152160,
+   "yayin_ts": "2026-12-17T14:16:44Z",
+   "sure": 80,
+   "etiketler": [],
+   "kaynak": "Eğitim",
+   "puan": 14.29646371168979,
+   "kapak": "https://i.ytimg.com/vi/i-PjDPt5ZLY/mqdefault.jpg",
+   "kanal_yasi": 171,
+   "yt_konular": [
+    "knowledge",
     "lifestyle"
    ]
   },
@@ -1184,10 +1436,10 @@
    "kanal_id": "UC1bwcvQeARxhd0pMRb6V49g",
    "ulke": "US",
    "dil": "en",
-   "izlenme": 289499,
-   "abone": 634,
+   "izlenme": 311997,
+   "abone": 757,
    "video_sayisi": 23,
-   "kanal_izlenme": 690636,
+   "kanal_izlenme": 763679,
    "yayin_ts": "2026-12-21T14:00:20Z",
    "sure": 9,
    "etiketler": [
@@ -1208,7 +1460,7 @@
     "auto mechanic"
    ],
    "kaynak": "Mühendislik",
-   "puan": 14.301249228368896,
+   "puan": 14.193899499579885,
    "kapak": "https://i.ytimg.com/vi/I2wlu_m31Lk/mqdefault.jpg",
    "kanal_yasi": 16,
    "yt_konular": [
@@ -1218,25 +1470,61 @@
    ]
   },
   {
-   "id": "i-PjDPt5ZLY",
-   "baslik": "One of the Greatest Comebacks in MotoGP History! 🐐🔥",
-   "kanal": "Factochan",
-   "kanal_id": "UCqA2kH8DA2HzgNpCWsn0u2A",
-   "ulke": "IN",
-   "dil": "en",
-   "izlenme": 6020703,
-   "abone": 18500,
-   "video_sayisi": 39,
-   "kanal_izlenme": 6606067,
-   "yayin_ts": "2026-12-17T14:16:44Z",
-   "sure": 80,
-   "etiketler": [],
-   "kaynak": "Eğitim",
-   "puan": 14.246372049485487,
-   "kapak": "https://i.ytimg.com/vi/i-PjDPt5ZLY/mqdefault.jpg",
-   "kanal_yasi": 170,
+   "id": "3qfkFh68Ikc",
+   "baslik": "Why This 54-Story Tower Balances on a Bus-Wide Base",
+   "kanal": "cress",
+   "kanal_id": "UCp9o9Q8yt-8RVqgxZgzcsSg",
+   "ulke": "US",
+   "dil": "en-US",
+   "izlenme": 489449,
+   "abone": 2450,
+   "video_sayisi": 17,
+   "kanal_izlenme": 2404198,
+   "yayin_ts": "2026-12-16T17:46:48Z",
+   "sure": 156,
+   "etiketler": [
+    "150 North Riverside",
+    "Chicago skyscraper",
+    "inverted pyramid building",
+    "structural engineering",
+    "cantilever skyscraper",
+    "tuned liquid damper",
+    "Chicago architecture",
+    "civil engineering",
+    "skyscraper physics",
+    "how things work",
+    "3d animation",
+    "shorts"
+   ],
+   "kaynak": "Mühendislik",
+   "puan": 14.173970186967743,
+   "kapak": "https://i.ytimg.com/vi/3qfkFh68Ikc/mqdefault.jpg",
+   "kanal_yasi": 75,
    "yt_konular": [
-    "knowledge",
+    "lifestyle",
+    "hobby",
+    "technology"
+   ]
+  },
+  {
+   "id": "zqRHdp1JKmQ",
+   "baslik": "Link in profilo 👇 #borsa #telefono #regalo #idearegalo #italia",
+   "kanal": "MoshiRing ",
+   "kanal_id": "UCHY0K2aOt5Q2pD2Lch5THOA",
+   "ulke": "",
+   "dil": "it",
+   "izlenme": 320627,
+   "abone": 1190,
+   "video_sayisi": 19,
+   "kanal_izlenme": 3474980,
+   "yayin_ts": "2026-12-16T20:34:52Z",
+   "sure": 13,
+   "etiketler": [],
+   "kaynak": "Finans",
+   "puan": 14.167103201136777,
+   "kapak": "https://i.ytimg.com/vi/zqRHdp1JKmQ/mqdefault.jpg",
+   "kanal_yasi": 11,
+   "yt_konular": [
     "lifestyle"
    ]
   },
@@ -1247,10 +1535,10 @@
    "kanal_id": "UCSbdt5cnb0yE_zLooiwu0cg",
    "ulke": "",
    "dil": "en",
-   "izlenme": 421346,
-   "abone": 1620,
-   "video_sayisi": 28,
-   "kanal_izlenme": 1143575,
+   "izlenme": 493120,
+   "abone": 1980,
+   "video_sayisi": 31,
+   "kanal_izlenme": 1641756,
    "yayin_ts": "2026-12-21T07:30:30Z",
    "sure": 71,
    "etiketler": [
@@ -1267,7 +1555,7 @@
     "tool resistant bars"
    ],
    "kaynak": "Mühendislik",
-   "puan": 14.14699853711891,
+   "puan": 14.159700319279134,
    "kapak": "https://i.ytimg.com/vi/a4QzgDKkjO0/mqdefault.jpg",
    "kanal_yasi": 7,
    "yt_konular": [
@@ -1284,21 +1572,61 @@
    "kanal_id": "UCoWfxg_2ufDc6_y92ubqUrw",
    "ulke": "IN",
    "dil": "ta",
-   "izlenme": 659577,
-   "abone": 3140,
-   "video_sayisi": 17,
-   "kanal_izlenme": 2316716,
+   "izlenme": 798284,
+   "abone": 3510,
+   "video_sayisi": 18,
+   "kanal_izlenme": 2541281,
    "yayin_ts": "2026-12-21T14:00:47Z",
    "sure": 155,
    "etiketler": [
     "tamil science facts, bridge construction, bridge engineering tamil, tamil facts, engineering facts tamil, science facts in tamil, tamil technology, how bridges are built, construction technology, civil engineering tamil, interesting facts tamil, kathukuvom science fact, tamil decode, educational tamil videos"
    ],
    "kaynak": "Mühendislik",
-   "puan": 14.115599284086505,
+   "puan": 14.123373105381798,
    "kapak": "https://i.ytimg.com/vi/QMEpWhzKN_0/mqdefault.jpg",
-   "kanal_yasi": 26,
+   "kanal_yasi": 27,
    "yt_konular": [
     "knowledge"
+   ]
+  },
+  {
+   "id": "qRkML4w-kFg",
+   "baslik": "How Do You Build a Tunnel Under the Sea?",
+   "kanal": "Tex Tang Explains",
+   "kanal_id": "UCnD5ttWuAnk84Ybi-ynGMsA",
+   "ulke": "",
+   "dil": "en-US",
+   "izlenme": 267492,
+   "abone": 1260,
+   "video_sayisi": 17,
+   "kanal_izlenme": 2019649,
+   "yayin_ts": "2026-12-21T15:36:04Z",
+   "sure": 120,
+   "etiketler": [
+    "underwater tunnel",
+    "how are underwater tunnels built",
+    "immersed tube tunnel",
+    "tunnel under the sea",
+    "fehmarnbelt tunnel",
+    "oresund tunnel",
+    "engineering explained",
+    "how it's made",
+    "civil engineering",
+    "megaprojects",
+    "3d animation",
+    "explainer",
+    "construction",
+    "engineering facts"
+   ],
+   "kaynak": "Mühendislik",
+   "puan": 13.62471851214167,
+   "kapak": "https://i.ytimg.com/vi/qRkML4w-kFg/mqdefault.jpg",
+   "kanal_yasi": 325,
+   "yt_konular": [
+    "entertainment",
+    "film",
+    "knowledge",
+    "lifestyle"
    ]
   },
   {
@@ -1308,10 +1636,10 @@
    "kanal_id": "UCbtcMFuRIpCfgLI9rHwRCXw",
    "ulke": "US",
    "dil": "en",
-   "izlenme": 1307465,
-   "abone": 53400,
+   "izlenme": 1388665,
+   "abone": 54400,
    "video_sayisi": 26,
-   "kanal_izlenme": 7820905,
+   "kanal_izlenme": 7935371,
    "yayin_ts": "2026-12-15T13:00:23Z",
    "sure": 1678,
    "etiketler": [
@@ -1332,7 +1660,7 @@
     "large language models explained"
    ],
    "kaynak": "Mühendislik",
-   "puan": 13.441341630343898,
+   "puan": 13.46546619721119,
    "kapak": "https://i.ytimg.com/vi/OkzLRwFWHAQ/mqdefault.jpg",
    "kanal_yasi": 86,
    "yt_konular": [
@@ -1344,43 +1672,37 @@
    ]
   },
   {
-   "id": "qRkML4w-kFg",
-   "baslik": "How Do You Build a Tunnel Under the Sea?",
-   "kanal": "Tex Tang Explains",
-   "kanal_id": "UCnD5ttWuAnk84Ybi-ynGMsA",
-   "ulke": "",
+   "id": "_gTfmfDev3o",
+   "baslik": "How Giant Ships Pass Through Canal Lock Systems 🚢 | Amazing Engineering #Shorts",
+   "kanal": "Klyrovix 3D",
+   "kanal_id": "UCwyq4FTPxwYc0X-vWdsW20A",
+   "ulke": "IN",
    "dil": "en-US",
-   "izlenme": 160429,
-   "abone": 1080,
-   "video_sayisi": 16,
-   "kanal_izlenme": 1957601,
-   "yayin_ts": "2026-12-21T15:36:04Z",
-   "sure": 120,
+   "izlenme": 465224,
+   "abone": 280,
+   "video_sayisi": 30,
+   "kanal_izlenme": 496477,
+   "yayin_ts": "2026-12-17T07:30:08Z",
+   "sure": 49,
    "etiketler": [
-    "underwater tunnel",
-    "how are underwater tunnels built",
-    "immersed tube tunnel",
-    "tunnel under the sea",
-    "fehmarnbelt tunnel",
-    "oresund tunnel",
-    "engineering explained",
-    "how it's made",
-    "civil engineering",
-    "megaprojects",
-    "3d animation",
-    "explainer",
-    "construction",
-    "engineering facts"
+    "canal lock system,",
+    "how canal locks work,",
+    "giant ships,",
+    "cargo ships,",
+    "ship engineering,",
+    "canal engineering,",
+    "water lock mechanism,"
    ],
    "kaynak": "Mühendislik",
-   "puan": 13.335402047356718,
-   "kapak": "https://i.ytimg.com/vi/qRkML4w-kFg/mqdefault.jpg",
-   "kanal_yasi": 324,
+   "puan": 13.369274231213298,
+   "kapak": "https://i.ytimg.com/vi/_gTfmfDev3o/mqdefault.jpg",
+   "kanal_yasi": 60,
    "yt_konular": [
-    "lifestyle",
-    "knowledge",
     "film",
-    "entertainment"
+    "knowledge",
+    "entertainment",
+    "lifestyle",
+    "technology"
    ]
   },
   {
@@ -1390,10 +1712,10 @@
    "kanal_id": "UCp9o9Q8yt-8RVqgxZgzcsSg",
    "ulke": "US",
    "dil": "en-US",
-   "izlenme": 204804,
-   "abone": 2420,
+   "izlenme": 208381,
+   "abone": 2450,
    "video_sayisi": 17,
-   "kanal_izlenme": 2362689,
+   "kanal_izlenme": 2404198,
    "yayin_ts": "2026-12-16T13:34:18Z",
    "sure": 173,
    "etiketler": [
@@ -1411,13 +1733,13 @@
     "Massachusetts"
    ],
    "kaynak": "Mühendislik",
-   "puan": 13.262365763467175,
+   "puan": 13.241546789514986,
    "kapak": "https://i.ytimg.com/vi/kIbGuFYbtZs/mqdefault.jpg",
    "kanal_yasi": 75,
    "yt_konular": [
-    "technology",
+    "lifestyle",
     "hobby",
-    "lifestyle"
+    "technology"
    ]
   },
   {
@@ -1427,10 +1749,10 @@
    "kanal_id": "UCl4-GJL4s0JRo04sKu53BGw",
    "ulke": "",
    "dil": "en",
-   "izlenme": 77923,
-   "abone": 179,
+   "izlenme": 79770,
+   "abone": 194,
    "video_sayisi": 8,
-   "kanal_izlenme": 103877,
+   "kanal_izlenme": 118858,
    "yayin_ts": "2026-12-18T00:29:59Z",
    "sure": 65,
    "etiketler": [
@@ -1440,13 +1762,36 @@
     "why dams don"
    ],
    "kaynak": "Mühendislik",
-   "puan": 13.104504738594674,
+   "puan": 13.09457775594126,
    "kapak": "https://i.ytimg.com/vi/wgIOR6CjWhQ/mqdefault.jpg",
+   "kanal_yasi": 8,
+   "yt_konular": [
+    "knowledge",
+    "lifestyle",
+    "technology"
+   ]
+  },
+  {
+   "id": "gA16IeoauhE",
+   "baslik": "How a rotary engine works at 9,000 RPM",
+   "kanal": "Maquineum",
+   "kanal_id": "UCuAuZO1TLhKeq3iQOe8ZmMQ",
+   "ulke": "CL",
+   "dil": "en-US",
+   "izlenme": 65155,
+   "abone": 175,
+   "video_sayisi": 8,
+   "kanal_izlenme": 175476,
+   "yayin_ts": "2026-12-19T03:15:15Z",
+   "sure": 31,
+   "etiketler": [],
+   "kaynak": "Mühendislik",
+   "puan": 12.932004012178353,
+   "kapak": "https://i.ytimg.com/vi/gA16IeoauhE/mqdefault.jpg",
    "kanal_yasi": 7,
    "yt_konular": [
     "technology",
-    "lifestyle",
-    "knowledge"
+    "lifestyle"
    ]
   },
   {
@@ -1456,10 +1801,10 @@
    "kanal_id": "UCRYy75s96oo-Ngldd4PdMGg",
    "ulke": "",
    "dil": "tr",
-   "izlenme": 215102,
-   "abone": 9680,
+   "izlenme": 223042,
+   "abone": 9710,
    "video_sayisi": 27,
-   "kanal_izlenme": 13095431,
+   "kanal_izlenme": 13183102,
    "yayin_ts": "2026-12-21T17:00:31Z",
    "sure": 103,
    "etiketler": [
@@ -1480,36 +1825,74 @@
     "ikilem"
    ],
    "kaynak": "Finans",
-   "puan": 12.911784953132322,
+   "puan": 12.819105419150794,
    "kapak": "https://i.ytimg.com/vi/-l3mLL5FMxo/mqdefault.jpg",
    "kanal_yasi": 63,
    "yt_konular": [
-    "entertainment",
-    "film"
+    "film",
+    "entertainment"
    ]
   },
   {
-   "id": "cPQn-Lv7a78",
-   "baslik": "How a Ship Lifts a 24,000-Ton Oil Platform Off Its Legs",
-   "kanal": "Engineering Uncovered",
-   "kanal_id": "UCBowdhxdRpX5CG_Dt_PMxsw",
-   "ulke": "US",
+   "id": "IwZsrv8M-pk",
+   "baslik": "The Bridge That Has No Piers #engineering #facts #shorts",
+   "kanal": "MRSK",
+   "kanal_id": "UCZwlK8k_oUtVtSS8arp8hzw",
+   "ulke": "IN",
+   "dil": "en-US",
+   "izlenme": 114026,
+   "abone": 253,
+   "video_sayisi": 11,
+   "kanal_izlenme": 474237,
+   "yayin_ts": "2026-12-16T07:14:44Z",
+   "sure": 61,
+   "etiketler": [
+    "bridge building",
+    "bridge construction",
+    "bridge engineering",
+    "build bridge",
+    "civil engineering",
+    "concrete pouring",
+    "construction",
+    "construction time",
+    "construction timelapse",
+    "engineering explained",
+    "engineering projects",
+    "engineering science",
+    "heavy machinery",
+    "project build",
+    "project management"
+   ],
+   "kaynak": "Mühendislik",
+   "puan": 12.807428384153564,
+   "kapak": "https://i.ytimg.com/vi/IwZsrv8M-pk/mqdefault.jpg",
+   "kanal_yasi": 9,
+   "yt_konular": [
+    "technology",
+    "knowledge",
+    "lifestyle"
+   ]
+  },
+  {
+   "id": "0M_gOTN8e1I",
+   "baslik": "America's Tallest Dam Holds an Incredible Secret 🌊 #OrovilleDam #California #Engineering",
+   "kanal": "USA Insights ",
+   "kanal_id": "UCvbDgS6I8jqmWp7XIf2ck-A",
+   "ulke": "",
    "dil": "en",
-   "izlenme": 270644,
-   "abone": 5870,
-   "video_sayisi": 40,
-   "kanal_izlenme": 5029304,
-   "yayin_ts": "2026-12-17T02:37:07Z",
-   "sure": 153,
+   "izlenme": 194973,
+   "abone": 226,
+   "video_sayisi": 38,
+   "kanal_izlenme": 238765,
+   "yayin_ts": "2026-12-15T19:30:02Z",
+   "sure": 97,
    "etiketler": [],
    "kaynak": "Mühendislik",
-   "puan": 12.765689164744977,
-   "kapak": "https://i.ytimg.com/vi/cPQn-Lv7a78/mqdefault.jpg",
-   "kanal_yasi": 12,
+   "puan": 12.803701273251477,
+   "kapak": "https://i.ytimg.com/vi/0M_gOTN8e1I/mqdefault.jpg",
+   "kanal_yasi": 38,
    "yt_konular": [
-    "entertainment",
-    "film",
-    "technology",
+    "tourism",
     "lifestyle"
    ]
   },
@@ -1520,15 +1903,15 @@
    "kanal_id": "UCl7ZNLhQ0QiEeshIed42WwA",
    "ulke": "",
    "dil": "en",
-   "izlenme": 129342,
-   "abone": 712,
-   "video_sayisi": 11,
-   "kanal_izlenme": 154575,
+   "izlenme": 150741,
+   "abone": 819,
+   "video_sayisi": 12,
+   "kanal_izlenme": 176921,
    "yayin_ts": "2026-12-18T06:14:44Z",
    "sure": 139,
    "etiketler": [],
    "kaynak": "Mühendislik",
-   "puan": 12.753338389355719,
+   "puan": 12.783977762174137,
    "kapak": "https://i.ytimg.com/vi/_BZbzqsaZ38/mqdefault.jpg",
    "kanal_yasi": 12,
    "yt_konular": [
@@ -1544,47 +1927,22 @@
    "kanal_id": "UCBbbJFv01HQZbFo67pfCUnQ",
    "ulke": "",
    "dil": "en-US",
-   "izlenme": 56439,
-   "abone": 989,
-   "video_sayisi": 20,
-   "kanal_izlenme": 2175127,
+   "izlenme": 56839,
+   "abone": 1010,
+   "video_sayisi": 21,
+   "kanal_izlenme": 2230434,
    "yayin_ts": "2026-12-17T11:00:34Z",
    "sure": 57,
    "etiketler": [],
    "kaynak": "Mühendislik",
-   "puan": 12.49812351513202,
+   "puan": 12.417156447082396,
    "kapak": "https://i.ytimg.com/vi/7PpWHf-hfNc/mqdefault.jpg",
    "kanal_yasi": 14,
    "yt_konular": [
-    "knowledge",
-    "society",
-    "lifestyle",
-    "technology"
-   ]
-  },
-  {
-   "id": "hY8gTqJfn8k",
-   "baslik": "How a Giant Walking Dragline Works",
-   "kanal": "Engineering Uncovered",
-   "kanal_id": "UCBowdhxdRpX5CG_Dt_PMxsw",
-   "ulke": "US",
-   "dil": "en",
-   "izlenme": 178570,
-   "abone": 5870,
-   "video_sayisi": 40,
-   "kanal_izlenme": 5029304,
-   "yayin_ts": "2026-12-18T16:59:38Z",
-   "sure": 152,
-   "etiketler": [],
-   "kaynak": "Mühendislik",
-   "puan": 12.442912694657272,
-   "kapak": "https://i.ytimg.com/vi/hY8gTqJfn8k/mqdefault.jpg",
-   "kanal_yasi": 12,
-   "yt_konular": [
-    "entertainment",
-    "film",
     "technology",
-    "lifestyle"
+    "lifestyle",
+    "society",
+    "knowledge"
    ]
   },
   {
@@ -1594,10 +1952,10 @@
    "kanal_id": "UCSbdt5cnb0yE_zLooiwu0cg",
    "ulke": "",
    "dil": "en",
-   "izlenme": 100077,
-   "abone": 1620,
-   "video_sayisi": 28,
-   "kanal_izlenme": 1143575,
+   "izlenme": 103833,
+   "abone": 1980,
+   "video_sayisi": 31,
+   "kanal_izlenme": 1641756,
    "yayin_ts": "2026-12-20T07:06:40Z",
    "sure": 88,
    "etiketler": [
@@ -1615,7 +1973,7 @@
     "up stop wheels"
    ],
    "kaynak": "Mühendislik",
-   "puan": 12.438100915010594,
+   "puan": 12.35295555477963,
    "kapak": "https://i.ytimg.com/vi/ASG7GbBcKLk/mqdefault.jpg",
    "kanal_yasi": 7,
    "yt_konular": [
@@ -1626,46 +1984,13 @@
    ]
   },
   {
-   "id": "k5tmeWCQkzo",
-   "baslik": "How Do You Build a 1 KM Skyscraper? 🏗️",
-   "kanal": "Buddy Explains",
-   "kanal_id": "UC0dofdncpKdBZAH1kyUAbGg",
-   "ulke": "US",
-   "dil": "en-US",
-   "izlenme": 90710,
-   "abone": 125,
-   "video_sayisi": 26,
-   "kanal_izlenme": 175841,
-   "yayin_ts": "2026-12-10T07:43:52Z",
-   "sure": 72,
-   "etiketler": [
-    "buddy explains",
-    "home improvement",
-    "bathroom remodel",
-    "shower remodel",
-    "tile shower",
-    "custom shower",
-    "shower waterproofing",
-    "home projects explained",
-    "buddy tile"
-   ],
-   "kaynak": "Mühendislik",
-   "puan": 12.434914732997909,
-   "kapak": "https://i.ytimg.com/vi/k5tmeWCQkzo/mqdefault.jpg",
-   "kanal_yasi": 27,
-   "yt_konular": [
-    "lifestyle",
-    "technology"
-   ]
-  },
-  {
    "id": "jjbV3jaE4og",
    "baslik": "How an Oil Rig Works #shorts #oilrig #engineering",
    "kanal": "Sketchy Business",
    "kanal_id": "UCBAfWv-J7xV2UIH08-3ubZw",
    "ulke": "",
    "dil": "en",
-   "izlenme": 51720,
+   "izlenme": 51736,
    "abone": 103,
    "video_sayisi": 14,
    "kanal_izlenme": 121885,
@@ -1689,41 +2014,51 @@
     "engineering explained"
    ],
    "kaynak": "Mühendislik",
-   "puan": 12.294331467948915,
+   "puan": 12.271629995713047,
    "kapak": "https://i.ytimg.com/vi/jjbV3jaE4og/mqdefault.jpg",
    "kanal_yasi": 31,
    "yt_konular": [
-    "lifestyle",
-    "technology",
+    "video game culture",
     "knowledge",
-    "video game culture"
+    "technology",
+    "lifestyle"
    ]
   },
   {
-   "id": "ju5kLhyOD2A",
-   "baslik": "How This Bridge Lets Boats Sail OVER Cars",
-   "kanal": "Easy Explainer ",
-   "kanal_id": "UCQJoj7vLQvUsecOfUaN_d5w",
-   "ulke": "US",
+   "id": "z-fn1BExse4",
+   "baslik": "The Pipe Under Your Yard That Cools Your House",
+   "kanal": "Why It's Built That Way",
+   "kanal_id": "UCHBfOE5PKRLg8uZbKwZ4S9A",
+   "ulke": "KR",
    "dil": "en",
-   "izlenme": 52121,
-   "abone": 7520,
-   "video_sayisi": 14,
-   "kanal_izlenme": 10480766,
-   "yayin_ts": "2026-12-17T07:46:07Z",
-   "sure": 48,
-   "etiketler": [],
+   "izlenme": 60567,
+   "abone": 163,
+   "video_sayisi": 11,
+   "kanal_izlenme": 70832,
+   "yayin_ts": "2026-12-18T15:35:01Z",
+   "sure": 59,
+   "etiketler": [
+    "cooling tube",
+    "cutaway animation",
+    "diy cooling",
+    "earth air heat exchanger",
+    "earth tube",
+    "geothermal cooling",
+    "ground coupled heat exchanger",
+    "home ventilation",
+    "how it works",
+    "off grid cooling",
+    "passive cooling",
+    "passive house"
+   ],
    "kaynak": "Mühendislik",
-   "puan": 12.281965982512979,
-   "kapak": "https://i.ytimg.com/vi/ju5kLhyOD2A/mqdefault.jpg",
-   "kanal_yasi": 7,
+   "puan": 12.16354659788815,
+   "kapak": "https://i.ytimg.com/vi/z-fn1BExse4/mqdefault.jpg",
+   "kanal_yasi": 10,
    "yt_konular": [
-    "knowledge",
-    "video game culture",
-    "film",
-    "technology",
+    "entertainment",
     "lifestyle",
-    "entertainment"
+    "film"
    ]
   },
   {
@@ -1733,10 +2068,10 @@
    "kanal_id": "UC7YCrIBSkC08VKVjwGG1rDA",
    "ulke": "",
    "dil": "en",
-   "izlenme": 226693,
-   "abone": 2090,
-   "video_sayisi": 26,
-   "kanal_izlenme": 470606,
+   "izlenme": 235290,
+   "abone": 2260,
+   "video_sayisi": 27,
+   "kanal_izlenme": 495172,
    "yayin_ts": "2026-12-15T11:20:29Z",
    "sure": 501,
    "etiketler": [
@@ -1757,13 +2092,38 @@
     "omnimover"
    ],
    "kaynak": "Mühendislik",
-   "puan": 12.17273666531608,
+   "puan": 12.114470370965051,
    "kapak": "https://i.ytimg.com/vi/Fmp8iYfZYwM/mqdefault.jpg",
-   "kanal_yasi": 82,
+   "kanal_yasi": 83,
    "yt_konular": [
-    "film",
+    "lifestyle",
     "tourism",
-    "lifestyle"
+    "film"
+   ]
+  },
+  {
+   "id": "f_SYBCOhUpY",
+   "baslik": "How Do You Get a Crane Off a Skyscraper?",
+   "kanal": "Innerwerk",
+   "kanal_id": "UCnTvnGKePX4tJlwvftNzS1g",
+   "ulke": "TR",
+   "dil": "en",
+   "izlenme": 61585,
+   "abone": 38,
+   "video_sayisi": 13,
+   "kanal_izlenme": 63877,
+   "yayin_ts": "2026-12-18T23:14:01Z",
+   "sure": 62,
+   "etiketler": [],
+   "kaynak": "Mühendislik",
+   "puan": 12.014284109065523,
+   "kapak": "https://i.ytimg.com/vi/f_SYBCOhUpY/mqdefault.jpg",
+   "kanal_yasi": 23,
+   "yt_konular": [
+    "lifestyle",
+    "technology",
+    "society",
+    "film"
    ]
   },
   {
@@ -1773,10 +2133,10 @@
    "kanal_id": "UCojx7502uenk8wJe5lcWnQQ",
    "ulke": "IN",
    "dil": "hi",
-   "izlenme": 535051,
-   "abone": 7030,
+   "izlenme": 539140,
+   "abone": 7170,
    "video_sayisi": 38,
-   "kanal_izlenme": 2223700,
+   "kanal_izlenme": 2271843,
    "yayin_ts": "2026-12-15T13:36:07Z",
    "sure": 110,
    "etiketler": [
@@ -1797,15 +2157,15 @@
     "Mega Dam Technology"
    ],
    "kaynak": "Mühendislik",
-   "puan": 11.959786331758778,
+   "puan": 11.927902747658933,
    "kapak": "https://i.ytimg.com/vi/6chADnsn3kM/mqdefault.jpg",
-   "kanal_yasi": 36,
+   "kanal_yasi": 37,
    "yt_konular": [
-    "film",
-    "lifestyle",
-    "knowledge",
     "technology",
-    "entertainment"
+    "knowledge",
+    "lifestyle",
+    "entertainment",
+    "film"
    ]
   },
   {
@@ -1815,62 +2175,22 @@
    "kanal_id": "UCJq-lZbnDvHCKUehN3shyrQ",
    "ulke": "IN",
    "dil": "te",
-   "izlenme": 208789,
+   "izlenme": 209063,
    "abone": 10400,
    "video_sayisi": 27,
-   "kanal_izlenme": 6638604,
+   "kanal_izlenme": 6756872,
    "yayin_ts": "2026-12-13T02:30:29Z",
    "sure": 93,
    "etiketler": [],
    "kaynak": "Mühendislik",
-   "puan": 11.58006696844159,
+   "puan": 11.560207312803346,
    "kapak": "https://i.ytimg.com/vi/aJiVtkSiVuI/mqdefault.jpg",
-   "kanal_yasi": 15,
+   "kanal_yasi": 16,
    "yt_konular": [
     "lifestyle",
     "technology",
     "entertainment",
     "film"
-   ]
-  },
-  {
-   "id": "9d7ZP9LxCSs",
-   "baslik": "Bafra'nın meşhur nokulu nasıl yapılır? #LezzetHaritası #shorts",
-   "kanal": "Lezzet Haritası",
-   "kanal_id": "UCU3VEOfn2dOO4VCdHNvQ_Dg",
-   "ulke": "TR",
-   "dil": "tr",
-   "izlenme": 93120,
-   "abone": 502,
-   "video_sayisi": 40,
-   "kanal_izlenme": 330944,
-   "yayin_ts": "2026-12-16T13:14:26Z",
-   "sure": 170,
-   "etiketler": [
-    "Ezgi Sertel",
-    "Lezzet Haritası",
-    "Ezgi Sertel ile Lezzet Haritası",
-    "Lezzet Haritası tüm bölümler",
-    "Lezzet Haritası izle",
-    "yöresel yemek tarifleri",
-    "Türk mutfağı",
-    "Anadolu lezzetleri",
-    "gezi programı",
-    "yemek programı",
-    "sokak lezzetleri",
-    "köy yemekleri",
-    "gastronomi",
-    "geleneksel Türk yemekleri",
-    "memleket lezzetleri"
-   ],
-   "kaynak": "Mühendislik",
-   "puan": 11.09917203832028,
-   "kapak": "https://i.ytimg.com/vi/9d7ZP9LxCSs/mqdefault.jpg",
-   "kanal_yasi": 29,
-   "yt_konular": [
-    "food",
-    "lifestyle",
-    "tourism"
    ]
   },
   {
@@ -1880,10 +2200,10 @@
    "kanal_id": "UC57avmUDtVOifwFUVMzDGbQ",
    "ulke": "BR",
    "dil": "pt-BR",
-   "izlenme": 69175,
-   "abone": 78900,
-   "video_sayisi": 26,
-   "kanal_izlenme": 30774687,
+   "izlenme": 69455,
+   "abone": 79200,
+   "video_sayisi": 27,
+   "kanal_izlenme": 30809909,
    "yayin_ts": "2026-12-11T19:00:22Z",
    "sure": 172,
    "etiketler": [
@@ -1902,9 +2222,9 @@
     "de onde vem a energia elétrica"
    ],
    "kaynak": "Mühendislik",
-   "puan": 10.49021018330834,
+   "puan": 10.428899820676666,
    "kapak": "https://i.ytimg.com/vi/0BuTtZuRM7M/mqdefault.jpg",
-   "kanal_yasi": 59,
+   "kanal_yasi": 60,
    "yt_konular": [
     "lifestyle",
     "video game culture",
@@ -1915,89 +2235,102 @@
  "konular": [
   {
    "terim": "engineering",
-   "kanal_sayisi": 15,
-   "toplam": 67063809,
+   "kanal_sayisi": 18,
+   "toplam": 81108609,
    "kanal_idler": [
     "UCfh5zXxSnXqoYeNjRT0JSLQ",
     "UCGteEbzcCZC3v8eXzsuTsug",
     "UCDGIg0AJYKkdB_VVZzkverw",
     "UCqW95xAEy9nb7dy3M5JL3vg",
     "UC_Fen4io5HBCOZ8JDqtrWjQ",
+    "UCLfU23u9pMnQhP5gYcCWMZw",
     "UC173CM7f8B5BHgMCZpUdRkA",
     "UC4bYcZB7kc4CYGGFg5dcquw",
     "UC1bwcvQeARxhd0pMRb6V49g",
+    "UCp9o9Q8yt-8RVqgxZgzcsSg",
     "UCSbdt5cnb0yE_zLooiwu0cg",
     "UCoWfxg_2ufDc6_y92ubqUrw",
     "UCnD5ttWuAnk84Ybi-ynGMsA",
-    "UCp9o9Q8yt-8RVqgxZgzcsSg",
+    "UCwyq4FTPxwYc0X-vWdsW20A",
+    "UCZwlK8k_oUtVtSS8arp8hzw",
     "UCl7ZNLhQ0QiEeshIed42WwA",
     "UCBAfWv-J7xV2UIH08-3ubZw",
     "UCojx7502uenk8wJe5lcWnQQ"
    ],
    "firsat": {
     "seviye": "orta",
-    "pay": 0.4949240267683566,
-    "toplam": 247916004,
+    "pay": 0.4087424014798555,
+    "toplam": 245100686,
     "video": 25,
     "buyuk": 4,
     "yeniler": [
      {
       "kanal_id": "UCpfBp6YPcj8tU6emurlvWDQ",
       "kanal": "ChatGPT India",
-      "izl": 24346885
-     },
-     {
-      "kanal_id": "UCZIuRWQKbqqAXrlCbOi6wiQ",
-      "kanal": "Ancient Kingdoms",
-      "izl": 11197780
+      "izl": 25179716
      },
      {
       "kanal_id": "UCqW95xAEy9nb7dy3M5JL3vg",
       "kanal": "Timmy",
-      "izl": 10950356
+      "izl": 12782804
      },
      {
       "kanal_id": "UCs3fVekmZhQ9_yPhm7dLONQ",
       "kanal": "তাহলে কি I TAHOLE Ki?",
-      "izl": 10349482
+      "izl": 10472485
+     },
+     {
+      "kanal_id": "UC0RPhsT78tEy5kJDjWTlGcg",
+      "kanal": "Drawn to Infinity",
+      "izl": 10428597
      }
     ]
    }
   },
   {
-   "terim": "science",
-   "kanal_sayisi": 7,
-   "toplam": 78460316,
+   "terim": "works",
+   "kanal_sayisi": 12,
+   "toplam": 34168602,
    "kanal_idler": [
-    "UCfh5zXxSnXqoYeNjRT0JSLQ",
     "UCFvH2bd_BruMKa65Y7hwa9Q",
+    "UCQJRFj3qYBww3YM9dGj1zfw",
     "UCDGIg0AJYKkdB_VVZzkverw",
-    "UCs3fVekmZhQ9_yPhm7dLONQ",
-    "UCz6PHAX2VxTBrDoNUX7qLzg",
     "UC4bYcZB7kc4CYGGFg5dcquw",
-    "UCoWfxg_2ufDc6_y92ubqUrw"
+    "UCd_kwmduopiNQKvVxO8Z8tg",
+    "UC1bwcvQeARxhd0pMRb6V49g",
+    "UCbtcMFuRIpCfgLI9rHwRCXw",
+    "UCuAuZO1TLhKeq3iQOe8ZmMQ",
+    "UCBAfWv-J7xV2UIH08-3ubZw",
+    "UCHBfOE5PKRLg8uZbKwZ4S9A",
+    "UC7YCrIBSkC08VKVjwGG1rDA",
+    "UCojx7502uenk8wJe5lcWnQQ"
    ],
    "firsat": {
     "seviye": "doymus",
-    "pay": 0.16916957903388655,
-    "toplam": 224395924,
+    "pay": 0.1883197301588488,
+    "toplam": 241073386,
     "video": 25,
-    "buyuk": 10,
+    "buyuk": 14,
     "yeniler": [
      {
-      "kanal_id": "UCUaCSdls1K2IYBx-SLMzWTA",
-      "kanal": "Meanwhilefact",
-      "izl": 15202780
+      "kanal_id": "UCq2vK7xNIneszJ9yXDzs_fw",
+      "kanal": "Backroom Armory",
+      "izl": 26804428
      },
      {
-      "kanal_id": "UCs3fVekmZhQ9_yPhm7dLONQ",
-      "kanal": "তাহলে কি I TAHOLE Ki?",
-      "izl": 10349482
+      "kanal_id": "UCFMT6vw2TaNUCNhHRt5ExWg",
+      "kanal": "Explorix",
+      "izl": 9359515
      },
      {
-      "kanal_id": "UCxlrRUKmD5t4whj5YuainGQ",
-      "kanal": "The Idea Frame",
-      "izl": 5560583
+      "kanal_id": "UCcXgNWClywXI0-bUju7xJRA",
+      "kanal": "Peekr3D",
+      "izl": 4646500
+     },
+     {
+      "kanal_id": "UCLGLO67bfhxME-CI29-3jrA",
+      "kanal": "Until It's Made",
+      "izl": 4588432
      }
     ]
    }
@@ -2005,7 +2338,7 @@
   {
    "terim": "history",
    "kanal_sayisi": 6,
-   "toplam": 51500949,
+   "toplam": 53394829,
    "kanal_idler": [
     "UCM4kRTBcGYrqCijZ1R1J5sA",
     "UCQJRFj3qYBww3YM9dGj1zfw",
@@ -2016,71 +2349,112 @@
    ],
    "firsat": {
     "seviye": "doymus",
-    "pay": 0.11203064675560807,
-    "toplam": 155984407,
+    "pay": 0.23626906897363764,
+    "toplam": 180825739,
     "video": 25,
-    "buyuk": 8,
+    "buyuk": 6,
     "yeniler": [
+     {
+      "kanal_id": "UCrzwl-CftdYG9qV3KK8ojxQ",
+      "kanal": "We Craft Stories",
+      "izl": 6981854
+     },
+     {
+      "kanal_id": "UCTmtvPnXWJ5ksJ9E9qBnYfQ",
+      "kanal": "CombatLogic",
+      "izl": 5291769
+     },
      {
       "kanal_id": "UCsfwxuNsQfMqZbnNzh5Ub4A",
       "kanal": "Lore Konnect",
-      "izl": 5088568
+      "izl": 5117919
      },
      {
-      "kanal_id": "UCZ0lJf82Vtr8B4ZUSl0LCtQ",
-      "kanal": "ZipStories",
-      "izl": 4356165
-     },
-     {
-      "kanal_id": "UCnV6oQ6XZNC5l8stdeNBPRQ",
-      "kanal": "Soren Explain",
-      "izl": 2723763
-     },
-     {
-      "kanal_id": "UCZESpAgoy-aXb_9abtM_GhA",
-      "kanal": "Empire Snacks",
-      "izl": 2711934
+      "kanal_id": "UCN3mHsbKsxlhmRdOTuF3b0g",
+      "kanal": "Vietnam Fine Print",
+      "izl": 4923053
      }
     ]
    }
   },
   {
-   "terim": "does",
-   "kanal_sayisi": 5,
-   "toplam": 7609434,
+   "terim": "water",
+   "kanal_sayisi": 6,
+   "toplam": 12281884,
    "kanal_idler": [
-    "UCFvH2bd_BruMKa65Y7hwa9Q",
-    "UCbtcMFuRIpCfgLI9rHwRCXw",
+    "UCaXF9U7zCwHqWG9FotM_Kjw",
+    "UC8Ag17iKr03zgS4esJaviww",
+    "UCd_kwmduopiNQKvVxO8Z8tg",
+    "UCwyq4FTPxwYc0X-vWdsW20A",
     "UCl4-GJL4s0JRo04sKu53BGw",
-    "UCBAfWv-J7xV2UIH08-3ubZw",
     "UCojx7502uenk8wJe5lcWnQQ"
    ],
    "firsat": {
     "seviye": "doymus",
-    "pay": 0.23303495448022096,
-    "toplam": 311094656,
+    "pay": 0.11710586706827526,
+    "toplam": 373306087,
     "video": 25,
-    "buyuk": 14,
+    "buyuk": 10,
     "yeniler": [
      {
-      "kanal_id": "UCLPShh_f73oTwsiMZehv1DQ",
-      "kanal": "معلومات طبية",
-      "izl": 25988412
+      "kanal_id": "UCjG5rVw3GIU28YgAkILQH-A",
+      "kanal": "Crazy JBL speaker Water jumping",
+      "izl": 8297175
      },
      {
-      "kanal_id": "UCHQjC-27ubQ67LZhKdBwqOg",
-      "kanal": "PawThoughts",
-      "izl": 16968409
+      "kanal_id": "UCJk8viE5N8gl3JKn1FjTC5w",
+      "kanal": "AI-Construction ",
+      "izl": 8142025
      },
      {
-      "kanal_id": "UCTP8n9l2hJsGoWnGLluy3NQ",
-      "kanal": "Price of Power",
-      "izl": 10331744
+      "kanal_id": "UC1ZiWF4elMEsEitY7oqhRZw",
+      "kanal": "Sir Bamboo",
+      "izl": 7000696
      },
      {
-      "kanal_id": "UCFvH2bd_BruMKa65Y7hwa9Q",
-      "kanal": "Xerox 3D",
-      "izl": 5637275
+      "kanal_id": "UCj6KQPHDUW2YsxmBS9FM9Zw",
+      "kanal": "InsaneClips",
+      "izl": 6906348
+     }
+    ]
+   }
+  },
+  {
+   "terim": "off",
+   "kanal_sayisi": 4,
+   "toplam": 2483984,
+   "kanal_idler": [
+    "UCz_O1K577J0AlXWzkIYxDSw",
+    "UCp9o9Q8yt-8RVqgxZgzcsSg",
+    "UCHBfOE5PKRLg8uZbKwZ4S9A",
+    "UCnTvnGKePX4tJlwvftNzS1g"
+   ],
+   "firsat": {
+    "seviye": "doymus",
+    "pay": 0.11931105476680534,
+    "toplam": 608030682,
+    "video": 25,
+    "buyuk": 10,
+    "yeniler": [
+     {
+      "kanal_id": "UC_NyGlezeiFt2mp_S2-Ta6w",
+      "kanal": "PIVOTX ",
+      "izl": 16650349
+     },
+     {
+      "kanal_id": "UCjMh66cNEpYoy-UlmHMQ82Q",
+      "kanal": "Everything Ranked Short",
+      "izl": 15448563
+     },
+     {
+      "kanal_id": "UCbeOzNh3zxeJg539UB3hRzw",
+      "kanal": "King Baby",
+      "izl": 12923990
+     },
+     {
+      "kanal_id": "UCp8vWHFjM0mp_3O002Z303A",
+      "kanal": "FnyClippings",
+      "izl": 11421081
      }
     ]
    }
