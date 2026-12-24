@@ -14,11 +14,13 @@ Kota (15 Ekim 2026'dan beri): arama (search.list) ayrı kotada, günde 100 çağ
 20 Kas 2026'dan beri sadece mühendislik + finans: genel tarama ~25 arama (Eğitim + Bilim & Teknoloji × 2 zaman
 dilimi global + 2 kategori × günün yüksek gelirli pazarı + 2 kategori Türkiye + Mühendislik 3 + Finans 3 + 5 konunun fırsat ölçümü + en güçlü 3 kanalın İngilizce ve Türkiye
 pazar ölçümü + vidIQ nişlerinden en fazla 3'ünün fırsat ölçümü). Haftada bir +12 (evergreen). Global konulu
-tarama konu başına ~17 arama; kanal incelemesi 2. (Fikir Kutusu 24 Ekim'de durduruldu.) Çeviriler kota harcamaz.
+tarama konu başına ~17 arama; 💰 Finans bölümü (finans.py) günde bir kez 32 arama; kanal incelemesi 2. (Fikir Kutusu 24 Ekim'de durduruldu.) Çeviriler kota harcamaz.
 Sayfa altında ikisi ayrı gösterilir: "48/100 arama · 210 birim".
 """
 import argparse, collections, concurrent.futures, datetime as dt, html, json, math, os, re, sqlite3, sys, time
 import urllib.error, urllib.parse, urllib.request
+
+import finans
 
 API = "https://www.googleapis.com/youtube/v3/"
 # Müzik ve Haber bilerek yok: plak şirketleri / büyük haber kanalları niş sinyali vermiyor.
@@ -1395,6 +1397,7 @@ section{scroll-margin-top:12px}
 .ara-kutu{width:100%;padding:11px 14px;border:1px solid var(--cizgi);border-radius:12px;background:var(--kart);color:var(--yazi);
   font:inherit;margin-bottom:12px}
 .kanal-kart[hidden]{display:none}
+.finans-video .rzs+.eylem{margin-top:12px}
 .paylas{flex:none;width:46px;border:0;border-radius:12px;background:var(--zemin2);color:var(--yazi);font-size:18px;cursor:pointer}
 details.oneri,details.fikir{margin:12px 14px 0;padding:10px 12px;border-radius:12px;background:var(--zemin2);font-size:14px}
 details.fikir{margin:12px 0 0} details summary{cursor:pointer;font-weight:700;list-style-position:inside}
@@ -1405,11 +1408,11 @@ details.fikir ul{margin:6px 0 0;padding-left:18px} details.fikir li{margin:5px 0
   body[data-genel="1"] main{max-width:1320px;padding-left:32px;padding-right:32px}
   body[data-genel="0"] main{max-width:960px}
   h1{font-size:26px}
-  #kanallar,#evergreen,#trendler{display:grid;grid-template-columns:repeat(auto-fill,minmax(380px,1fr));gap:14px;
+  #kanallar,#evergreen,#trendler,#finans{display:grid;grid-template-columns:repeat(auto-fill,minmax(380px,1fr));gap:14px;
     align-items:start}
-  #kanallar>:not(article),#evergreen>:not(article),#trendler>:not(article){grid-column:1/-1}
-  #kanallar>article,#evergreen>article,#trendler>article{margin-bottom:0}
-  #kanallar>.filtreler{margin:0;padding:0;flex-wrap:wrap;overflow:visible}
+  #kanallar>:not(article),#evergreen>:not(article),#trendler>:not(article),#finans>:not(article){grid-column:1/-1}
+  #kanallar>article,#evergreen>article,#trendler>article,#finans>article{margin-bottom:0}
+  #kanallar>.filtreler,#finans>.filtreler{margin:0;padding:0;flex-wrap:wrap;overflow:visible}
   #sira-disi>.kart{display:grid;grid-template-columns:repeat(2,1fr)} #sira-disi>.kart>.video{margin-top:0}
   .galeri{grid-template-columns:repeat(6,1fr);gap:10px}
   .kaydir .one-cikanlar{display:grid;grid-template-columns:repeat(auto-fill,minmax(290px,1fr));gap:14px;overflow:visible;
@@ -1417,7 +1420,7 @@ details.fikir ul{margin:6px 0 0;padding-left:18px} details.fikir li{margin:5px 0
   .kaydir .kart.one{max-width:none}
   .kaydir .ok-dugme,.kaydir+.noktalar,.mobil-ipucu{display:none}
   #benim{max-width:760px}
-  .alt-menu{left:50%;right:auto;transform:translateX(-50%);width:640px;border:1px solid var(--cizgi);border-bottom:0;
+  .alt-menu{left:50%;right:auto;transform:translateX(-50%);width:720px;border:1px solid var(--cizgi);border-bottom:0;
     border-radius:16px 16px 0 0}
   .bildirim{bottom:96px}
 }
@@ -1662,6 +1665,20 @@ document.querySelectorAll("#filtreler .filtre").forEach(function (b) {
 });
 var araKutu = document.getElementById("ara-kutu");
 if (araKutu) araKutu.addEventListener("input", filtrele);
+
+// ---- Finans sekmesinin kendi filtreleri (diğer bölümlerden bağımsız)
+document.querySelectorAll("#finans-filtre .filtre").forEach(function (b) {
+  b.addEventListener("click", function () {
+    var f = b.dataset.ff, gorunen = 0;
+    document.querySelectorAll("#finans-filtre .filtre").forEach(function (x) { x.classList.toggle("secili", x === b); });
+    document.querySelectorAll(".finans-video,.finans-kanal").forEach(function (k) {
+      var d = k.dataset;
+      k.hidden = !(f === "hepsi" || (f === "yeni" ? d.yeni === "1" : f === "kisa" ? d.kisa === "1" : f === "uzun" ? d.kisa === "0" : d.konu === f));
+      if (!k.hidden) gorunen++;
+    });
+    document.getElementById("finans-bos").hidden = gorunen > 0;
+  });
+});
 
 // ---- Paylaş
 document.addEventListener("click", function (e) {
@@ -2037,6 +2054,7 @@ def rapor(sonuc, nisler, a, yol, harcanan, kok=""):
                   + kapak_galerisi(sonuc) + "</section>")
         ust = ""
         govde += evergreen_html()
+        govde += finans.bolum_html(sys.modules[__name__], getattr(a, "finans_veri", None))
 
         def one_kart(c):
             ust_satir = f'<div class="one-etiket">{c["ikon"]} {c["baslik"]}</div>'
@@ -2135,6 +2153,7 @@ tarama yapar. Yeşil <b>Run workflow</b>'a bas, 2 dakika sonra ↻ ile yenile.</
 </main>
 <nav class="alt-menu" aria-label="Bölümler">
 <a href="{kok}index.html#bugun" data-b="bugun"><span>🏠</span>Bugün</a>
+<a href="{kok}index.html#finans" data-b="finans"><span>💰</span>Finans</a>
 <a href="{kok}index.html#kanallar" data-b="kanallar"><span>🔥</span>Kanallar</a>
 <a href="{kok}index.html#sira-disi" data-b="sira-disi"><span>🎯</span>Sıra dışı</a>
 <a href="{kok}index.html#evergreen" data-b="evergreen"><span>🌲</span>Kalıcı</a>
@@ -2425,6 +2444,23 @@ def calistir_kanal(a, yt, durum_yol):
     print(f"Rapor: {os.path.join(a.site, dosya)}")
 
 
+def finans_guncelle(yt, a):
+    """💰 Finans sekmesinin verisi (site/finans.json). Buradaki hiçbir hata genel taramayı durduramaz."""
+    yol, simdi = os.path.join(a.site, "finans.json"), dt.datetime.now(dt.timezone.utc)
+    veri = {}
+    try:
+        veri = finans.taze(json_oku(yol, {}), simdi)
+        if finans.bugun_tarandi(veri, simdi):
+            print("Finans: bugün zaten tarandı, kota harcanmadı.")
+            return veri
+        print("Finans taraması...")
+        veri = finans.tara(sys.modules[__name__], yt, veri, simdi)
+        json_yaz(yol, veri)
+    except Exception as h:
+        print(f"Finans taraması atlandı: {h}")
+    return veri
+
+
 def calistir(a):
     key = os.environ.get("YT_API_KEY")
     if not key:
@@ -2504,6 +2540,7 @@ def calistir(a):
             eg = dict(ts=dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds"), liste=evergreen_tara(yt, a))
         a.ceviri_tr.update(turkceye([x["baslik"] for x in eg.get("liste", [])]
                                     + [t for t, _, _ in evergreen_konular(eg.get("liste", []))]))
+        a.finans_veri = finans_guncelle(yt, a)
     db = db_ac(a.db)
     try:
         gecmisle_karsilastir(db, sonuc)
