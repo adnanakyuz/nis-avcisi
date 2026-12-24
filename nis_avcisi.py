@@ -20,7 +20,7 @@ Sayfa altında ikisi ayrı gösterilir: "48/100 arama · 210 birim".
 import argparse, collections, concurrent.futures, datetime as dt, html, json, math, os, re, sqlite3, sys, time
 import urllib.error, urllib.parse, urllib.request
 
-import finans
+import finans, gorunum
 
 API = "https://www.googleapis.com/youtube/v3/"
 # Müzik ve Haber bilerek yok: plak şirketleri / büyük haber kanalları niş sinyali vermiyor.
@@ -1347,10 +1347,10 @@ def kanal_onerileri(k, kazanc, pazar, trend_f):
 
 
 CSS = """
-:root{--bg:#f6f5f2;--kart:#fff;--yazi:#1c1b19;--soluk:#6d6a63;--cizgi:#e4e1da;--vurgu:#d4361c;--iyi:#1f7a4d;--uyari:#9a6700;--zemin2:#f0eee9}
+:root{--bg:#f2f4f8;--kart:#fff;--yazi:#14203a;--soluk:#586378;--cizgi:#dde2ea;--vurgu:#7a5a17;--iyi:#1a7350;--uyari:#8c5a00;--kotu:#a03345;--zemin2:#e9edf3;--dugme:#fff;--menu:rgba(255,255,255,.93);--vitrin1:#fff;--vitrin2:#e6e0cf}
 /* Görünüm: varsayılan telefonun ayarı (otomatik); Profil'den Açık/Koyu seçilirse html[data-tema] onu zorlar. */
-@media (prefers-color-scheme:dark){:root:not([data-tema=acik]){--bg:#141413;--kart:#1e1d1b;--yazi:#efede8;--soluk:#a19d94;--cizgi:#33312d;--vurgu:#ff6a4d;--iyi:#4cc38a;--uyari:#e3b341;--zemin2:#272522}}
-:root[data-tema=koyu]{--bg:#141413;--kart:#1e1d1b;--yazi:#efede8;--soluk:#a19d94;--cizgi:#33312d;--vurgu:#ff6a4d;--iyi:#4cc38a;--uyari:#e3b341;--zemin2:#272522}
+@media (prefers-color-scheme:dark){:root:not([data-tema=acik]){--bg:#0d1524;--kart:#162036;--yazi:#f1ece0;--soluk:#9ba6ba;--cizgi:#28344e;--vurgu:#dcc184;--iyi:#58c496;--uyari:#e3ae55;--kotu:#dd7c88;--zemin2:#1f2b45;--dugme:#0d1524;--menu:rgba(18,27,46,.92);--vitrin1:#22345a;--vitrin2:#121b30}}
+:root[data-tema=koyu]{--bg:#0d1524;--kart:#162036;--yazi:#f1ece0;--soluk:#9ba6ba;--cizgi:#28344e;--vurgu:#dcc184;--iyi:#58c496;--uyari:#e3ae55;--kotu:#dd7c88;--zemin2:#1f2b45;--dugme:#0d1524;--menu:rgba(18,27,46,.92);--vitrin1:#22345a;--vitrin2:#121b30}
 *{box-sizing:border-box}
 body{margin:0;background:var(--bg);color:var(--yazi);font:16px/1.45 system-ui,-apple-system,"Segoe UI",sans-serif;-webkit-tap-highlight-color:transparent}
 a{color:inherit;text-decoration:none}
@@ -1507,7 +1507,7 @@ article.kart{position:relative} .kanal{padding-right:44px}
 .oneri{margin:12px 14px 0;padding:10px 12px;border-radius:12px;background:var(--zemin2);font-size:14px}
 .oneri ul{margin:6px 0 0;padding-left:0;list-style:none} .oneri li{margin-top:6px}
 footer{color:var(--soluk);font-size:12px;margin-top:28px}
-"""
+""" + gorunum.EK_CSS
 
 # Sayfa açılınca durum.json'dan kota uyarısını, ana sayfada aramalar.json'dan "Aramalarım" listesini okur.
 JS = """
@@ -1551,7 +1551,7 @@ function favCiz() {
     b.setAttribute("aria-label", on ? "Beğendiklerimden çıkar" : "Beğendiklerime ekle");
   });
   var sayac = document.getElementById("fav-sayi");
-  if (sayac) sayac.textContent = l.length ? "⭐ " + l.length : "⭐";
+  if (sayac) { var sv = sayac.querySelector("svg"); sayac.textContent = l.length ? " " + l.length : ""; if (sv) sayac.prepend(sv); }
   var kutu = document.getElementById("fav-kutu"), liste = document.getElementById("fav-liste");
   if (!kutu) return;
   liste.textContent = "";
@@ -1591,7 +1591,7 @@ if (VK) Promise.all([
   var d = s[0], ek = s[1] || {}, tr = ek.ceviri || {}, fr = ek.firsat || {};
   var l = (d.nisler || []).slice(0, 12);
   if (!l.length) return;
-  var FR = {bos: ["bos", "🟢 Boş alan"], orta: ["orta", "🟡 Rekabet orta"], dusuk: ["dusuk", "⚪ Talep az"], doymus: ["doymus", "🔴 Doymuş"]};
+  var FR = {bos: ["bos", "Boş alan"], orta: ["orta", "Rekabet orta"], dusuk: ["dusuk", "Talep az"], doymus: ["doymus", "Doymuş"]};
   var DIL = {en: "İngilizce", de: "Almanca", ja: "Japonca", fr: "Fransızca", nl: "Felemenkçe", sv: "İsveççe", no: "Norveççe",
              da: "Danca", fi: "Fince", it: "İtalyanca", ko: "Korece", pl: "Lehçe"};
   function k(n) { return n >= 1e6 ? (n / 1e6).toFixed(1).replace(".0", "") + "M" : n >= 1e3 ? Math.round(n / 1e3) + "K" : String(n || 0); }
@@ -1600,7 +1600,7 @@ if (VK) Promise.all([
   function gun(iso) { return iso ? Math.floor((Date.now() - new Date(iso)) / 864e5) : null; }
   var yas = gun(d.guncelleme);
   var uyari = yas !== null && yas >= 2 ? '<p class="uyari">⚠️ vidIQ verisi ' + yas + ' gündür güncellenmedi; günlük görev çalışmamış olabilir.</p>' : '';
-  VK.innerHTML = '<h2>🔎 vidIQ&#39;nun bulduğu nişler</h2><p class="alt-baslik">Yüksek gelirli dillerde hızla büyüyen kanalların '
+  VK.innerHTML = '<h2>vidIQ&#39;nun bulduğu nişler</h2><p class="alt-baslik">Yüksek gelirli dillerde hızla büyüyen kanalların '
     + 'konuları; birden çok kanalda birlikte tutan konu üstte. Kanallar sadece örnek: konuyu al, özgün yap. '
     + '✅ = Niş Avcısı da bu konuyu gördü. Son güncelleme: ' + (yas === null ? '?' : yas === 0 ? 'bugün' : yas + ' gün önce') + '.</p>'
     + uyari + '<div class="kart bolum"><ul class="satirlar">'
@@ -1779,7 +1779,7 @@ if (form) {
     });
   });
   // Görünüm seçimi anında uygulanır ve kaydedilir (Kaydet'e basmaya gerek yok).
-  var tema = oku("nis-tema", "oto");
+  var tema = oku("nis-tema", "koyu");
   document.querySelectorAll(".tema-sec").forEach(function (b) {
     b.classList.toggle("secili", b.dataset.tema === tema);
     b.addEventListener("click", function () {
@@ -2016,7 +2016,7 @@ def rapor(sonuc, nisler, a, yol, harcanan, kok=""):
         f = n.get("firsat")
         firsat = (f'<dt>Fırsat</dt><dd><span class="fr {FIRSAT_ETIKET[f["seviye"]][0]}">{FIRSAT_ETIKET[f["seviye"]][1]}</span> '
                   f'{firsat_metni(f)}</dd>') if f else ""
-        return (f'<article class="kart nis"><div class="nis-ust"><span class="nis-ad">{cevirili(n["terim"])}</span>{durum}</div>'
+        return (f'<article class="kart nis"><div class="nis-ust"><span class="nis-ad">{cevirili(n["terim"])}</span>{durum}{gorunum.odul_html(n.get("firsat"), kok)}</div>'
                 f'<dl class="bilgi">{firsat}'
                 f'<dt>Nereden çıktı</dt><dd><a href="{video_link(ilk["id"])}" target="_blank" rel="noopener">“{e((tr.get(ilk["baslik"]) or ilk["baslik"])[:90])}”</a>'
                 f' · {e(ilk["kanal"])} · {gun_once(ilk["yayin_ts"])}</dd>'
@@ -2030,7 +2030,7 @@ def rapor(sonuc, nisler, a, yol, harcanan, kok=""):
         cipler = "".join(f'<a class="cip" href="{kanal_link(k["kanal_id"])}" target="_blank" rel="noopener">{e(k["kanal"])}</a>'
                          for k in f["yeniler"])
         return (f'<article class="kart nis{" ana" if ana else ""}"><div class="nis-ust"><span class="nis-ad">{cevirili(terim)}</span>'
-                f'<span class="fr {cls}">{etiket}</span></div>'
+                f'<span class="fr {cls}">{etiket}</span>{gorunum.odul_html(f, kok)}</div>'
                 f'<p class="kucuk aciklama">{"Ana konu · " if ana else ""}{firsat_metni(f)}</p>'
                 + (f'<p class="kucuk">Bu konuda tutan yeni kanallar:</p><div class="cipler">{cipler}</div>' if cipler else "")
                 + fikir_html(terim)
@@ -2172,19 +2172,20 @@ Otomatik genel tarama her gün 11:17'de (kota yenilendikten sonra).<br>
 def sayfa_yaz(yol, *, kok, baslik, meta, govde, footer, ust="", genel=False):
     """Tüm sayfaların ortak iskeleti: başlık, Tara / ⭐ / ↻ düğmeleri, uyarılar, içerik, alt not."""
     uret = dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds")
+    ust, baslik, govde = (gorunum.sade(x) for x in (ust, f"<h1>{baslik}</h1>", govde))
     sayfa = f"""<!doctype html><html lang="tr"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>Niş Avcısı</title>
-<meta name="theme-color" content="#d4361c"><link rel="manifest" href="{kok}manifest.json">
+<meta name="theme-color" content="{gorunum.RENK}"><link rel="manifest" href="{kok}manifest.json">
 <link rel="icon" href="{kok}icon-192.png"><link rel="apple-touch-icon" href="{kok}icon-192.png">
 <meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Niş Avcısı">
-<script>try{{var t=JSON.parse(localStorage.getItem("nis-tema"));if(t==="acik"||t==="koyu")document.documentElement.dataset.tema=t}}catch(e){{}}</script>
-<style>{CSS}</style></head><body data-kok="{kok}" data-uret="{uret}" data-genel="{1 if genel else 0}"
+{gorunum.TEMA_JS}
+<style>{CSS.replace("@KOK@", kok)}</style></head><body data-kok="{kok}" data-uret="{uret}" data-genel="{1 if genel else 0}"
 data-tara="{TARA_LINKI}"><main>
-{ust}<header><h1>{baslik}</h1>
+{ust}<header>{baslik}
 <a class="btn ana sahip" href="{TARA_LINKI}" target="_blank" rel="noopener" id="tara">Tara</a>
-<a class="btn ikinci ikon" href="{kok}index.html#begendiklerim" id="fav-sayi" aria-label="Beğendiklerim">⭐</a>
-<a class="btn ikinci ikon" href="{kok}profil.html" id="profil-dugme" aria-label="Profil">👤</a>
-<button class="btn ikinci ikon" onclick="location.reload()" aria-label="Yenile">↻</button></header>
+<a class="btn ikinci ikon" href="{kok}index.html#begendiklerim" id="fav-sayi" aria-label="Beğendiklerim">{gorunum.simge("benim")}</a>
+<a class="btn ikinci ikon" href="{kok}profil.html" id="profil-dugme" aria-label="Profil">{gorunum.simge("profil")}</a>
+<button class="btn ikinci ikon" onclick="location.reload()" aria-label="Yenile">{gorunum.simge("yenile")}</button></header>
 <p class="meta">{meta}</p>
 <p class="uyari" id="uyari" hidden></p>
 <p class="ipucu" id="ipucu" hidden>GitHub'da <b>Run workflow</b>'a bas. Konu aramak için <b>Konu</b> kutusuna yaz
@@ -2197,14 +2198,7 @@ tarama yapar. Yeşil <b>Run workflow</b>'a bas, 2 dakika sonra ↻ ile yenile.</
 <footer>{footer}<br><a href="{kok}gizlilik.html">Gizlilik ve kullanım</a> · YouTube verileri
 <a href="https://www.youtube.com/t/terms" target="_blank" rel="noopener">YouTube API Hizmetleri</a> ile alınır.</footer>
 </main>
-<nav class="alt-menu" aria-label="Bölümler">
-<a href="{kok}index.html#bugun" data-b="bugun"><span>🏠</span>Bugün</a>
-<a href="{kok}index.html#finans" data-b="finans"><span>💰</span>Finans</a>
-<a href="{kok}index.html#kanallar" data-b="kanallar"><span>🔥</span>Kanallar</a>
-<a href="{kok}index.html#sira-disi" data-b="sira-disi"><span>🎯</span>Sıra dışı</a>
-<a href="{kok}index.html#evergreen" data-b="evergreen"><span>🌲</span>Kalıcı</a>
-<a href="{kok}index.html#trendler" data-b="trendler"><span>📊</span>Trendler</a>
-<a href="{kok}index.html#benim" data-b="benim"><span>⭐</span>Benim</a></nav>
+{gorunum.menu(kok)}
 <div class="bildirim" id="bildirim" hidden></div>
 <script>{JS}</script>
 </body></html>"""
@@ -2512,14 +2506,13 @@ def sadece_finans(a, yt):
     """--finans: genel tarama yapmadan finans verisini yeniler ve ana sayfada yalnız o bölümü (ve sayfa kodunu) değiştirir."""
     yol = os.path.join(a.site, "index.html")
     veri = finans_guncelle(yt, a)
+    bolum = finans.bolum_html(sys.modules[__name__], veri)
     with open(yol, encoding="utf-8") as f:
         sayfa = f.read()
-    for desen, yeni in ((r'<section id="finans">.*?</section>', finans.bolum_html(sys.modules[__name__], veri)),
-                        (r"<style>.*?</style>", f"<style>{CSS}</style>"),
-                        (r"<script>\nvar KOK.*?</script>", f"<script>{JS}</script>")):
-        sayfa, n = re.subn(desen, lambda _: yeni, sayfa, count=1, flags=re.S)
-        if not n:
-            sys.exit("Ana sayfada finans bölümü bulunamadı; önce genel tarama gerekli.")
+    sayfa, n = re.subn(r'<section id="finans">.*?</section>', lambda _: bolum, sayfa, count=1, flags=re.S)
+    if not n:
+        sys.exit("Ana sayfada finans bölümü bulunamadı; önce genel tarama gerekli.")
+    sayfa = gorunum.giydir(sayfa, CSS, JS, "")
     with open(yol, "w", encoding="utf-8") as f:
         f.write(sayfa)
     print(f"Sadece finans güncellendi, kota: {yt.harcanan}.")

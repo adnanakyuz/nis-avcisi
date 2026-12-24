@@ -1,14 +1,14 @@
 <!doctype html><html lang="tr"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>Niş Avcısı</title>
-<meta name="theme-color" content="#d4361c"><link rel="manifest" href="manifest.json">
+<meta name="theme-color" content="#0d1524"><link rel="manifest" href="manifest.json">
 <link rel="icon" href="icon-192.png"><link rel="apple-touch-icon" href="icon-192.png">
 <meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Niş Avcısı">
-<script>try{var t=JSON.parse(localStorage.getItem("nis-tema"));if(t==="acik"||t==="koyu")document.documentElement.dataset.tema=t}catch(e){}</script>
+<script>try{var t=JSON.parse(localStorage.getItem("nis-tema"))||"koyu";if(t==="acik"||t==="koyu")document.documentElement.dataset.tema=t}catch(e){document.documentElement.dataset.tema="koyu"}</script>
 <style>
-:root{--bg:#f6f5f2;--kart:#fff;--yazi:#1c1b19;--soluk:#6d6a63;--cizgi:#e4e1da;--vurgu:#d4361c;--iyi:#1f7a4d;--uyari:#9a6700;--zemin2:#f0eee9}
+:root{--bg:#f2f4f8;--kart:#fff;--yazi:#14203a;--soluk:#586378;--cizgi:#dde2ea;--vurgu:#7a5a17;--iyi:#1a7350;--uyari:#8c5a00;--kotu:#a03345;--zemin2:#e9edf3;--dugme:#fff;--menu:rgba(255,255,255,.93);--vitrin1:#fff;--vitrin2:#e6e0cf}
 /* Görünüm: varsayılan telefonun ayarı (otomatik); Profil'den Açık/Koyu seçilirse html[data-tema] onu zorlar. */
-@media (prefers-color-scheme:dark){:root:not([data-tema=acik]){--bg:#141413;--kart:#1e1d1b;--yazi:#efede8;--soluk:#a19d94;--cizgi:#33312d;--vurgu:#ff6a4d;--iyi:#4cc38a;--uyari:#e3b341;--zemin2:#272522}}
-:root[data-tema=koyu]{--bg:#141413;--kart:#1e1d1b;--yazi:#efede8;--soluk:#a19d94;--cizgi:#33312d;--vurgu:#ff6a4d;--iyi:#4cc38a;--uyari:#e3b341;--zemin2:#272522}
+@media (prefers-color-scheme:dark){:root:not([data-tema=acik]){--bg:#0d1524;--kart:#162036;--yazi:#f1ece0;--soluk:#9ba6ba;--cizgi:#28344e;--vurgu:#dcc184;--iyi:#58c496;--uyari:#e3ae55;--kotu:#dd7c88;--zemin2:#1f2b45;--dugme:#0d1524;--menu:rgba(18,27,46,.92);--vitrin1:#22345a;--vitrin2:#121b30}}
+:root[data-tema=koyu]{--bg:#0d1524;--kart:#162036;--yazi:#f1ece0;--soluk:#9ba6ba;--cizgi:#28344e;--vurgu:#dcc184;--iyi:#58c496;--uyari:#e3ae55;--kotu:#dd7c88;--zemin2:#1f2b45;--dugme:#0d1524;--menu:rgba(18,27,46,.92);--vitrin1:#22345a;--vitrin2:#121b30}
 *{box-sizing:border-box}
 body{margin:0;background:var(--bg);color:var(--yazi);font:16px/1.45 system-ui,-apple-system,"Segoe UI",sans-serif;-webkit-tap-highlight-color:transparent}
 a{color:inherit;text-decoration:none}
@@ -103,7 +103,9 @@ section{scroll-margin-top:12px}
 .ara-kutu{width:100%;padding:11px 14px;border:1px solid var(--cizgi);border-radius:12px;background:var(--kart);color:var(--yazi);
   font:inherit;margin-bottom:12px}
 .kanal-kart[hidden]{display:none}
-.finans-video .rzs+.eylem{margin-top:12px}
+.alan{display:flex;flex-wrap:wrap;align-items:center;gap:6px 8px;margin:12px 14px 0;padding:10px 12px;border-radius:12px;
+  background:var(--zemin2);font-size:14px}
+.alan .fr{background:var(--kart)} .alan .kucuk{display:inline}
 .paylas{flex:none;width:46px;border:0;border-radius:12px;background:var(--zemin2);color:var(--yazi);font-size:18px;cursor:pointer}
 details.oneri,details.fikir{margin:12px 14px 0;padding:10px 12px;border-radius:12px;background:var(--zemin2);font-size:14px}
 details.fikir{margin:12px 0 0} details summary{cursor:pointer;font-weight:700;list-style-position:inside}
@@ -163,13 +165,77 @@ article.kart{position:relative} .kanal{padding-right:44px}
 .oneri{margin:12px 14px 0;padding:10px 12px;border-radius:12px;background:var(--zemin2);font-size:14px}
 .oneri ul{margin:6px 0 0;padding-left:0;list-style:none} .oneri li{margin-top:6px}
 footer{color:var(--soluk);font-size:12px;margin-top:28px}
-</style></head><body data-kok="" data-uret="2026-12-24T08:30:38+00:00" data-genel="0"
+
+@font-face{font-family:Baslik;src:url(gorsel/playfair-latin.woff2) format("woff2");font-weight:400 900;font-display:swap}
+@font-face{font-family:Baslik;src:url(gorsel/playfair-latin-ext.woff2) format("woff2");font-weight:400 900;font-display:swap;
+  unicode-range:U+0100-02BA,U+1E00-1E9F,U+20A0-20C0}
+h1{font-size:19px;font-weight:650} h2{font:600 26px/1.18 Baslik,Georgia,serif;margin:34px 0 6px;text-wrap:balance} h3{font-weight:650}
+.alt-baslik{line-height:1.5;max-width:68ch;margin-bottom:14px}
+.kart{border:0;border-radius:18px;margin-bottom:14px}
+.btn.ana,.gir{background:var(--vurgu);color:var(--dugme)} .btn.ikinci,.incele,.paylas{color:var(--yazi)}
+.btn svg{width:20px;height:20px;display:block}
+.simge{fill:none;stroke:currentColor;stroke-width:1.7;stroke-linejoin:round;stroke-linecap:round}
+:focus-visible{outline:2px solid var(--vurgu);outline-offset:2px}
+.filtre.secili{background:var(--yazi);border-color:var(--yazi);color:var(--bg);font-weight:600}
+.cip::after{content:none} .rz{font-weight:500;color:var(--soluk)}
+.fr{display:inline-flex;align-items:center;gap:6px;background:none;padding:0;font-size:13px;font-weight:600}
+.fr::before{content:"";width:8px;height:8px;border-radius:50%;background:currentColor;flex:none}
+.fr.doymus{color:var(--kotu)} .rz.hiz{color:var(--kotu)} .durum.sicak{color:var(--vurgu)}
+.alt-menu{padding-top:8px;background:var(--menu);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px)}
+.alt-menu a{gap:3px} .alt-menu svg{width:22px;height:22px}
+.odul{flex:none;display:block} .odul.not{width:72px} .odul.coin{width:42px}
+.nis-ust .odul{margin-left:auto}
+/* Finans: günün fırsatı */
+.firsat{position:relative;overflow:hidden;border-radius:22px;padding:22px 20px 20px;margin:0 0 18px;
+  background:linear-gradient(155deg,var(--vitrin1),var(--vitrin2))}
+.firsat h3{font:600 30px/1.12 Baslik,Georgia,serif;margin:4px 0 8px;text-wrap:balance} .firsat p{margin:0;font-size:15px;max-width:46ch}
+.firsat .ust{color:var(--vurgu);font-weight:600;font-size:14px}
+.firsat .para{display:block;width:min(78%,310px);margin:2px auto 14px;filter:drop-shadow(0 18px 22px rgba(0,0,0,.35))}
+.firsat .para.coin{width:150px} .firsat .gir{margin-top:16px}
+/* Finans: alan çubukları */
+.alanlar{padding:6px 16px} .al-satir{display:flex;align-items:center;gap:14px;padding:13px 0;border-top:1px solid var(--cizgi)}
+.al-satir:first-child{border-top:0} .al-ic{flex:1;min-width:0} .al-ad{display:flex;flex-wrap:wrap;gap:2px 10px;align-items:center;font-size:15px}
+.cubuk-yol{height:6px;border-radius:3px;background:var(--cizgi);margin:8px 0 6px;overflow:hidden}
+.cubuk-yol i{display:block;height:100%;border-radius:3px;background:currentColor;transform-origin:left}
+.cubuk-yol.bos{color:var(--iyi)} .cubuk-yol.orta{color:var(--uyari)} .cubuk-yol.doymus{color:var(--kotu)} .cubuk-yol.dusuk{color:var(--soluk)}
+/* Finans: video ve kanal kartları */
+.vkapak{position:relative;display:block;aspect-ratio:16/9;background:var(--zemin2)}
+.vkapak img{width:100%;height:100%;object-fit:cover;display:block}
+.vkapak span{position:absolute;right:10px;bottom:10px;background:rgba(9,15,27,.86);color:#f1ece0;border-radius:7px;padding:2px 9px;font-size:12.5px}
+.finans-video .yildiz{background:rgba(9,15,27,.62);border-radius:50%;color:#f1ece0;top:10px;right:10px;width:42px;height:42px;font-size:22px}
+.finans-video .yildiz.on{color:#f0c65a}
+.vic{padding:14px 16px 0} .vic .vb{font-size:17px;line-height:1.32;font-weight:650;-webkit-line-clamp:3}
+.vic .ceviri{display:-webkit-box;-webkit-line-clamp:1;-webkit-box-orient:vertical;overflow:hidden;margin-top:3px}
+.sayilar{display:flex;flex-wrap:wrap;gap:8px 24px;padding:12px 16px 0;font-size:12.5px;color:var(--soluk)}
+.sayilar b{display:block;font-size:21px;line-height:1.2;color:var(--yazi);font-variant-numeric:tabular-nums} .sayilar .one b{color:var(--vurgu)}
+.kunye{padding:10px 16px 0;margin:0;font-size:13px;color:var(--soluk)} .kunye b{color:var(--yazi);font-weight:600}
+.alan{background:none;border-radius:0;border-top:1px solid var(--cizgi);margin:14px 16px 0;padding:12px 0 0;justify-content:space-between;
+  flex-wrap:nowrap;min-height:50px} .alan>span{min-width:0;display:flex;flex-wrap:wrap;gap:2px 10px} .alan .fr{background:none}
+.finans-kanal .video{border-top:0;margin-top:0}
+.one>*:nth-last-child(2){margin-bottom:12px}
+.firsat,.finans-video:has(.odul),.finans-kanal:has(.odul){box-shadow:inset 0 0 0 1px color-mix(in srgb,var(--vurgu) 42%,transparent)}
+@media (prefers-reduced-motion:no-preference){
+  @keyframes parla{0%,100%{filter:drop-shadow(0 18px 22px rgba(0,0,0,.35))}45%{filter:drop-shadow(0 18px 22px rgba(0,0,0,.35)) brightness(1.28)}}
+  @keyframes sekme{from{opacity:0}to{opacity:1}}
+  main>section{animation:sekme .28s ease-out both}
+  @keyframes para-gel{from{opacity:0;transform:translateY(-26px) rotate(-9deg) scale(.92)}to{opacity:1;transform:none}}
+  @keyframes dol{from{transform:scaleX(0)}to{transform:none}}
+  .firsat .para{animation:para-gel .9s cubic-bezier(.2,.8,.2,1) both,parla 1.1s ease-in-out .9s 1}
+  .cubuk-yol i{animation:dol .8s cubic-bezier(.2,.8,.2,1) both}
+}
+@media (min-width:900px){
+  h2{font-size:30px} .firsat{display:grid;grid-template-columns:1fr auto;align-items:center;gap:10px 40px;padding:30px 36px}
+  .firsat .para{grid-column:2;grid-row:1;margin:0;width:340px} .firsat .para.coin{width:200px} .firsat .metin-ic{grid-column:1;grid-row:1}
+  .firsat .gir{display:inline-block;padding:11px 28px} .firsat h3{font-size:40px}
+  .alanlar{display:grid;grid-template-columns:1fr 1fr;column-gap:40px} .alanlar .al-satir:nth-child(2){border-top:0}
+}
+</style></head><body data-kok="" data-uret="2026-12-24T09:02:52+00:00" data-genel="0"
 data-tara="https://github.com/adnanakyuz/nis-avcisi/actions/workflows/tara.yml"><main>
-<a class="geri" href="index.html">← Ana sayfa</a><header><h1>🔒 Gizlilik</h1>
+<a class="geri" href="index.html">← Ana sayfa</a><header><h1>Gizlilik</h1>
 <a class="btn ana sahip" href="https://github.com/adnanakyuz/nis-avcisi/actions/workflows/tara.yml" target="_blank" rel="noopener" id="tara">Tara</a>
-<a class="btn ikinci ikon" href="index.html#begendiklerim" id="fav-sayi" aria-label="Beğendiklerim">⭐</a>
-<a class="btn ikinci ikon" href="profil.html" id="profil-dugme" aria-label="Profil">👤</a>
-<button class="btn ikinci ikon" onclick="location.reload()" aria-label="Yenile">↻</button></header>
+<a class="btn ikinci ikon" href="index.html#begendiklerim" id="fav-sayi" aria-label="Beğendiklerim"><svg class="simge" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4l2.5 5.2 5.5.7-4 3.9 1 5.6-5-2.7-5 2.7 1-5.6-4-3.9 5.5-.7z"/></svg></a>
+<a class="btn ikinci ikon" href="profil.html" id="profil-dugme" aria-label="Profil"><svg class="simge" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4a4 4 0 100 8 4 4 0 000-8zM4 20c1-4 4-6 8-6s7 2 8 6"/></svg></a>
+<button class="btn ikinci ikon" onclick="location.reload()" aria-label="Yenile"><svg class="simge" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 11a8 8 0 10-2 6M20 5v6h-6"/></svg></button></header>
 <p class="meta">Gizlilik politikası ve kullanım koşulları</p>
 <p class="uyari" id="uyari" hidden></p>
 <p class="ipucu" id="ipucu" hidden>GitHub'da <b>Run workflow</b>'a bas. Konu aramak için <b>Konu</b> kutusuna yaz
@@ -201,14 +267,7 @@ yatırım ya da finansal tavsiye değildir. Son karar her zaman senindir.</p>
 <footer>Son güncelleme: 24.12.2026<br><a href="gizlilik.html">Gizlilik ve kullanım</a> · YouTube verileri
 <a href="https://www.youtube.com/t/terms" target="_blank" rel="noopener">YouTube API Hizmetleri</a> ile alınır.</footer>
 </main>
-<nav class="alt-menu" aria-label="Bölümler">
-<a href="index.html#bugun" data-b="bugun"><span>🏠</span>Bugün</a>
-<a href="index.html#finans" data-b="finans"><span>💰</span>Finans</a>
-<a href="index.html#kanallar" data-b="kanallar"><span>🔥</span>Kanallar</a>
-<a href="index.html#sira-disi" data-b="sira-disi"><span>🎯</span>Sıra dışı</a>
-<a href="index.html#evergreen" data-b="evergreen"><span>🌲</span>Kalıcı</a>
-<a href="index.html#trendler" data-b="trendler"><span>📊</span>Trendler</a>
-<a href="index.html#benim" data-b="benim"><span>⭐</span>Benim</a></nav>
+<nav class="alt-menu" aria-label="Bölümler"><a href="index.html#bugun" data-b="bugun"><svg class="simge" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11l9-7 9 7v9h-6v-6H9v6H3z"/></svg>Bugün</a><a href="index.html#finans" data-b="finans"><svg class="simge" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-8M22 20H2"/></svg>Finans</a><a href="index.html#kanallar" data-b="kanallar"><svg class="simge" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h18v12H3zM10 9.5v5l4.5-2.5z"/></svg>Kanallar</a><a href="index.html#sira-disi" data-b="sira-disi"><svg class="simge" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v4M12 17v4M3 12h4M17 12h4M12 7a5 5 0 100 10 5 5 0 000-10z"/></svg>Sıra dışı</a><a href="index.html#evergreen" data-b="evergreen"><svg class="simge" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21v-7M12 14l-6-1 3-4-2-1 5-5 5 5-2 1 3 4z"/></svg>Kalıcı</a><a href="index.html#trendler" data-b="trendler"><svg class="simge" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 17l6-6 4 4 8-9M15 6h6v6"/></svg>Trendler</a><a href="index.html#benim" data-b="benim"><svg class="simge" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4l2.5 5.2 5.5.7-4 3.9 1 5.6-5-2.7-5 2.7 1-5.6-4-3.9 5.5-.7z"/></svg>Benim</a></nav>
 <div class="bildirim" id="bildirim" hidden></div>
 <script>
 var KOK = document.body.dataset.kok;
@@ -251,7 +310,7 @@ function favCiz() {
     b.setAttribute("aria-label", on ? "Beğendiklerimden çıkar" : "Beğendiklerime ekle");
   });
   var sayac = document.getElementById("fav-sayi");
-  if (sayac) sayac.textContent = l.length ? "⭐ " + l.length : "⭐";
+  if (sayac) { var sv = sayac.querySelector("svg"); sayac.textContent = l.length ? " " + l.length : ""; if (sv) sayac.prepend(sv); }
   var kutu = document.getElementById("fav-kutu"), liste = document.getElementById("fav-liste");
   if (!kutu) return;
   liste.textContent = "";
@@ -291,7 +350,7 @@ if (VK) Promise.all([
   var d = s[0], ek = s[1] || {}, tr = ek.ceviri || {}, fr = ek.firsat || {};
   var l = (d.nisler || []).slice(0, 12);
   if (!l.length) return;
-  var FR = {bos: ["bos", "🟢 Boş alan"], orta: ["orta", "🟡 Rekabet orta"], dusuk: ["dusuk", "⚪ Talep az"], doymus: ["doymus", "🔴 Doymuş"]};
+  var FR = {bos: ["bos", "Boş alan"], orta: ["orta", "Rekabet orta"], dusuk: ["dusuk", "Talep az"], doymus: ["doymus", "Doymuş"]};
   var DIL = {en: "İngilizce", de: "Almanca", ja: "Japonca", fr: "Fransızca", nl: "Felemenkçe", sv: "İsveççe", no: "Norveççe",
              da: "Danca", fi: "Fince", it: "İtalyanca", ko: "Korece", pl: "Lehçe"};
   function k(n) { return n >= 1e6 ? (n / 1e6).toFixed(1).replace(".0", "") + "M" : n >= 1e3 ? Math.round(n / 1e3) + "K" : String(n || 0); }
@@ -300,7 +359,7 @@ if (VK) Promise.all([
   function gun(iso) { return iso ? Math.floor((Date.now() - new Date(iso)) / 864e5) : null; }
   var yas = gun(d.guncelleme);
   var uyari = yas !== null && yas >= 2 ? '<p class="uyari">⚠️ vidIQ verisi ' + yas + ' gündür güncellenmedi; günlük görev çalışmamış olabilir.</p>' : '';
-  VK.innerHTML = '<h2>🔎 vidIQ&#39;nun bulduğu nişler</h2><p class="alt-baslik">Yüksek gelirli dillerde hızla büyüyen kanalların '
+  VK.innerHTML = '<h2>vidIQ&#39;nun bulduğu nişler</h2><p class="alt-baslik">Yüksek gelirli dillerde hızla büyüyen kanalların '
     + 'konuları; birden çok kanalda birlikte tutan konu üstte. Kanallar sadece örnek: konuyu al, özgün yap. '
     + '✅ = Niş Avcısı da bu konuyu gördü. Son güncelleme: ' + (yas === null ? '?' : yas === 0 ? 'bugün' : yas + ' gün önce') + '.</p>'
     + uyari + '<div class="kart bolum"><ul class="satirlar">'
@@ -423,7 +482,7 @@ document.querySelectorAll("#finans-filtre .filtre").forEach(function (b) {
     document.querySelectorAll("#finans-filtre .filtre").forEach(function (x) { x.classList.toggle("secili", x === b); });
     document.querySelectorAll(".finans-video,.finans-kanal").forEach(function (k) {
       var d = k.dataset;
-      k.hidden = !(f === "hepsi" || (f === "yeni" ? d.yeni === "1" : f === "kisa" ? d.kisa === "1" : f === "uzun" ? d.kisa === "0" : d.konu === f));
+      k.hidden = !(f === "hepsi" || (f === "yeni" ? d.yeni === "1" : f === "kisa" ? d.kisa === "1" : f === "uzun" ? d.kisa === "0" : f === "bos" ? d.alan === "bos" : d.konu === f));
       if (!k.hidden) gorunen++;
     });
     document.getElementById("finans-bos").hidden = gorunen > 0;
@@ -479,7 +538,7 @@ if (form) {
     });
   });
   // Görünüm seçimi anında uygulanır ve kaydedilir (Kaydet'e basmaya gerek yok).
-  var tema = oku("nis-tema", "oto");
+  var tema = oku("nis-tema", "koyu");
   document.querySelectorAll(".tema-sec").forEach(function (b) {
     b.classList.toggle("secili", b.dataset.tema === tema);
     b.addEventListener("click", function () {

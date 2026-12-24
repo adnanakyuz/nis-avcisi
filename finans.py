@@ -12,6 +12,8 @@ import html
 import math
 import re
 
+import gorunum
+
 YZ_KONU = "Yapay zekâ ve para"
 # (Konu adı, YouTube sorgusu); aynı konu birden çok sorguyla aranabilir.
 # Sorgu biçimi: Konu adı → YouTube sorgusu ("|" = veya). Konular 40–70 yaş, varlıklı, ABD ağırlıklı izleyiciye göre seçildi.
@@ -367,23 +369,44 @@ def bolum_html(na, veri, simdi=None):
         """Video ve kanal kartının altındaki yuvarlak işaret: bu alanda yürünür mü?"""
         f = alanlar.get(ad)
         if not f:
-            return f'<div class="alan"><b>{e(ad)}</b><span class="fr">⏳ Ölçüm sırada</span></div>'
+            return f'<div class="alan"><span><b>{e(ad)}</b><span class="fr">⏳ Ölçüm sırada</span></span></div>'
         cls, etiket, not_ = ALAN[f["seviye"]]
-        return f'<div class="alan"><b>{e(ad)}</b><span class="fr {cls}">{etiket}</span><span class="kucuk">{not_}</span></div>'
+        return (f'<div class="alan"><span><b>{e(ad)}</b><span class="fr {cls}" title="{not_}">{etiket}</span></span>'
+                f'{gorunum.odul_html(f)}</div>')
 
     def alan_seviye(ad):
         return alanlar.get(ad, {}).get("seviye", "")
 
     oncelik = {"bos": 0, "orta": 1, "doymus": 2, "dusuk": 3}
     alan_satir = "".join(
-        f'<li><span class="fr {ALAN[f["seviye"]][0]}">{ALAN[f["seviye"]][1]}</span> <b>{e(ad)}</b>'
-        f'<span class="kucuk">İzlenmenin %{round(f["pay"] * 100)}\'i küçük kanallara gidiyor · {f["buyuk"]} büyük kanal · '
-        f'toplam {kisa(f["toplam"])} izlenme</span></li>'
+        f'<div class="al-satir"><div class="al-ic"><div class="al-ad"><b>{e(ad)}</b><span class="fr {ALAN[f["seviye"]][0]}">'
+        f'{ALAN[f["seviye"]][1]}</span></div><div class="cubuk-yol {f["seviye"]}"><i style="width:{round(f["pay"] * 100)}%"></i></div>'
+        f'<span class="kucuk">İzlenmenin %{round(f["pay"] * 100)} kadarı küçük kanallarda, toplam {kisa(f["toplam"])}</span></div>'
+        f'{gorunum.odul_html(f)}</div>'
         for ad, f in sorted(alanlar.items(), key=lambda x: (oncelik[x[1]["seviye"]], -x[1]["pay"])))
-    alan_html = ('<h2>🗺️ Boş ve dolu alanlar</h2><p class="alt-baslik">🟢 Boş: küçük kanallar da çok izleniyor, girilebilir. '
-                 '🟡 Orta: rakip var ama yer var. 🔴 Dolu: izlenmeyi büyük kanallar alıyor. ⚪ Talep az: pek izlenmiyor.</p>'
-                 f'<div class="kart bolum"><ul class="satirlar">{alan_satir}</ul><p class="kucuk">{len(alanlar)}/{len(ALT_KONULAR)} alan '
-                 f'ölçüldü. Her gün en çok {OLCUM_GUNLUK} alan ölçülür, her ölçüm {OLCUM_GECERLI} gün geçerli.</p></div>') if alanlar else ""
+    alan_html = ('<h2>Boş ve dolu alanlar</h2><p class="alt-baslik">Çubuk uzadıkça küçük kanallara daha çok yer var. '
+                 'Yeşil: girilebilir. Sarı: rakip var ama yer var. Kırmızı: izlenmeyi büyük kanallar alıyor.</p>'
+                 f'<div class="kart alanlar">{alan_satir}</div><p class="kucuk">Mr. Wealth coin\'i boş ve çok izlenen alanı (son 30 günde '
+                 f'2M+), banknotu en güçlü fırsatı (5M+ ve küçük kanal payı %60+) gösterir; kesin kazanç sözü değildir. '
+                 f'{len(alanlar)}/{len(ALT_KONULAR)} alan ölçüldü, her gün en çok {OLCUM_GUNLUK} alan ölçülür, ölçüm {OLCUM_GECERLI} gün geçerli.</p>'
+                 ) if alanlar else ""
+
+    def vitrin():
+        """Günün fırsatı: para ödülü alan en güçlü alan ve o alanda patlamış örnek video."""
+        ornek = {}
+        for v in videolar:
+            ornek.setdefault(alt_konu(v["baslik"], v["konu"]), v)
+        adaylar = [(gorunum.odul(f) == "not", ad in ornek, f["pay"] * math.log10(f["toplam"]), ad)
+                   for ad, f in alanlar.items() if gorunum.odul(f)]
+        if not adaylar:
+            return ""
+        ad = max(adaylar)[3]
+        f, v = alanlar[ad], ornek.get(ad)
+        ek = (f' Örneğin {kisa(v["abone"])} aboneli {e(v["kanal"])}, tek videoyla {kisa(v["izlenme"])} izlendi.' if v else "")
+        dugme_v = (f'<a class="gir" href="{na.video_link(v["id"])}" target="_blank" rel="noopener">Örnek videoyu aç</a>' if v else "")
+        return (f'<div class="firsat">{gorunum.odul_html(f, sinif="para")}<div class="metin-ic"><span class="ust">Günün fırsatı</span>'
+                f'<h3>{e(ad)}</h3><p>Son 30 günde bu konudaki izlenmenin %{round(f["pay"] * 100)} kadarı küçük kanallara gitti.{ek}</p>'
+                f'{dugme_v}</div></div>')
 
     dugme = '<button class="filtre{}" type="button" data-ff="{}">{}</button>'
     filtreler = ('<div class="filtreler" id="finans-filtre">' + dugme.format(" secili", "hepsi", "Hepsi")
@@ -411,22 +434,22 @@ def bolum_html(na, veri, simdi=None):
         normal = v.get("normal")
         kisa_mi = v["sure"] <= 180
         yeni = v["ilk"] == veri["ts"]
-        normal_metni = f' · kanalın normali {kisa(normal)}' if normal else ""
+        normal_metni = f', kanalın normali {kisa(normal)} izlenme' if normal else ""
         cumle = f'{kisa(v["abone"])} aboneyle {kisa(v["izlenme"])} izlenme'
         alan = alt_konu(v["baslik"], v["konu"])
         return (
             f'<article class="kart eg-kart finans-video" data-konu="{e(v["konu"])}" data-alan="{alan_seviye(alan)}" data-kisa="{int(kisa_mi)}" data-yeni="{int(yeni)}">'
             f'<button class="yildiz" type="button" aria-label="Beğendiklerime ekle" data-id="{e(v["kanal_id"])}" '
             f'data-ad="{e(v["kanal"])}" data-konu="Finans: {e(v["konu"])}" data-ozet="{e(cumle)}" data-ulke="{na.bayrak(v["ulke"])}">☆</button>'
-            f'<a class="video" href="{na.video_link(v["id"])}" target="_blank" rel="noopener" style="margin-top:0;border-top:0">'
-            f'<img src="{e(v["kapak"])}" alt="" loading="lazy"><span>' + na.baslik_html(v["baslik"], v.get("tr"))
-            + f'<span class="kucuk"><b class="kat">Abonesinin {kisa(v["kat"])} katı izlendi</b></span></span></a>'
-            f'<p class="one-neden"><b>{cumle}</b>{normal_metni}</p>'
-            f'<p class="one-neden kucuk">{na.bayrak(v["ulke"])} {e(v["kanal"])} · {_gun_once(na, v["yayin_ts"], simdi)} · '
-            f'saatte {kisa(v["saatlik"])}</p>'
-            f'<div class="rzs" style="margin-top:10px"><span class="rz">{e(v["konu"])}</span>'
-            + {"arti": '<span class="rz yeni">🟢 Artısı</span>', "eksi": '<span class="rz hiz">🔴 Eksisi</span>'}.get(v["etki"], "") +
-            f'<span class="rz">{"📱 Shorts" if kisa_mi else "🎬 Uzun video"}</span>'
+            f'<a href="{na.video_link(v["id"])}" target="_blank" rel="noopener"><span class="vkapak">'
+            f'<img src="{e(v["kapak"].replace("mqdefault", "hqdefault"))}" alt="" loading="lazy">'
+            f'<span>{"Shorts" if kisa_mi else str(max(round(v["sure"] / 60), 1)) + " dk"}</span></span>'
+            f'<span class="vic" style="display:block">{na.baslik_html(v["baslik"], v.get("tr"))}</span></a>'
+            f'<div class="sayilar"><div><b>{kisa(v["izlenme"])}</b>izlenme</div><div><b>{kisa(v["abone"])}</b>abone</div>'
+            f'<div class="one"><b>{kisa(v["kat"])}×</b>abonesinin katı</div></div>'
+            f'<p class="kunye"><b>{e(v["kanal"])}</b>, {_gun_once(na, v["yayin_ts"], simdi)}{normal_metni}</p>'
+            f'<div class="rzs" style="margin-top:10px">'
+            + {"arti": '<span class="rz yeni">🟢 Artısı</span>', "eksi": '<span class="rz hiz">🔴 Eksisi</span>'}.get(v["etki"], "")
             + ('<span class="rz yeni">🆕 Bugün bulundu</span>' if yeni else "") + "</div>" + alan_serit(alan) +
             f'<div class="eylem"><a class="gir" href="{na.video_link(v["id"])}" target="_blank" rel="noopener">Videoyu aç ›</a>'
             f'<button class="paylas" type="button" aria-label="Paylaş" data-url="{na.video_link(v["id"])}" '
@@ -446,9 +469,9 @@ def bolum_html(na, veri, simdi=None):
             f'data-konu="Finans: {e(k["konu"])}" data-ozet="{e(cumle)}" data-ulke="{na.bayrak(k["ulke"])}">☆</button>'
             f'<a class="kanal" href="{na.kanal_link(k["id"])}" target="_blank" rel="noopener">{av}<span class="ic">'
             f'<span class="ad">{na.bayrak(k["ulke"])} {e(k["ad"])}</span>'
-            f'<span class="patlama"><b>{kisa(k["abone"])} abone</b>, videoları genelde <b>{kisa(k["normal"])}</b> izleniyor</span>'
-            f'<span class="kucuk">{na.sure_metni(k["yas_gun"])} {k["video_sayisi"]} video · son 30 günde {k["son30"]}{"+" if k["son30"] >= 30 else ""} video · '
-            f'%{k["finans_payi"] * 100:.0f} finans</span></span></a>'
+            f'<span class="kucuk">{na.sure_metni(k["yas_gun"])} {k["video_sayisi"]} video, son 30 günde {k["son30"]}{"+" if k["son30"] >= 30 else ""}</span></span></a>'
+            f'<div class="sayilar" style="padding-top:0"><div><b>{kisa(k["abone"])}</b>abone</div>'
+            f'<div class="one"><b>{kisa(k["normal"])}</b>normal izlenme</div><div><b>%{k["finans_payi"] * 100:.0f}</b>finans</div></div>'
             + (f'<a class="video" href="{na.video_link(en["id"])}" target="_blank" rel="noopener"><img src="{e(en["kapak"])}" alt="" '
                f'loading="lazy"><span>' + na.baslik_html(en["baslik"], en.get("tr"))
                + f'<span class="kucuk">▶ Patlayan videosu: {kisa(en["izlenme"])} izlenme</span></span></a>' if en else "")
@@ -456,7 +479,8 @@ def bolum_html(na, veri, simdi=None):
               f'{na.incele_dugmesi(k["id"])}</div></article>')
 
     return (bas + ('<p class="uyari">⚠️ Kota finans taraması sırasında bitti, liste eksik olabilir.</p>' if veri.get("yarim") else "")
-            + f'<div class="kart bolum"><h3>📊 Şu an hangi konu tutuyor?</h3><ul class="satirlar">{konu_html}</ul></div>' + alan_html + yz_html
+            + vitrin() + alan_html
+            + f'<div class="kart bolum"><h3>📊 Şu an hangi konu tutuyor?</h3><ul class="satirlar">{konu_html}</ul></div>' + yz_html
             + '<h2>🔎 Hepsine bak</h2><p class="alt-baslik">Konuya ya da türe göre süz.</p>' + filtreler
             + '<p class="bos-not" id="finans-bos" hidden>Bu filtreye uyan sonuç yok.</p>'
             + '<h2>🚀 Az aboneyle patlayan videolar</h2>' + "".join(video_kart(v) for v in videolar)

@@ -1,17 +1,19 @@
 <!doctype html><html lang="tr"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>Niş Avcısı</title>
-<meta name="theme-color" content="#d4361c"><link rel="manifest" href="../manifest.json">
+<meta name="theme-color" content="#0d1524"><link rel="manifest" href="../manifest.json">
 <link rel="icon" href="../icon-192.png"><link rel="apple-touch-icon" href="../icon-192.png">
 <meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Niş Avcısı">
 <style>
-:root{--bg:#f6f5f2;--kart:#fff;--yazi:#1c1b19;--soluk:#6d6a63;--cizgi:#e4e1da;--vurgu:#d4361c;--iyi:#1f7a4d;--uyari:#9a6700;--zemin2:#f0eee9}
-@media (prefers-color-scheme:dark){:root{--bg:#141413;--kart:#1e1d1b;--yazi:#efede8;--soluk:#a19d94;--cizgi:#33312d;--vurgu:#ff6a4d;--iyi:#4cc38a;--uyari:#e3b341;--zemin2:#272522}}
+:root{--bg:#f2f4f8;--kart:#fff;--yazi:#14203a;--soluk:#586378;--cizgi:#dde2ea;--vurgu:#7a5a17;--iyi:#1a7350;--uyari:#8c5a00;--kotu:#a03345;--zemin2:#e9edf3;--dugme:#fff;--menu:rgba(255,255,255,.93);--vitrin1:#fff;--vitrin2:#e6e0cf}
+/* Görünüm: varsayılan telefonun ayarı (otomatik); Profil'den Açık/Koyu seçilirse html[data-tema] onu zorlar. */
+@media (prefers-color-scheme:dark){:root:not([data-tema=acik]){--bg:#0d1524;--kart:#162036;--yazi:#f1ece0;--soluk:#9ba6ba;--cizgi:#28344e;--vurgu:#dcc184;--iyi:#58c496;--uyari:#e3ae55;--kotu:#dd7c88;--zemin2:#1f2b45;--dugme:#0d1524;--menu:rgba(18,27,46,.92);--vitrin1:#22345a;--vitrin2:#121b30}}
+:root[data-tema=koyu]{--bg:#0d1524;--kart:#162036;--yazi:#f1ece0;--soluk:#9ba6ba;--cizgi:#28344e;--vurgu:#dcc184;--iyi:#58c496;--uyari:#e3ae55;--kotu:#dd7c88;--zemin2:#1f2b45;--dugme:#0d1524;--menu:rgba(18,27,46,.92);--vitrin1:#22345a;--vitrin2:#121b30}
 *{box-sizing:border-box}
 body{margin:0;background:var(--bg);color:var(--yazi);font:16px/1.45 system-ui,-apple-system,"Segoe UI",sans-serif;-webkit-tap-highlight-color:transparent}
 a{color:inherit;text-decoration:none}
 main{max-width:720px;margin:auto;padding:max(16px,env(safe-area-inset-top)) 16px 40px}
-header{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
-h1{font-size:24px;margin:0;flex:1}
+header{display:flex;align-items:center;gap:8px}
+h1{font-size:22px;margin:0;flex:1;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .btn{display:inline-flex;align-items:center;gap:6px;border-radius:999px;padding:10px 16px;font-weight:600;font-size:15px;border:0;cursor:pointer;font-family:inherit}
 .btn.ana{background:var(--vurgu);color:#fff} .btn.ikinci{background:var(--zemin2);color:var(--yazi)}
 .meta{color:var(--soluk);font-size:13px;margin:6px 0 0}
@@ -37,29 +39,207 @@ h2{font-size:19px;margin:32px 0 4px} .alt-baslik{color:var(--soluk);font-size:14
 .video img{width:96px;aspect-ratio:16/9;object-fit:cover;border-radius:8px;flex:none;background:var(--zemin2)}
 .vb{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;font-size:14px;font-weight:500}
 .aramalar .arama{border-top:1px solid var(--cizgi)} .aramalar .arama:first-child{border-top:0}
-.nis{padding:14px} .nis-ad{font-size:18px;font-weight:700;color:var(--vurgu);text-transform:capitalize}
+.nis{padding:14px} .nis-ad{font-size:18px;font-weight:700;color:var(--vurgu)}
 .cipler{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
 .cip{background:var(--zemin2);border-radius:999px;padding:6px 12px;font-size:14px;font-weight:500}
-.cip::after{content:" ›";color:var(--soluk)}
+.cip::after{content:" ›";color:var(--soluk)} .cip.duz::after{content:none}
 .nis-ust{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap}
 .durum{font-size:12px;font-weight:700;background:var(--zemin2);border-radius:999px;padding:4px 10px;color:var(--soluk)}
 .durum.sicak{color:var(--vurgu)} .durum.yeni{color:var(--iyi)}
 .bilgi{margin:10px 0 0;font-size:14px} .bilgi dt{color:var(--soluk);font-size:12px;margin-top:8px}
 .bilgi dd{margin:0} .bilgi a{text-decoration:underline;text-underline-offset:2px}
+.fr{display:inline-block;font-size:12px;font-weight:700;border-radius:999px;padding:3px 10px;background:var(--zemin2);white-space:nowrap}
+.fr.bos{color:var(--iyi)} .fr.orta{color:var(--uyari)} .fr.doymus{color:var(--vurgu)} .fr.dusuk{color:var(--soluk)}
+.nis.ana{border-width:2px} .aciklama{margin:8px 0 0;font-size:14px;color:var(--yazi)}
+.ara{display:inline-block;margin-top:12px;font-size:14px;font-weight:600;color:var(--vurgu)}
 .bos-not{color:var(--soluk)}
+.patlama{font-size:15px;margin-top:2px} .patlama b{color:var(--vurgu)}
+.konusu{font-size:14px;margin-top:4px} .konusu b{color:var(--yazi)}
+.eylem{display:flex;gap:8px;margin:12px 14px 14px}
+.gir,.incele{flex:1;display:block;text-align:center;padding:11px;border-radius:12px;font-weight:700}
+.gir{background:var(--vurgu);color:#fff} .incele{background:var(--zemin2);color:var(--yazi)}
+.incele.hazir{color:var(--iyi)} .gir:active,.incele:active{opacity:.7}
+.fav-oge .incele{display:inline-block;flex:none;padding:6px 12px;margin:0 0 12px 14px;font-size:14px}
+.istat{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;padding:0 14px 14px}
+.istat div{background:var(--zemin2);border-radius:10px;padding:8px 6px;text-align:center}
+.istat b{display:block;font-size:17px} .istat span{font-size:12px;color:var(--soluk)}
+.bolum{padding:14px} .bolum h3{margin:0 0 8px;font-size:16px}
+.satirlar{margin:0;padding:0;list-style:none;font-size:14px} .satirlar li{margin:6px 0}
+.cubuk-satir{display:flex;align-items:center;gap:8px;font-size:13px;margin:6px 0}
+.cubuk-satir .ad{flex:1;font-size:13px;font-weight:500} .cubuk-dis{width:90px;flex:none;height:8px;background:var(--zemin2);border-radius:4px}
+.cubuk{height:8px;background:var(--vurgu);border-radius:4px} .cubuk-satir .sayi{width:46px;flex:none;text-align:right;color:var(--soluk)}
+.av.buyuk-av{width:72px;height:72px}
+/* Öne çıkanlar: telefonda parmakla yana kaydırılır (yumuşak durma) ve ‹ › oklarıyla da geçilebilir */
+.kaydir{position:relative}
+.one-cikanlar{display:flex;gap:10px;overflow-x:auto;overflow-y:hidden;scroll-snap-type:x proximity;margin:0 -16px;
+  padding:0 16px 6px;scroll-padding:0 16px;scrollbar-width:none;-webkit-overflow-scrolling:touch;
+  overscroll-behavior-x:contain;touch-action:pan-x pan-y;scroll-behavior:smooth}
+.one-cikanlar::-webkit-scrollbar{display:none}
+.kart.one{flex:0 0 84%;max-width:340px;scroll-snap-align:start;margin-bottom:0;display:flex;flex-direction:column}
+.ok-dugme{position:absolute;top:42%;z-index:3;width:38px;height:38px;border-radius:50%;border:1px solid var(--cizgi);
+  background:var(--kart);color:var(--yazi);font-size:24px;line-height:1;cursor:pointer;box-shadow:0 2px 8px rgba(0,0,0,.15)}
+.ok-dugme.sol{left:-6px} .ok-dugme.sag{right:-6px} .ok-dugme[disabled]{opacity:0;pointer-events:none}
+.noktalar{display:flex;justify-content:center;gap:6px;margin-top:8px}
+.noktalar span{width:7px;height:7px;border-radius:50%;background:var(--cizgi)} .noktalar span.aktif{background:var(--vurgu)}
+.kart.one .eylem{margin-top:auto}
+.one-etiket{padding:12px 56px 0 14px;font-weight:800;font-size:15px;color:var(--vurgu)}
+.kart.one .nis-ad{padding:8px 14px 0} .kart.one .cipler{padding:0 14px 14px}
+.one-neden{margin:4px 14px 0;font-size:14px} .kart.one .kanal{padding-bottom:4px}
+/* sahip modu: Tara / İncele sadece uygulama sahibine */
+.sahip{display:none!important} body.sahip-modu .sahip{display:inline-flex!important}
+body.sahip-modu .incele.sahip,.incele.hazir{display:block!important}
+main{padding-bottom:90px}
+.alt-menu{position:fixed;left:0;right:0;bottom:0;display:flex;background:var(--kart);border-top:1px solid var(--cizgi);
+  padding:4px 4px max(4px,env(safe-area-inset-bottom));z-index:10}
+.alt-menu a{flex:1;display:flex;flex-direction:column;align-items:center;font-size:11px;color:var(--soluk);padding:4px 0;gap:1px}
+section[hidden]{display:none!important}
+.alt-menu a span{font-size:20px;line-height:1.2} .alt-menu a.aktif{color:var(--vurgu);font-weight:700}
+section{scroll-margin-top:12px}
+.filtreler{display:flex;gap:8px;overflow-x:auto;margin:0 -16px 10px;padding:0 16px;scrollbar-width:none}
+.filtreler::-webkit-scrollbar{display:none} .filtreler.sarili{flex-wrap:wrap;overflow:visible;margin:0 0 10px;padding:0}
+.filtre{flex:none;border:1px solid var(--cizgi);background:var(--kart);color:var(--yazi);border-radius:999px;padding:7px 13px;
+  font:inherit;font-size:14px;cursor:pointer} .filtre.secili{background:var(--vurgu);border-color:var(--vurgu);color:#fff}
+.ara-kutu{width:100%;padding:11px 14px;border:1px solid var(--cizgi);border-radius:12px;background:var(--kart);color:var(--yazi);
+  font:inherit;margin-bottom:12px}
+.kanal-kart[hidden]{display:none}
+.alan{display:flex;flex-wrap:wrap;align-items:center;gap:6px 8px;margin:12px 14px 0;padding:10px 12px;border-radius:12px;
+  background:var(--zemin2);font-size:14px}
+.alan .fr{background:var(--kart)} .alan .kucuk{display:inline}
+.paylas{flex:none;width:46px;border:0;border-radius:12px;background:var(--zemin2);color:var(--yazi);font-size:18px;cursor:pointer}
+details.oneri,details.fikir{margin:12px 14px 0;padding:10px 12px;border-radius:12px;background:var(--zemin2);font-size:14px}
+details.fikir{margin:12px 0 0} details summary{cursor:pointer;font-weight:700;list-style-position:inside}
+details.fikir ul{margin:6px 0 0;padding-left:18px} details.fikir li{margin:5px 0} details.fikir a{text-decoration:underline}
+.galeri{display:grid;grid-template-columns:repeat(3,1fr);gap:6px}
+/* Bilgisayar / geniş ekran: sayfa ekranı doldurur, kartlar sütunlara dizilir (telefon görünümü değişmez) */
+@media (min-width:900px){
+  body[data-genel="1"] main{max-width:1320px;padding-left:32px;padding-right:32px}
+  body[data-genel="0"] main{max-width:960px}
+  h1{font-size:26px}
+  #kanallar,#evergreen,#trendler,#finans{display:grid;grid-template-columns:repeat(auto-fill,minmax(380px,1fr));gap:14px;
+    align-items:start}
+  #kanallar>:not(article),#evergreen>:not(article),#trendler>:not(article),#finans>:not(article){grid-column:1/-1}
+  #kanallar>article,#evergreen>article,#trendler>article,#finans>article{margin-bottom:0}
+  #kanallar>.filtreler,#finans>.filtreler{margin:0;padding:0;flex-wrap:wrap;overflow:visible}
+  #sira-disi>.kart{display:grid;grid-template-columns:repeat(2,1fr)} #sira-disi>.kart>.video{margin-top:0}
+  .galeri{grid-template-columns:repeat(6,1fr);gap:10px}
+  .kaydir .one-cikanlar{display:grid;grid-template-columns:repeat(auto-fill,minmax(290px,1fr));gap:14px;overflow:visible;
+    margin:0;padding:0}
+  .kaydir .kart.one{max-width:none}
+  .kaydir .ok-dugme,.kaydir+.noktalar,.mobil-ipucu{display:none}
+  #benim{max-width:760px}
+  .alt-menu{left:50%;right:auto;transform:translateX(-50%);width:720px;border:1px solid var(--cizgi);border-bottom:0;
+    border-radius:16px 16px 0 0}
+  .bildirim{bottom:96px}
+}
+.galeri a{position:relative;border-radius:8px;overflow:hidden;aspect-ratio:16/9;background:var(--zemin2)}
+.galeri img{width:100%;height:100%;object-fit:cover}
+.galeri span{position:absolute;left:4px;bottom:4px;background:rgba(0,0,0,.7);color:#fff;font-size:11px;padding:1px 5px;border-radius:4px}
+.video.sd{margin-top:0} .kat{color:var(--vurgu)} .artis{color:var(--iyi);font-weight:600}
+.selam{font-size:18px;font-weight:700;margin:18px 0 0}
+.karsilama{padding:14px;margin-top:14px;border-width:2px} .karsilama ul{padding-left:0;list-style:none} .karsilama li{margin:8px 0}
+.rz.yeni-ziyaret{background:var(--iyi);color:#fff} .rz.ilgi{color:var(--vurgu)}
+.profil-link{display:flex;justify-content:space-between;align-items:center;padding:16px;font-weight:600;margin-top:20px}
+.profil label{display:block;font-weight:600;margin:10px 0}
+.profil input:not([type=checkbox]){display:block;width:100%;margin-top:6px;padding:11px 12px;border:1px solid var(--cizgi);
+  border-radius:10px;background:var(--bg);color:var(--yazi);font:inherit}
+.profil .etiket{font-weight:600;margin:16px 0 8px} .profil .anahtar{font-weight:400}
+.avatarlar{display:flex;flex-wrap:wrap;gap:8px}
+.avatar-sec{width:46px;height:46px;font-size:24px;border-radius:50%;border:2px solid var(--cizgi);background:var(--zemin2);cursor:pointer}
+.avatar-sec.secili{border-color:var(--vurgu)} .profil .eylem{margin:18px 0 0}
+.metin p{font-size:15px} .metin a{text-decoration:underline}
+footer a{text-decoration:underline}
+.kalicilik{margin:6px 0 10px;padding:10px 12px;border-radius:12px;background:var(--zemin2);font-size:14px}
+.kalicilik.kalici b{color:var(--iyi)} .kalicilik.yari b{color:var(--uyari)} .kalicilik.gecici b{color:var(--vurgu)}
+.eg-kart .video{padding-right:52px} .eg-kart .one-neden{margin-top:0}
+.bildirim{position:fixed;left:50%;bottom:84px;transform:translateX(-50%);background:var(--yazi);color:var(--bg);
+  padding:10px 16px;border-radius:999px;font-size:14px;z-index:20;max-width:90%}
+article.kart{position:relative} .kanal{padding-right:44px}
+.yildiz{position:absolute;top:6px;right:6px;width:44px;height:44px;border:0;background:none;font-size:26px;line-height:1;color:var(--soluk);cursor:pointer;z-index:1}
+.yildiz.on{color:#f5b301} .yildiz:active{transform:scale(.85)}
+.fav-oge{position:relative;border-top:1px solid var(--cizgi)} .fav-oge:first-child{border-top:0}
+.fav-oge .arama{padding-right:56px} .fav-oge .yildiz{top:50%;margin-top:-22px}
+.btn.ikon{padding:10px 12px} header .btn{flex:none}
+.ceviri{color:var(--soluk);font-weight:400}
+.rz.kz.yuksek{color:var(--iyi)} .rz.kz.orta{color:var(--uyari)} .rz.kz.dusuk,.rz.kz.cok_dusuk{color:var(--soluk)}
+.oneri{margin:12px 14px 0;padding:10px 12px;border-radius:12px;background:var(--zemin2);font-size:14px}
+.oneri ul{margin:6px 0 0;padding-left:0;list-style:none} .oneri li{margin-top:6px}
 footer{color:var(--soluk);font-size:12px;margin-top:28px}
+
+@font-face{font-family:Baslik;src:url(../gorsel/playfair-latin.woff2) format("woff2");font-weight:400 900;font-display:swap}
+@font-face{font-family:Baslik;src:url(../gorsel/playfair-latin-ext.woff2) format("woff2");font-weight:400 900;font-display:swap;
+  unicode-range:U+0100-02BA,U+1E00-1E9F,U+20A0-20C0}
+h1{font-size:19px;font-weight:650} h2{font:600 26px/1.18 Baslik,Georgia,serif;margin:34px 0 6px;text-wrap:balance} h3{font-weight:650}
+.alt-baslik{line-height:1.5;max-width:68ch;margin-bottom:14px}
+.kart{border:0;border-radius:18px;margin-bottom:14px}
+.btn.ana,.gir{background:var(--vurgu);color:var(--dugme)} .btn.ikinci,.incele,.paylas{color:var(--yazi)}
+.btn svg{width:20px;height:20px;display:block}
+.simge{fill:none;stroke:currentColor;stroke-width:1.7;stroke-linejoin:round;stroke-linecap:round}
+:focus-visible{outline:2px solid var(--vurgu);outline-offset:2px}
+.filtre.secili{background:var(--yazi);border-color:var(--yazi);color:var(--bg);font-weight:600}
+.cip::after{content:none} .rz{font-weight:500;color:var(--soluk)}
+.fr{display:inline-flex;align-items:center;gap:6px;background:none;padding:0;font-size:13px;font-weight:600}
+.fr::before{content:"";width:8px;height:8px;border-radius:50%;background:currentColor;flex:none}
+.fr.doymus{color:var(--kotu)} .rz.hiz{color:var(--kotu)} .durum.sicak{color:var(--vurgu)}
+.alt-menu{padding-top:8px;background:var(--menu);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px)}
+.alt-menu a{gap:3px} .alt-menu svg{width:22px;height:22px}
+.odul{flex:none;display:block} .odul.not{width:72px} .odul.coin{width:42px}
+.nis-ust .odul{margin-left:auto}
+/* Finans: günün fırsatı */
+.firsat{position:relative;overflow:hidden;border-radius:22px;padding:22px 20px 20px;margin:0 0 18px;
+  background:linear-gradient(155deg,var(--vitrin1),var(--vitrin2))}
+.firsat h3{font:600 30px/1.12 Baslik,Georgia,serif;margin:4px 0 8px;text-wrap:balance} .firsat p{margin:0;font-size:15px;max-width:46ch}
+.firsat .ust{color:var(--vurgu);font-weight:600;font-size:14px}
+.firsat .para{display:block;width:min(78%,310px);margin:2px auto 14px;filter:drop-shadow(0 18px 22px rgba(0,0,0,.35))}
+.firsat .para.coin{width:150px} .firsat .gir{margin-top:16px}
+/* Finans: alan çubukları */
+.alanlar{padding:6px 16px} .al-satir{display:flex;align-items:center;gap:14px;padding:13px 0;border-top:1px solid var(--cizgi)}
+.al-satir:first-child{border-top:0} .al-ic{flex:1;min-width:0} .al-ad{display:flex;flex-wrap:wrap;gap:2px 10px;align-items:center;font-size:15px}
+.cubuk-yol{height:6px;border-radius:3px;background:var(--cizgi);margin:8px 0 6px;overflow:hidden}
+.cubuk-yol i{display:block;height:100%;border-radius:3px;background:currentColor;transform-origin:left}
+.cubuk-yol.bos{color:var(--iyi)} .cubuk-yol.orta{color:var(--uyari)} .cubuk-yol.doymus{color:var(--kotu)} .cubuk-yol.dusuk{color:var(--soluk)}
+/* Finans: video ve kanal kartları */
+.vkapak{position:relative;display:block;aspect-ratio:16/9;background:var(--zemin2)}
+.vkapak img{width:100%;height:100%;object-fit:cover;display:block}
+.vkapak span{position:absolute;right:10px;bottom:10px;background:rgba(9,15,27,.86);color:#f1ece0;border-radius:7px;padding:2px 9px;font-size:12.5px}
+.finans-video .yildiz{background:rgba(9,15,27,.62);border-radius:50%;color:#f1ece0;top:10px;right:10px;width:42px;height:42px;font-size:22px}
+.finans-video .yildiz.on{color:#f0c65a}
+.vic{padding:14px 16px 0} .vic .vb{font-size:17px;line-height:1.32;font-weight:650;-webkit-line-clamp:3}
+.vic .ceviri{display:-webkit-box;-webkit-line-clamp:1;-webkit-box-orient:vertical;overflow:hidden;margin-top:3px}
+.sayilar{display:flex;flex-wrap:wrap;gap:8px 24px;padding:12px 16px 0;font-size:12.5px;color:var(--soluk)}
+.sayilar b{display:block;font-size:21px;line-height:1.2;color:var(--yazi);font-variant-numeric:tabular-nums} .sayilar .one b{color:var(--vurgu)}
+.kunye{padding:10px 16px 0;margin:0;font-size:13px;color:var(--soluk)} .kunye b{color:var(--yazi);font-weight:600}
+.alan{background:none;border-radius:0;border-top:1px solid var(--cizgi);margin:14px 16px 0;padding:12px 0 0;justify-content:space-between;
+  flex-wrap:nowrap;min-height:50px} .alan>span{min-width:0;display:flex;flex-wrap:wrap;gap:2px 10px} .alan .fr{background:none}
+.finans-kanal .video{border-top:0;margin-top:0}
+.one>*:nth-last-child(2){margin-bottom:12px}
+.firsat,.finans-video:has(.odul),.finans-kanal:has(.odul){box-shadow:inset 0 0 0 1px color-mix(in srgb,var(--vurgu) 42%,transparent)}
+@media (prefers-reduced-motion:no-preference){
+  @keyframes parla{0%,100%{filter:drop-shadow(0 18px 22px rgba(0,0,0,.35))}45%{filter:drop-shadow(0 18px 22px rgba(0,0,0,.35)) brightness(1.28)}}
+  @keyframes sekme{from{opacity:0}to{opacity:1}}
+  main>section{animation:sekme .28s ease-out both}
+  @keyframes para-gel{from{opacity:0;transform:translateY(-26px) rotate(-9deg) scale(.92)}to{opacity:1;transform:none}}
+  @keyframes dol{from{transform:scaleX(0)}to{transform:none}}
+  .firsat .para{animation:para-gel .9s cubic-bezier(.2,.8,.2,1) both,parla 1.1s ease-in-out .9s 1}
+  .cubuk-yol i{animation:dol .8s cubic-bezier(.2,.8,.2,1) both}
+}
+@media (min-width:900px){
+  h2{font-size:30px} .firsat{display:grid;grid-template-columns:1fr auto;align-items:center;gap:10px 40px;padding:30px 36px}
+  .firsat .para{grid-column:2;grid-row:1;margin:0;width:340px} .firsat .para.coin{width:200px} .firsat .metin-ic{grid-column:1;grid-row:1}
+  .firsat .gir{display:inline-block;padding:11px 28px} .firsat h3{font-size:40px}
+  .alanlar{display:grid;grid-template-columns:1fr 1fr;column-gap:40px} .alanlar .al-satir:nth-child(2){border-top:0}
+}
 </style></head><body data-kok="../"><main>
-<a class="geri" href="../index.html">← Ana sayfa</a><header><h1>📌 borsa</h1>
+<a class="geri" href="../index.html">← Ana sayfa</a><header><h1>borsa</h1>
 <a class="btn ana" href="https://github.com/adnanakyuz/nis-avcisi/actions/workflows/tara.yml" target="_blank" rel="noopener" id="tara">Şimdi tara</a>
-<button class="btn ikinci" onclick="location.reload()" aria-label="Yenile">↻</button></header>
+<button class="btn ikinci" onclick="location.reload()" aria-label="Yenile"><svg class="simge" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 11a8 8 0 10-2 6M20 5v6h-6"/></svg></button></header>
 <p class="meta">Arama: 12.10.2026 13:23 · Türkçe · son 14 gün</p>
 <p class="uyari" id="uyari" hidden></p>
 <p class="ipucu" id="ipucu" hidden>GitHub'da <b>Run workflow</b>'a bas. Konu aramak istersen <b>Konu</b> kutusuna yaz
 (ör. <i>tarih, borsa</i>), boş bırakırsan genel tarama yapar. Yeşil <b>Run workflow</b>'a bas, 2 dakika sonra ↻ ile yenile.</p>
 
-<h2>📌 borsa</h2><p class="alt-baslik">1 yeni ve patlayan kanal. Karta dokun, kanal açılsın.</p><article class="kart"><a class="kanal" href="https://www.youtube.com/channel/UCrxV68ZpN24R0zqjDGC3fGA" target="_blank" rel="noopener"><img class="av" src="https://yt3.ggpht.com/BCuEUZpnjJCbe9tTnOIxFHtILJTCumyS9rBXJSPn4pJsvVU4loU95aNFGjQSd7Ux1RvFvRXy=s88-c-k-c0x00ffffff-no-rj" alt="" loading="lazy"><span class="ic"><span class="ad">Karanlık Tarih</span><span class="buyuk"><b>10</b> video → <b>12.1K</b> izlenme</span><span class="kucuk">Video başına 1.2K · 23 abone · 1 gün önce açıldı</span></span><span class="ok">›</span></a><div class="rzs"><span class="rz yeni">Yeni bulundu</span><span class="rz">Çok yeni kanal</span><span class="rz">Kısa video</span></div><a class="video" href="https://www.youtube.com/watch?v=CT5_zvGJjSY" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/CT5_zvGJjSY/mqdefault.jpg" alt="" loading="lazy"><span><span class="vb">BORSA MANİPÜLASYONU NASIL YAPILIR? FON KRİZİNİN ARKA PLANINDA NE VAR? #borsa #fonvurgunu #fonkrizi</span><span class="kucuk">▶ 30.8K izlenme · 2026-10-11</span></span></a></article>
+<h2>borsa</h2><p class="alt-baslik">1 yeni ve patlayan kanal. Karta dokun, kanal açılsın.</p><article class="kart"><a class="kanal" href="https://www.youtube.com/channel/UCrxV68ZpN24R0zqjDGC3fGA" target="_blank" rel="noopener"><img class="av" src="https://yt3.ggpht.com/BCuEUZpnjJCbe9tTnOIxFHtILJTCumyS9rBXJSPn4pJsvVU4loU95aNFGjQSd7Ux1RvFvRXy=s88-c-k-c0x00ffffff-no-rj" alt="" loading="lazy"><span class="ic"><span class="ad">Karanlık Tarih</span><span class="buyuk"><b>10</b> video → <b>12.1K</b> izlenme</span><span class="kucuk">Video başına 1.2K · 23 abone · 1 gün önce açıldı</span></span><span class="ok">›</span></a><div class="rzs"><span class="rz yeni">Yeni bulundu</span><span class="rz">Çok yeni kanal</span><span class="rz">Kısa video</span></div><a class="video" href="https://www.youtube.com/watch?v=CT5_zvGJjSY" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/CT5_zvGJjSY/mqdefault.jpg" alt="" loading="lazy"><span><span class="vb">BORSA MANİPÜLASYONU NASIL YAPILIR? FON KRİZİNİN ARKA PLANINDA NE VAR? #borsa #fonvurgunu #fonkrizi</span><span class="kucuk">▶ 30.8K izlenme · 2026-10-11</span></span></a></article>
 
-<h2>📊 Trend raporu</h2>
+<h2>Trend raporu</h2>
 <p class="alt-baslik">Birden fazla yeni kanalda aynı anda patlayan konular: nereden çıktı, kaç kanal yapıyor, ne kadar hızlı.</p>
 <p class="bos-not">Henüz birden fazla kanalda ortak konu çıkmadı.</p>
 
@@ -70,21 +250,330 @@ Otomatik genel tarama günde 2 kez (07:17 ve 19:17).</footer>
 <script>
 var KOK = document.body.dataset.kok;
 document.getElementById("tara").addEventListener("click", function () { document.getElementById("ipucu").hidden = false; });
+function uyar(metin) { var u = document.getElementById("uyari"); if (u.hidden) { u.textContent = metin; u.hidden = false; } }
 fetch(KOK + "durum.json", {cache: "no-store"}).then(function (r) { return r.json(); }).then(function (d) {
-  if (d.uyari) { var u = document.getElementById("uyari"); u.textContent = d.uyari; u.hidden = false; }
+  if (d.uyari) uyar(d.uyari);
 }).catch(function () {});
+// Genel tarama her gün yenilenir; 30 saatten eskiyse bir şeyler ters gitmiştir.
+var saat = (Date.now() - Date.parse(document.body.dataset.uret)) / 36e5;
+if (document.body.dataset.genel === "1" && saat > 30)
+  uyar("⚠️ Son genel tarama " + Math.floor(saat / 24) + " gün önce yapıldı, yeni tarama gelmedi. "
+       + "GitHub'da Actions sekmesine bak ya da Claude'a söyle.");
 var liste = document.getElementById("aramalar");
 if (liste) fetch("aramalar.json", {cache: "no-store"}).then(function (r) { return r.json(); }).then(function (l) {
   l.slice(0, 10).forEach(function (x) {
     var a = document.createElement("a"); a.className = "arama"; a.href = x.dosya;
     var ic = document.createElement("span"); ic.className = "ic";
-    var ad = document.createElement("span"); ad.className = "ad"; ad.textContent = "📌 " + x.baslik;
+    var ad = document.createElement("span"); ad.className = "ad"; ad.textContent = (x.tip === "kanal" ? "🔍 " : "📌 ") + x.baslik;
     var alt = document.createElement("span"); alt.className = "kucuk";
-    alt.textContent = x.tarih + " · " + x.dil + " · " + x.kanal + " kanal bulundu";
+    alt.textContent = x.tip === "kanal" ? x.tarih + " · kanal incelemesi · " + x.ozet
+      : x.tarih + " · " + x.dil + " · " + x.kanal + " kanal" + (x.bos ? " · 🟢 " + x.bos + " boş alan" : "");
     var ok = document.createElement("span"); ok.className = "ok"; ok.textContent = "›";
     ic.append(ad, alt); a.append(ic, ok); liste.append(a);
   });
   if (l.length) document.getElementById("aramalar-kutu").hidden = false;
 }).catch(function () {});
+
+// Beğendiklerim: telefonun kendi hafızasında (localStorage) tutulur; her gün yeni tarama gelse de kaybolmaz.
+var FAV = "nis-begendiklerim";
+function favOku() { try { return JSON.parse(localStorage.getItem(FAV)) || []; } catch (e) { return []; } }
+function favYaz(l) { try { localStorage.setItem(FAV, JSON.stringify(l)); } catch (e) {} }
+function el(etiket, sinif, metin) { var x = document.createElement(etiket); if (sinif) x.className = sinif; if (metin) x.textContent = metin; return x; }
+function favCiz() {
+  var l = favOku(), ids = {};
+  l.forEach(function (x) { ids[x.id] = 1; });
+  document.querySelectorAll(".yildiz").forEach(function (b) {
+    var on = !!ids[b.dataset.id];
+    b.textContent = on ? "★" : "☆"; b.classList.toggle("on", on);
+    b.setAttribute("aria-label", on ? "Beğendiklerimden çıkar" : "Beğendiklerime ekle");
+  });
+  var sayac = document.getElementById("fav-sayi");
+  if (sayac) { var sv = sayac.querySelector("svg"); sayac.textContent = l.length ? " " + l.length : ""; if (sv) sayac.prepend(sv); }
+  var kutu = document.getElementById("fav-kutu"), liste = document.getElementById("fav-liste");
+  if (!kutu) return;
+  liste.textContent = "";
+  l.forEach(function (x) {
+    var oge = el("div", "fav-oge");
+    var a = el("a", "arama"); a.href = "https://www.youtube.com/channel/" + x.id; a.target = "_blank"; a.rel = "noopener";
+    var ic = el("span", "ic");
+    ic.append(el("span", "ad", x.ulke + " " + x.ad), el("span", "kucuk", "Konusu: " + x.konu + " · " + x.ozet),
+              el("span", "kucuk", "Eklendi: " + x.tarih));
+    a.append(ic);
+    var b = el("button", "yildiz on", "★"); b.type = "button"; b.dataset.id = x.id; b.setAttribute("aria-label", "Beğendiklerimden çıkar");
+    var inc = el("a", "incele sahip", "🔍 İncele"); inc.dataset.id = x.id; inc.href = document.body.dataset.tara;
+    inc.target = "_blank"; inc.rel = "noopener";
+    oge.append(a, b, inc); liste.append(oge);
+  });
+  var bos = document.getElementById("fav-bos"); if (bos) bos.hidden = !!l.length;
+  liste.hidden = !l.length; kutu.hidden = false;
+  inceleIsaretle();
+}
+
+// İncele: daha önce incelenen kanallarda düğme doğrudan inceleme sayfasını açar;
+// incelenmemişse kanal linkini panoya kopyalar ve GitHub'daki tarama sayfasını açar.
+var INCELENEN = {};
+function inceleIsaretle() {
+  document.querySelectorAll(".incele").forEach(function (b) {
+    var dosya = INCELENEN[b.dataset.id];
+    if (dosya) { b.href = KOK + dosya; b.target = "_self"; b.textContent = "🔍 İncelemeyi aç"; b.classList.add("hazir"); b.classList.remove("sahip"); }
+  });
+}
+// vidiq.json'ı bulutta çalışan günlük görev yazar (vidiq_isle.py): vidIQ'nun bulduğu kanallar, tutan konulara (nişlere) göre gruplu.
+// vidiq_ek.json'ı sabah taraması yazar: nişlerin Türkçesi ve fırsat ölçümü (boş mu, doymuş mu).
+var VK = document.getElementById("vidiq-kutu");
+if (VK) Promise.all([
+  fetch(KOK + "vidiq.json", {cache: "no-store"}).then(function (r) { return r.json(); }),
+  fetch(KOK + "vidiq_ek.json", {cache: "no-store"}).then(function (r) { return r.json(); }).catch(function () { return {}; })
+]).then(function (s) {
+  var d = s[0], ek = s[1] || {}, tr = ek.ceviri || {}, fr = ek.firsat || {};
+  var l = (d.nisler || []).slice(0, 12);
+  if (!l.length) return;
+  var FR = {bos: ["bos", "Boş alan"], orta: ["orta", "Rekabet orta"], dusuk: ["dusuk", "Talep az"], doymus: ["doymus", "Doymuş"]};
+  var DIL = {en: "İngilizce", de: "Almanca", ja: "Japonca", fr: "Fransızca", nl: "Felemenkçe", sv: "İsveççe", no: "Norveççe",
+             da: "Danca", fi: "Fince", it: "İtalyanca", ko: "Korece", pl: "Lehçe"};
+  function k(n) { return n >= 1e6 ? (n / 1e6).toFixed(1).replace(".0", "") + "M" : n >= 1e3 ? Math.round(n / 1e3) + "K" : String(n || 0); }
+  function esc(t) { var e = document.createElement("span"); e.textContent = t || ""; return e.innerHTML; }
+  function ad(t) { return tr[t] ? esc(tr[t]) + ' <span class="ceviri">(' + esc(t) + ')</span>' : esc(t); }
+  function gun(iso) { return iso ? Math.floor((Date.now() - new Date(iso)) / 864e5) : null; }
+  var yas = gun(d.guncelleme);
+  var uyari = yas !== null && yas >= 2 ? '<p class="uyari">⚠️ vidIQ verisi ' + yas + ' gündür güncellenmedi; günlük görev çalışmamış olabilir.</p>' : '';
+  VK.innerHTML = '<h2>vidIQ&#39;nun bulduğu nişler</h2><p class="alt-baslik">Yüksek gelirli dillerde hızla büyüyen kanalların '
+    + 'konuları; birden çok kanalda birlikte tutan konu üstte. Kanallar sadece örnek: konuyu al, özgün yap. '
+    + '✅ = Niş Avcısı da bu konuyu gördü. Son güncelleme: ' + (yas === null ? '?' : yas === 0 ? 'bugün' : yas + ' gün önce') + '.</p>'
+    + uyari + '<div class="kart bolum"><ul class="satirlar">'
+    + l.map(function (n) {
+        var f = fr[n.nis], ilk = gun(n.ilk);
+        return '<li>' + (n.ortak ? '✅ ' : '') + '<b>' + ad(n.nis) + '</b>'
+          + (f && FR[f.seviye] ? ' <span class="fr ' + FR[f.seviye][0] + '">' + FR[f.seviye][1] + '</span>' : '')
+          + (n.alt && n.alt.length ? '<br><span class="ceviri">' + n.alt.map(function (a) { return esc(tr[a] || a); }).join(", ") + '</span>' : '')
+          + (n.ortak_konu ? ' <span class="artis">· Niş Avcısı: ' + esc(n.ortak_konu) + '</span>' : '')
+          + '<br>' + (n.dil && DIL[n.dil] ? DIL[n.dil] + ' · ' : '') + n.kanal_sayisi + ' kanal'
+          + (n.ort_buyume30 ? ' · <span class="artis">30 günde ort. +%' + Math.round(n.ort_buyume30) + '</span>' : '')
+          + (n.ort_izlenme ? ' · video başı ~' + k(n.ort_izlenme) : '')
+          + (ilk !== null ? ' · ' + (ilk === 0 ? 'bugün bulundu' : ilk + ' gündür takipte') : '')
+          + (n.yeni7 && ilk > 0 ? ' · <span class="artis">bu hafta +' + n.yeni7 + ' kanal</span>' : '')
+          + '<br><span class="ceviri">Örnek: ' + n.ornekler.map(function (o) {
+              return '<a href="https://www.youtube.com/channel/' + encodeURIComponent(o.id) + '" target="_blank" rel="noopener">'
+                + esc(o.ad) + '</a> (' + k(o.abone) + ')';
+            }).join(", ") + '</span></li>';
+      }).join("") + '</ul></div>';
+  VK.hidden = false;
+}).catch(function () {});
+fetch(KOK + "aramalar.json", {cache: "no-store"}).then(function (r) { return r.json(); }).then(function (l) {
+  l.forEach(function (x) { if (x.tip === "kanal" && x.kanal_id) INCELENEN[x.kanal_id] = x.dosya; });
+  inceleIsaretle();
+}).catch(function () {});
+document.addEventListener("click", function (e) {
+  var inc = e.target.closest(".incele");
+  if (inc && !inc.classList.contains("hazir")) {
+    var link = "https://www.youtube.com/channel/" + inc.dataset.id;
+    try { navigator.clipboard.writeText(link); } catch (h) {}
+    document.getElementById("ipucu-incele").hidden = false;
+    return;  // bağlantı yeni sekmede GitHub'ı açar
+  }
+  var b = e.target.closest(".yildiz");
+  if (!b) return;
+  e.preventDefault();
+  var l = favOku(), i = l.findIndex(function (x) { return x.id === b.dataset.id; });
+  if (i >= 0) l.splice(i, 1);
+  else l.unshift({id: b.dataset.id, ad: b.dataset.ad, konu: b.dataset.konu, ozet: b.dataset.ozet, ulke: b.dataset.ulke,
+                  tarih: new Date().toLocaleDateString("tr-TR")});
+  favYaz(l); favCiz();
+});
+favCiz();
+
+// ---- Yardımcılar
+function oku(k, v) { try { var x = localStorage.getItem(k); return x === null ? v : JSON.parse(x); } catch (e) { return v; } }
+function yaz(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) {} }
+function bildir(metin) {
+  var b = document.getElementById("bildirim"); b.textContent = metin; b.hidden = false;
+  clearTimeout(bildir.t); bildir.t = setTimeout(function () { b.hidden = true; }, 2500);
+}
+
+// ---- Sahip modu: Tara / İncele düğmeleri sadece uygulama sahibine görünür (misafirler tarama yapamaz).
+if (/[?&]sahip=1/.test(location.search)) yaz("nis-sahip", true);
+if (oku("nis-sahip", false)) document.body.classList.add("sahip-modu");
+
+// ---- Profil (sadece bu cihazda)
+var PROFIL = oku("nis-profil", {ad: "", avatar: "", ilgi: [], kelimeler: []});
+if (PROFIL.avatar) document.getElementById("profil-dugme").textContent = PROFIL.avatar;
+var selam = document.getElementById("selam");
+if (selam && PROFIL.ad) { selam.textContent = "Merhaba " + PROFIL.ad + " 👋"; selam.hidden = false; }
+
+// ---- İlk açılışta kısa tanıtım
+var karsilama = document.getElementById("karsilama");
+if (karsilama && !oku("nis-tanitim", false)) {
+  karsilama.hidden = false;
+  document.getElementById("karsilama-kapat").addEventListener("click", function () {
+    yaz("nis-tanitim", true); karsilama.hidden = true;
+  });
+}
+
+// ---- Kartlar: son ziyaretten beri yeni olanlar ve ilgi alanına uyanlar işaretlenir.
+var oncekiZiyaret = oku("nis-son-ziyaret", "");
+var kartlar = Array.prototype.slice.call(document.querySelectorAll(".kanal-kart"));
+var yeniSayi = 0;
+function ilgiliMi(k) {
+  var metin = k.dataset.metin || "";
+  return PROFIL.ilgi.indexOf(k.dataset.kat) >= 0 ||
+         PROFIL.kelimeler.some(function (w) { return w && metin.indexOf(w.toLowerCase()) >= 0; });
+}
+kartlar.forEach(function (k) {
+  var rzs = k.querySelector(".rzs");
+  k.dataset.yeni = oncekiZiyaret && k.dataset.ilk && k.dataset.ilk > oncekiZiyaret ? "1" : "0";
+  if (k.dataset.yeni === "1") { yeniSayi++; rzs.prepend(el("span", "rz yeni-ziyaret", "🆕 Son ziyaretinden beri yeni")); }
+  k.dataset.ilgi = ilgiliMi(k) ? "1" : "0";
+  if (k.dataset.ilgi === "1") rzs.prepend(el("span", "rz ilgi", "🙋 İlgi alanın"));
+});
+if (selam && yeniSayi) { selam.textContent = (PROFIL.ad ? "Merhaba " + PROFIL.ad + " 👋 " : "") + "Son ziyaretinden beri "
+                         + yeniSayi + " yeni kanal var."; selam.hidden = false; }
+if (document.body.dataset.genel === "1") yaz("nis-son-ziyaret", new Date().toISOString());
+
+// ---- Filtreler ve arama
+var aktifFiltre = "hepsi";
+function filtrele() {
+  var q = ((document.getElementById("ara-kutu") || {}).value || "").toLocaleLowerCase("tr").trim(), gorunen = 0;
+  kartlar.forEach(function (k) {
+    var d = k.dataset, uy = {hepsi: true, ilgi: d.ilgi === "1", yeni: d.yeni === "1" || (!oncekiZiyaret && d.ilk >= document.body.dataset.uret.slice(0, 10)),
+      yuksek: d.kazanc === "yuksek", tr: d.tr === "1", kisa: d.kisa === "1"}[aktifFiltre];
+    var goster = uy && (!q || (d.metin || "").indexOf(q) >= 0);
+    k.hidden = !goster; if (goster) gorunen++;
+  });
+  var bos = document.getElementById("filtre-bos"); if (bos) bos.hidden = gorunen > 0;
+}
+document.querySelectorAll("#filtreler .filtre").forEach(function (b) {
+  b.addEventListener("click", function () {
+    if (b.dataset.f === "ilgi" && !PROFIL.ilgi.length && !PROFIL.kelimeler.length) {
+      bildir("Önce Profil'den ilgi alanlarını seç 👤"); setTimeout(function () { location.href = KOK + "profil.html"; }, 900); return;
+    }
+    document.querySelectorAll("#filtreler .filtre").forEach(function (x) { x.classList.remove("secili"); });
+    b.classList.add("secili"); aktifFiltre = b.dataset.f; filtrele();
+  });
+});
+var araKutu = document.getElementById("ara-kutu");
+if (araKutu) araKutu.addEventListener("input", filtrele);
+
+// ---- Finans sekmesinin kendi filtreleri (diğer bölümlerden bağımsız)
+document.querySelectorAll("#finans-filtre .filtre").forEach(function (b) {
+  b.addEventListener("click", function () {
+    var f = b.dataset.ff, gorunen = 0;
+    document.querySelectorAll("#finans-filtre .filtre").forEach(function (x) { x.classList.toggle("secili", x === b); });
+    document.querySelectorAll(".finans-video,.finans-kanal").forEach(function (k) {
+      var d = k.dataset;
+      k.hidden = !(f === "hepsi" || (f === "yeni" ? d.yeni === "1" : f === "kisa" ? d.kisa === "1" : f === "uzun" ? d.kisa === "0" : f === "bos" ? d.alan === "bos" : d.konu === f));
+      if (!k.hidden) gorunen++;
+    });
+    document.getElementById("finans-bos").hidden = gorunen > 0;
+  });
+});
+
+// ---- Paylaş
+document.addEventListener("click", function (e) {
+  var p = e.target.closest(".paylas");
+  if (!p) return;
+  var veri = {title: "Niş Avcısı", text: p.dataset.baslik, url: p.dataset.url};
+  if (navigator.share) navigator.share(veri).catch(function () {});
+  else { try { navigator.clipboard.writeText(p.dataset.baslik + " " + p.dataset.url); bildir("Link kopyalandı 📋"); } catch (h) {} }
+});
+
+// ---- Alt menü: ana sayfada gerçek sekmeler (aynı anda tek bölüm görünür, hiçbir bölüm silinmez)
+var menu = document.querySelectorAll(".alt-menu a");
+function menuIsaretle(id) { menu.forEach(function (a) { a.classList.toggle("aktif", a.dataset.b === id); }); }
+if (document.body.dataset.genel === "1") {
+  var SEKMELER = Array.prototype.map.call(menu, function (a) { return a.dataset.b; });
+  var bolumler = document.querySelectorAll("main > section[id]");
+  function sekmeAc(hedef, kaydir) {
+    // #begendiklerim gibi bölüm içi bağlantılar: içinde bulunduğu sekme açılır, sonra o yere kaydırılır.
+    var el = hedef && document.getElementById(hedef);
+    var bolum = el && (el.matches("main > section[id]") ? el : el.closest("main > section[id]"));
+    var id = bolum && SEKMELER.indexOf(bolum.id) >= 0 ? bolum.id : "bugun";
+    bolumler.forEach(function (s) { s.hidden = SEKMELER.indexOf(s.id) >= 0 && s.id !== id; });
+    menuIsaretle(id);
+    if (kaydir && el && el !== bolum) el.scrollIntoView(); else window.scrollTo(0, 0);
+  }
+  menu.forEach(function (a) {
+    a.addEventListener("click", function (ev) {
+      ev.preventDefault();
+      history.replaceState(null, "", "#" + a.dataset.b);
+      sekmeAc(a.dataset.b, false);
+    });
+  });
+  window.addEventListener("hashchange", function () { sekmeAc(location.hash.slice(1), true); });
+  sekmeAc(location.hash.slice(1), true);
+}
+
+// ---- Profil sayfası
+var form = document.getElementById("profil-form");
+if (form) {
+  var ad = document.getElementById("p-ad"), kelime = document.getElementById("p-kelime"), sahip = document.getElementById("p-sahip");
+  ad.value = PROFIL.ad; kelime.value = PROFIL.kelimeler.join(", "); sahip.checked = !!oku("nis-sahip", false);
+  var secAvatar = PROFIL.avatar;
+  document.querySelectorAll(".avatar-sec").forEach(function (b) {
+    b.classList.toggle("secili", b.dataset.a === secAvatar);
+    b.addEventListener("click", function () {
+      secAvatar = b.dataset.a;
+      document.querySelectorAll(".avatar-sec").forEach(function (x) { x.classList.toggle("secili", x === b); });
+    });
+  });
+  // Görünüm seçimi anında uygulanır ve kaydedilir (Kaydet'e basmaya gerek yok).
+  var tema = oku("nis-tema", "koyu");
+  document.querySelectorAll(".tema-sec").forEach(function (b) {
+    b.classList.toggle("secili", b.dataset.tema === tema);
+    b.addEventListener("click", function () {
+      tema = b.dataset.tema; yaz("nis-tema", tema);
+      if (tema === "oto") delete document.documentElement.dataset.tema; else document.documentElement.dataset.tema = tema;
+      document.querySelectorAll(".tema-sec").forEach(function (x) { x.classList.toggle("secili", x === b); });
+    });
+  });
+  document.querySelectorAll(".ilgi-sec").forEach(function (b) {
+    b.classList.toggle("secili", PROFIL.ilgi.indexOf(b.dataset.kat) >= 0);
+    b.addEventListener("click", function () { b.classList.toggle("secili"); });
+  });
+  document.getElementById("p-kaydet").addEventListener("click", function () {
+    PROFIL = {ad: ad.value.trim(), avatar: secAvatar || "",
+              ilgi: Array.prototype.map.call(document.querySelectorAll(".ilgi-sec.secili"), function (b) { return b.dataset.kat; }),
+              kelimeler: kelime.value.split(",").map(function (w) { return w.trim(); }).filter(Boolean)};
+    yaz("nis-profil", PROFIL); yaz("nis-sahip", sahip.checked);
+    document.body.classList.toggle("sahip-modu", sahip.checked);
+    if (PROFIL.avatar) document.getElementById("profil-dugme").textContent = PROFIL.avatar;
+    bildir("Kaydedildi ✅");
+  });
+  document.getElementById("p-sil").addEventListener("click", function () {
+    if (!confirm("Profilin, beğendiklerin ve ayarların bu cihazdan silinsin mi?")) return;
+    ["nis-profil", "nis-sahip", "nis-begendiklerim", "nis-son-ziyaret", "nis-tanitim", "nis-tema"].forEach(function (k) {
+      try { localStorage.removeItem(k); } catch (h) {}
+    });
+    bildir("Silindi"); setTimeout(function () { location.reload(); }, 800);
+  });
+}
+
+// ---- Öne çıkanlar: ‹ › okları ve hangi kartta olduğunu gösteren noktalar
+var serit = document.getElementById("one-cikanlar");
+if (serit) {
+  var sol = document.querySelector(".ok-dugme.sol"), sag = document.querySelector(".ok-dugme.sag");
+  var noktalar = document.querySelectorAll("#noktalar span");
+  var adim = function () { var k = serit.querySelector(".kart"); return k ? k.getBoundingClientRect().width + 10 : 300; };
+  var kartlarS = serit.querySelectorAll(".kart");
+  var git = function (yon) {  // bir sonraki/önceki kartı tam başa hizala
+    var i = Math.max(0, Math.min(kartlarS.length - 1, Math.round(serit.scrollLeft / adim()) + yon));
+    var fark = kartlarS[i].getBoundingClientRect().left - serit.getBoundingClientRect().left - 16;
+    serit.scrollTo({left: serit.scrollLeft + fark, behavior: "smooth"});
+  };
+  sol.addEventListener("click", function () { git(-1); });
+  sag.addEventListener("click", function () { git(1); });
+  var guncelle = function () {
+    var en = serit.scrollWidth - serit.clientWidth;
+    sol.disabled = serit.scrollLeft <= 4;
+    sag.disabled = serit.scrollLeft >= en - 4;
+    var i = Math.round(serit.scrollLeft / adim());
+    noktalar.forEach(function (n, j) { n.classList.toggle("aktif", j === Math.min(i, noktalar.length - 1)); });
+  };
+  serit.addEventListener("scroll", guncelle, {passive: true});
+  window.addEventListener("resize", guncelle);
+  guncelle();
+}
+
+// ---- Çevrimdışı açılabilsin (uygulama mağazası için de gerekli)
+if ("serviceWorker" in navigator) navigator.serviceWorker.register(KOK + "sw.js").catch(function () {});
 </script>
 </body></html>
