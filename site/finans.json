@@ -445,5 +445,297 @@
    "en_iyi": "mxDmCQRfMS4",
    "konu": "Emeklilik ve miras"
   }
- ]
+ ],
+ "alanlar": {
+  "Social Security (ABD emekli maaşı)": {
+   "seviye": "bos",
+   "pay": 0.6263301212488827,
+   "toplam": 8464078,
+   "video": 25,
+   "buyuk": 2,
+   "yeniler": [
+    {
+     "kanal_id": "UCVQR7ifVgxXieUWurSh96zw",
+     "kanal": "American Notice",
+     "izl": 1773647
+    },
+    {
+     "kanal_id": "UC4tSL00Wf8w-_LTU_NLklfA",
+     "kanal": "SilverLedger",
+     "izl": 1443510
+    },
+    {
+     "kanal_id": "UCP2crHArSBy_I91Pz4TBQjw",
+     "kanal": "The Wealthy Stick",
+     "izl": 727385
+    },
+    {
+     "kanal_id": "UCFCjA_dBqYExGcTQGMjCK_Q",
+     "kanal": "Lena Armuth, CFP®",
+     "izl": 631511
+    }
+   ],
+   "ts": "2026-12-24T08:46:09+00:00"
+  },
+  "Emeklilik planı": {
+   "seviye": "bos",
+   "pay": 0.5809439425256929,
+   "toplam": 729091,
+   "video": 25,
+   "buyuk": 0,
+   "yeniler": [
+    {
+     "kanal_id": "UCo1RMomzQl5EogHKm2JgT3g",
+     "kanal": "Wealth With Dippak",
+     "izl": 136551
+    },
+    {
+     "kanal_id": "UCy5k9Vwoug-45UZqlcYb1Sg",
+     "kanal": "Making Money Podcast",
+     "izl": 101905
+    },
+    {
+     "kanal_id": "UCFCjA_dBqYExGcTQGMjCK_Q",
+     "kanal": "Lena Armuth, CFP®",
+     "izl": 32392
+    },
+    {
+     "kanal_id": "UCjPRA3ok3_7rPsq0e0t-qcQ",
+     "kanal": "Money with Aicorp",
+     "izl": 24748
+    }
+   ],
+   "ts": "2026-12-24T08:46:09+00:00"
+  },
+  "Erken emeklilik": {
+   "seviye": "doymus",
+   "pay": 0.1393265717816115,
+   "toplam": 5874687,
+   "video": 25,
+   "buyuk": 3,
+   "yeniler": [
+    {
+     "kanal_id": "UCFCjA_dBqYExGcTQGMjCK_Q",
+     "kanal": "Lena Armuth, CFP®",
+     "izl": 239839
+    },
+    {
+     "kanal_id": "UCNLunbmcS0cZ_KTq-kt5zGQ",
+     "kanal": "AugSauce",
+     "izl": 152454
+    },
+    {
+     "kanal_id": "UCcvhqMR89xTuRw_xrZuUQxQ",
+     "kanal": "Think It Plan It Do It Now",
+     "izl": 121753
+    },
+    {
+     "kanal_id": "UCVxVd_khqBldHAR0i02Rnjg",
+     "kanal": "Retire Early with Mark, CFP®, MSFP",
+     "izl": 97387
+    }
+   ],
+   "ts": "2026-12-24T08:46:09+00:00"
+  },
+  "Milyarder hikâyeleri": {
+   "seviye": "bos",
+   "pay": 0.79736790703593,
+   "toplam": 8872331,
+   "video": 25,
+   "buyuk": 3,
+   "yeniler": [
+    {
+     "kanal_id": "UC3Oki1TuorOJuXXM8bgmpGg",
+     "kanal": "Behind The Empire",
+     "izl": 2019073
+    },
+    {
+     "kanal_id": "UCwTW1lSnUxW6HqRIXHbf5Vw",
+     "kanal": "We Storytellers ",
+     "izl": 1029943
+    },
+    {
+     "kanal_id": "UCwBQ9mQY8lVMZln2f4q6cJg",
+     "kanal": "StarKiss Drama",
+     "izl": 799022
+    },
+    {
+     "kanal_id": "UCaI2H7uN90bmQ1RN3WMbzww",
+     "kanal": "Teens maze ",
+     "izl": 756798
+    }
+   ],
+   "ts": "2026-12-24T08:46:09+00:00"
+  },
+  "Emeklilik hesapları (401k, IRA)": {
+   "seviye": "orta",
+   "pay": 0.3404018068806724,
+   "toplam": 2847338,
+   "video": 25,
+   "buyuk": 4,
+   "yeniler": [
+    {
+     "kanal_id": "UCCjcoABiqKvFqwHdYCFaiog",
+     "kanal": "The American Ledger",
+     "izl": 540027
+    },
+    {
+     "kanal_id": "UC9i26XUfeM2eUQ8vD3qXM_w",
+     "kanal": "Ox Talks",
+     "izl": 289773
+    },
+    {
+     "kanal_id": "UC7xl2NDiJbEtUCUm39IZKqg",
+     "kanal": "Stars & Stripes Politics",
+     "izl": 46450
+    },
+    {
+     "kanal_id": "UCmy4IPCDMvnukyPdjIDlnwA",
+     "kanal": "Cole Krilich",
+     "izl": 23721
+    }
+   ],
+   "ts": "2026-12-24T08:46:09+00:00"
+  },
+  "Ömür boyu gelir (annuity)": {
+   "seviye": "bos",
+   "pay": 0.5528555401052503,
+   "toplam": 483989,
+   "video": 25,
+   "buyuk": 0,
+   "yeniler": [
+    {
+     "kanal_id": "UC1jX4CQhmY2Px_mp5ksT2AQ",
+     "kanal": "RetireWizard",
+     "izl": 80292
+    },
+    {
+     "kanal_id": "UCAWrQ4njUx8iK5YtZHtT03g",
+     "kanal": "Wisdom of Wealth India",
+     "izl": 42099
+    },
+    {
+     "kanal_id": "UCLMx1eZWY-LDeyIWCwYu15Q",
+     "kanal": "PFRDA",
+     "izl": 41342
+    },
+    {
+     "kanal_id": "UC0vc_5dF6RVDBb1PDiC4-Ow",
+     "kanal": "Retirement Income for Geniuses",
+     "izl": 33450
+    }
+   ],
+   "ts": "2026-12-24T08:46:09+00:00"
+  },
+  "Miras ve servet aktarımı": {
+   "seviye": "orta",
+   "pay": 0.49495832425445363,
+   "toplam": 2372723,
+   "video": 25,
+   "buyuk": 0,
+   "yeniler": [
+    {
+     "kanal_id": "UCkLSgSnRfZ1I5-yLeu4OCNw",
+     "kanal": "Ray Fong",
+     "izl": 729252
+    },
+    {
+     "kanal_id": "UCH64VjPgnBJ2_Qiee5bJSgQ",
+     "kanal": "Health Fact Doctor",
+     "izl": 162156
+    },
+    {
+     "kanal_id": "UCW70v0xi2xtsjH_40tiO7Pw",
+     "kanal": "Chen Wey",
+     "izl": 96606
+    },
+    {
+     "kanal_id": "UC7W9iYzksxVgW9S46n-LTHQ",
+     "kanal": "Law Mother | Asset Protection & Wealth",
+     "izl": 36052
+    }
+   ],
+   "ts": "2026-12-24T08:46:09+00:00"
+  },
+  "Yapay zekâ ve işler": {
+   "seviye": "bos",
+   "pay": 0.6413741840649833,
+   "toplam": 6709174,
+   "video": 25,
+   "buyuk": 3,
+   "yeniler": [
+    {
+     "kanal_id": "UCLepk6Fs8qpz00Vzqz1J64A",
+     "kanal": "informo",
+     "izl": 941483
+    },
+    {
+     "kanal_id": "UCbPYT3-rSGVuMt7RLyABUGg",
+     "kanal": "Rich Logic",
+     "izl": 936070
+    },
+    {
+     "kanal_id": "UCnG1BiJzms0Sp544P9qNwVg",
+     "kanal": "Ai news guy",
+     "izl": 573649
+    },
+    {
+     "kanal_id": "UCUeOHz532yoiWKcfH7gDlvg",
+     "kanal": "The Beyond Tomorrow Podcast with Julian Issa",
+     "izl": 425753
+    }
+   ],
+   "ts": "2026-12-24T08:46:09+00:00"
+  },
+  "Altın ve gümüş": {
+   "seviye": "orta",
+   "pay": 0.3802631527862437,
+   "toplam": 3863535,
+   "video": 25,
+   "buyuk": 0,
+   "yeniler": [
+    {
+     "kanal_id": "UCwR8KKJh6eSy9ePbJSoBZqA",
+     "kanal": "Nirav Panchmatia ",
+     "izl": 914900
+    },
+    {
+     "kanal_id": "UC3KDrHPz9ZI0xqI7EX20ubA",
+     "kanal": "Finance by Divya",
+     "izl": 554260
+    }
+   ],
+   "ts": "2026-12-24T08:46:09+00:00"
+  },
+  "Milyoner alışkanlıkları": {
+   "seviye": "bos",
+   "pay": 0.6551784366498761,
+   "toplam": 2209972,
+   "video": 25,
+   "buyuk": 1,
+   "yeniler": [
+    {
+     "kanal_id": "UChWHjja3dWpvEhqv-o40Vkg",
+     "kanal": "Kaylee Wonder",
+     "izl": 474764
+    },
+    {
+     "kanal_id": "UCLYazJHKeB2S6mcoXivDQ6g",
+     "kanal": "VishalFinEdge",
+     "izl": 210075
+    },
+    {
+     "kanal_id": "UCQ2FXX2BAGWmoYeg3T1rawQ",
+     "kanal": "YOUR TUTOR CORNER",
+     "izl": 169410
+    },
+    {
+     "kanal_id": "UCBVEbR7ZeqathxgavkCtkOg",
+     "kanal": "xressle30",
+     "izl": 132466
+    }
+   ],
+   "ts": "2026-12-24T08:46:09+00:00"
+  }
+ }
 }
