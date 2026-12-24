@@ -194,6 +194,15 @@ def _kanallari_incele(na, yt, videolar, kanallar, simdi):
     return liste
 
 
+def cevir_eksik(na, videolar):
+    """Ücretsiz çeviri servisi bazı günler GitHub'a yanıt vermiyor: çevrilen başlık saklanır, eksikler her taramada
+    yeniden denenir."""
+    eksik = [v for v in videolar if not v.get("tr")]
+    tr = na.turkceye([v["baslik"] for v in eksik]) if eksik else {}
+    for v in eksik:
+        v["tr"] = tr.get(v["baslik"], "")
+
+
 def tara(na, yt, eski=None, simdi=None):
     """Günlük finans taraması. Önceki günlerin bulduğu videolar da (en çok 30 gün) güncel sayılarıyla listede kalır.
     Kota ortada biterse elde ne varsa onunla döner; hiç arama yapılamadıysa eski veriyi aynen geri verir."""
@@ -257,9 +266,9 @@ def tara(na, yt, eski=None, simdi=None):
         kanal_listesi = _kanallari_incele(na, yt, tekil, kanallar, simdi)
     except na.KotaBitti:
         yarim, kanal_listesi = True, eski.get("kanallar", [])
-    tr = na.turkceye([v["baslik"] for v in tekil])
     for v in tekil:
-        v["tr"] = tr.get(v["baslik"], "")
+        v["tr"] = onceki.get(v["id"], {}).get("tr", "")
+    cevir_eksik(na, tekil)
     print(f"Finans: {arama} arama, {len(kaynak)} video bakıldı → {len(tekil)} patlayan video, {len(kanal_listesi)} kanal.")
     return dict(surum=1, ts=ts, yarim=yarim, videolar=tekil, kanallar=kanal_listesi)
 

@@ -126,6 +126,13 @@ class Tarama(unittest.TestCase):
             self.assertEqual(len(F.tara(NA, yt, eski(30), SIMDI)["videolar"]), 0)
         self.assertEqual(F.taze(eski(1, veri_gun=30), SIMDI), {})
 
+    def test_ceviri_saklanir_eksik_yeniden_denenir(self):
+        v = [dict(baslik="A", tr="Eski"), dict(baslik="B", tr="")]
+        with mock.patch.object(NA, "turkceye", return_value={"B": "Yeni"}) as t:
+            F.cevir_eksik(NA, v)
+            t.assert_called_once_with(["B"])
+        self.assertEqual([x["tr"] for x in v], ["Eski", "Yeni"])
+
     def test_gunde_bir_kez(self):
         self.assertTrue(F.bugun_tarandi(dict(ts="2026-12-24T08:30:00+00:00"), SIMDI))
         self.assertFalse(F.bugun_tarandi(dict(ts="2026-12-24T07:30:00+00:00"), SIMDI))  # kota 08:00 UTC'de yenilenir

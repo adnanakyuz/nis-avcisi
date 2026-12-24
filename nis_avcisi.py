@@ -2452,6 +2452,8 @@ def finans_guncelle(yt, a):
         veri = finans.taze(json_oku(yol, {}), simdi)
         if finans.bugun_tarandi(veri, simdi):
             print("Finans: bugün zaten tarandı, kota harcanmadı.")
+            finans.cevir_eksik(sys.modules[__name__], veri.get("videolar", []))
+            json_yaz(yol, veri)
             return veri
         print("Finans taraması...")
         veri = finans.tara(sys.modules[__name__], yt, veri, simdi)
