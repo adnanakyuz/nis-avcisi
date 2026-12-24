@@ -14,7 +14,7 @@ Kota (15 Ekim 2026'dan beri): arama (search.list) ayrı kotada, günde 100 çağ
 20 Kas 2026'dan beri sadece mühendislik + finans: genel tarama ~25 arama (Eğitim + Bilim & Teknoloji × 2 zaman
 dilimi global + 2 kategori × günün yüksek gelirli pazarı + 2 kategori Türkiye + Mühendislik 3 + Finans 3 + 5 konunun fırsat ölçümü + en güçlü 3 kanalın İngilizce ve Türkiye
 pazar ölçümü + vidIQ nişlerinden en fazla 3'ünün fırsat ölçümü). Haftada bir +12 (evergreen). Global konulu
-tarama konu başına ~17 arama; 💰 Finans bölümü (finans.py) günde bir kez 32 arama; kanal incelemesi 2. (Fikir Kutusu 24 Ekim'de durduruldu.) Çeviriler kota harcamaz.
+tarama konu başına ~17 arama; 💰 Finans bölümü (finans.py) günde bir kez 48 arama; kanal incelemesi 2. (Fikir Kutusu 24 Ekim'de durduruldu.) Çeviriler kota harcamaz.
 Sayfa altında ikisi ayrı gösterilir: "48/100 arama · 210 birim".
 """
 import argparse, collections, concurrent.futures, datetime as dt, html, json, math, os, re, sqlite3, sys, time

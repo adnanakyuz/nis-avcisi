@@ -1,7 +1,7 @@
 """Finans bölümü: az abonesi olduğu halde patlamış İngilizce finans videoları ve kanalları → site/finans.json ve 💰 Finans sekmesi.
 
 Genel taramadan ayrıdır: kanal yaşı sınırı yoktur, konular finans kanalına göre seçilmiştir ve her sonuç "gerçekten finans mı"
-süzgecinden geçer. Günde bir kez çalışır (YouTube gününe göre): 8 konu × 4 arama = 32 arama + ~100 birim.
+süzgecinden geçer. Günde bir kez çalışır (YouTube gününe göre): 8 konu × 6 arama = 48 arama + ~100 birim.
 Yapay zekânın paraya etkisi ayrı bir alandır: artılar ve eksiler başlıktaki kelimelere göre ayrılır.
 nis_avcisi.py doğrudan çalıştırıldığı için modülü (na) parametre olarak alır; içe aktarmak ikinci bir kopya oluştururdu.
 """
@@ -23,8 +23,9 @@ KONULAR = [
     ("Yatırım", "stock market explained|gold price|warren buffett|real estate investing|index funds"),
     ("Emeklilik ve miras", "retirement planning|social security|401k|estate planning|inheritance money"),
 ]
-# (en eski gün, en yeni gün, YouTube süre süzgeci): Shorts ağırlıklı, uzun videolar da var.
-PENCERELER = [(5, 0, "short"), (14, 5, "short"), (30, 14, "short"), (30, 0, "medium")]
+# (en eski gün, en yeni gün, YouTube süre süzgeci, sayfa): Shorts ağırlıklı. İlk sayfaları büyük kanallar
+# doldurduğu için yeni Shorts'larda ikinci sayfaya da bakılır (her sayfa 1 arama).
+PENCERELER = [(5, 0, "short", 2), (14, 5, "short", 2), (30, 14, "short", 1), (30, 0, "medium", 1)]
 
 MAX_ABONE = 100_000
 MIN_IZLENME = 30_000
@@ -46,7 +47,17 @@ FINANS = re.compile(
 HARIC = re.compile(
     r"\b(?:gta|roblox|minecraft|fortnite|free fire|pubg|gameplay|gaming|monopoly go|brainrot|lyrics?|official (?:music )?video|remix|"
     r"freestyle|type beat|karaoke|prank|casino|slots?|jackpot|lottery|scratch(?:ers| off)|gambling|betting|forex signals?|"
-    r"binary options?|manifest(?:ing|ation)?|money spell|law of attraction|asmr|anime|manhwa|k-?drama|bollywood)\b", re.I)
+    r"binary options?|manifest(?:ing|ation)?|money spell|law of attraction|asmr|anime|manhwa|k-?drama|bollywood|"
+    # şaka / skeç
+    r"funny|comedy|memes?|skits?|be like|bro|pretended|job interview|parody)\b|[😂🤣]", re.I)
+# İngilizce etiketli ama Hindistan pazarına yönelik (Hinglish) içerik: Mr. Wealth'in ABD izleyicisine uymaz.
+HINT = re.compile(
+    r"\b(?:bhai|mein|kaise|kya|hai|nahi|paisa|jayega|crores?|lakhs?|rupees?|rs|sir|raj|shamani|hindi|tamil|telugu|kerala|"
+    r"india(?:n|'s)?|tcs|infosys|flipkart|nifty|sensex|upi|sip|ambani|adani|zerodha)\b|₹", re.I)
+
+
+def uygun_baslik(baslik):
+    return not (HARIC.search(baslik) or HINT.search(baslik)) and ingilizce_mi(baslik, "")
 
 
 YZ = re.compile(r"\b(?:ai|a\.i\.|artificial intelligence|chatgpt|openai|anthropic|nvidia|robots?|automation)\b", re.I)
@@ -72,7 +83,7 @@ def yz_etkisi(baslik):
 def finans_mi(baslik, etiketler=()):
     """Başlık esas alınır; başlıkta finans kelimesi yoksa en az 2 finans etiketi aranır.
     Yapay zekâ + iş/meslek de sayılır: insanların gelirine etkisi bu bölümün konusudur."""
-    if HARIC.search(baslik) or HARIC.search(" ".join(etiketler)):
+    if not uygun_baslik(baslik) or HARIC.search(" ".join(etiketler)):
         return False
     if yz_mi(baslik) and IS.search(baslik):
         return True
@@ -80,8 +91,8 @@ def finans_mi(baslik, etiketler=()):
 
 
 def ingilizce_mi(baslik, dil):
-    if dil:
-        return dil.lower().startswith("en")
+    if dil and not dil.lower().startswith("en"):
+        return False
     harfler = [h for h in baslik if h.isalpha()]
     return bool(harfler) and sum(h.isascii() for h in harfler) / len(harfler) > 0.95
 
@@ -94,7 +105,10 @@ def youtube_gunu(t):
 def taze(veri, simdi):
     """30 günden eski kayıt hiçbir koşulda gösterilmez ve saklanmaz."""
     ts = (veri or {}).get("ts")
-    return veri if ts and (simdi - dt.datetime.fromisoformat(ts)).days < SAKLA_GUN else {}
+    if not ts or (simdi - dt.datetime.fromisoformat(ts)).days >= SAKLA_GUN:
+        return {}
+    # Süzgeç sonradan sıkılaşırsa eski kayıtlar da yeni kurala uyar.
+    return dict(veri, videolar=[v for v in veri.get("videolar", []) if uygun_baslik(v.get("baslik", ""))])
 
 
 def bugun_tarandi(veri, simdi):
@@ -187,22 +201,29 @@ def tara(na, yt, eski=None, simdi=None):
     eski = taze(eski, simdi)
     kaynak, arama, yarim = {}, 0, False
     for konu, q in KONULAR:
-        for bas, bit, sure in PENCERELER:
-            try:
-                r = yt.get("search", 100, part="id", type="video", order="viewCount", q=q, relevanceLanguage="en",
-                           regionCode="US", videoDuration=sure, maxResults=50,
-                           publishedAfter=na.tarih_str(simdi - dt.timedelta(days=bas)),
-                           publishedBefore=na.tarih_str(simdi - dt.timedelta(days=bit)) if bit else None)
-            except na.ApiHatasi:
-                continue
-            except na.KotaBitti:
-                yarim = True
+        for bas, bit, sure, sayfa in PENCERELER:
+            token = None
+            for _ in range(sayfa):
+                try:
+                    r = yt.get("search", 100, part="id", type="video", order="viewCount", q=q, relevanceLanguage="en",
+                               regionCode="US", videoDuration=sure, maxResults=50, pageToken=token,
+                               publishedAfter=na.tarih_str(simdi - dt.timedelta(days=bas)),
+                               publishedBefore=na.tarih_str(simdi - dt.timedelta(days=bit)) if bit else None)
+                except na.ApiHatasi:
+                    break
+                except na.KotaBitti:
+                    yarim = True
+                    break
+                arama += 1
+                for i in r.get("items", []):
+                    vid = i.get("id", {}).get("videoId")
+                    if vid:
+                        kaynak.setdefault(vid, konu)
+                token = r.get("nextPageToken")
+                if not token:
+                    break
+            if yarim:
                 break
-            arama += 1
-            for i in r.get("items", []):
-                vid = i.get("id", {}).get("videoId")
-                if vid:
-                    kaynak.setdefault(vid, konu)
         if yarim:
             break
     if not arama:

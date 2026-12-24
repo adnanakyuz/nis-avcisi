@@ -36,7 +36,7 @@ class SahteYT:
             if self.arama >= self.sinir:
                 raise NA.KotaBitti("doldu")
             self.arama += 1
-            return dict(items=[dict(id=dict(videoId=i)) for i in self.v])
+            return dict(items=[dict(id=dict(videoId=i)) for i in self.v], nextPageToken="2")
         if uc == "playlistItems":
             return dict(items=[dict(contentDetails=dict(videoId=i)) for i, x in self.v.items()
                                if "UU" + x["snippet"]["channelId"] == p["playlistId"]])
@@ -60,6 +60,16 @@ class Suzgec(unittest.TestCase):
         for b in ("Learn Guitar in 10 Minutes", "GTA 6 Money Glitch", "Best Cat Moments", "Casino Jackpot $1,000,000 Win",
                   "New AI Robot Dances", "Rich (Official Music Video)"):
             self.assertFalse(F.finans_mi(b), b)
+
+    def test_ilk_gercek_taramada_sizanlar(self):
+        for b in ("YE AI FUTURE MEIN JOBS KHA JAYEGA?🔥", "Layoff Due to AI 2027 TCS Infosys Impact Narayan Murthy Sir Advice",
+                  "I Pretended to Be a Sandworm in an AI Job Interview", "Bro Asked AI for Help After AI Took His Job 😭",
+                  "😂 How Companies Treat Employees After AI 🤖 | Corporate Life Be Like!", "Sheru Bhai's Son Becomes FLIPKART'S NewBoss",
+                  "പുടിനൊപ്പം സെൽഫിയെടുത്ത 17-കാരൻ മലയാളി! AI Kid jobs"):
+            self.assertFalse(F.finans_mi(b), b)
+        for b in ("Social Security at 62 vs 70? I Ran the Numbers", "Anthropic Revealed Which Jobs AI Will Replace First In 2027",
+                  '"Gold Will NEVER Make You Rich" - Warren Buffett #investing'):
+            self.assertTrue(F.finans_mi(b), b)
 
     def test_tek_etiket_yetmez(self):
         self.assertFalse(F.finans_mi("A Strange Day", ["money"]))
@@ -85,7 +95,7 @@ class Tarama(unittest.TestCase):
 
     def test_gunluk_arama_sayisi(self):
         _, yt = tara([video("a", "Money")])
-        self.assertEqual(yt.arama, 32)  # genel tarama (~27, haftada bir +12) ile birlikte 100'ün altında kalmalı
+        self.assertEqual(yt.arama, 48)  # genel tarama (~27, haftada bir +12) ile birlikte 100'ün altında kalmalı
 
     def test_kanal_finans_kanali_olmali(self):
         fin = [video(f"f{i}", f"Money Lesson {i}", kanal="FIN") for i in range(4)]
@@ -106,7 +116,7 @@ class Tarama(unittest.TestCase):
     def test_30_gun_kurali(self):
         def eski(gun, veri_gun=1):
             return dict(ts=(SIMDI - dt.timedelta(days=veri_gun)).isoformat(), kanallar=[],
-                        videolar=[dict(id="x", konu="Ekonomi", ilk=(SIMDI - dt.timedelta(days=gun)).isoformat())])
+                        videolar=[dict(id="x", baslik="US Economy Money", konu="Ekonomi", ilk=(SIMDI - dt.timedelta(days=gun)).isoformat())])
         class Bos(SahteYT):
             def get(self, uc, maliyet=1, **p):
                 return dict(items=[]) if uc == "search" else super().get(uc, maliyet, **p)
