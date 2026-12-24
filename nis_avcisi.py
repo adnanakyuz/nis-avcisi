@@ -14,7 +14,7 @@ Kota (15 Ekim 2026'dan beri): arama (search.list) ayrı kotada, günde 100 çağ
 20 Kas 2026'dan beri sadece mühendislik + finans: genel tarama ~25 arama (Eğitim + Bilim & Teknoloji × 2 zaman
 dilimi global + 2 kategori × günün yüksek gelirli pazarı + 2 kategori Türkiye + Mühendislik 3 + Finans 3 + 5 konunun fırsat ölçümü + en güçlü 3 kanalın İngilizce ve Türkiye
 pazar ölçümü + vidIQ nişlerinden en fazla 3'ünün fırsat ölçümü). Haftada bir +12 (evergreen). Global konulu
-tarama konu başına ~17 arama; 💰 Finans bölümü (finans.py) günde bir kez 48 arama; kanal incelemesi 2. (Fikir Kutusu 24 Ekim'de durduruldu.) Çeviriler kota harcamaz.
+tarama konu başına ~17 arama; 💰 Finans bölümü (finans.py) günde bir kez 40 arama + en çok 10 alan ölçümü; kanal incelemesi 2. (Fikir Kutusu 24 Ekim'de durduruldu.) Çeviriler kota harcamaz.
 Sayfa altında ikisi ayrı gösterilir: "48/100 arama · 210 birim".
 """
 import argparse, collections, concurrent.futures, datetime as dt, html, json, math, os, re, sqlite3, sys, time
@@ -825,10 +825,11 @@ def oneriler(konu, dil, adet=8):
     return secilen
 
 
-def firsat_olc(yt, a, terimler, bolge=None, dil=None):
+def firsat_olc(yt, a, terimler, bolge=None, dil=None, uygun=None):
     """Her terim için son 30 günün en çok izlenen 25 videosuna bak: izlenmeler yeni/küçük kanallara mı,
     yoksa büyük ve eski kanallara mı gidiyor? Terim başına 1 arama.
-    bolge/dil verilirse o pazar ölçülür (ör. İngilizce ya da Türkiye); verilmezse taramanın ayarı."""
+    bolge/dil verilirse o pazar ölçülür (ör. İngilizce ya da Türkiye); verilmezse taramanın ayarı.
+    uygun: başlığı alıp konu dışı videoları eleyen süzgeç (isteğe bağlı)."""
     bolge = a.bolge if bolge is None else bolge
     dil = a.dil if dil is None else dil
     simdi = dt.datetime.now(dt.timezone.utc)
@@ -863,7 +864,7 @@ def firsat_olc(yt, a, terimler, bolge=None, dil=None):
         for vid in liste:
             v = videolar.get(vid)
             c = v and kanallar.get(v["snippet"]["channelId"])
-            if not c:
+            if not c or (uygun and not uygun(v["snippet"]["title"])):
                 continue
             izl = int(v.get("statistics", {}).get("viewCount", 0))
             cs = c.get("statistics", {})
@@ -1444,7 +1445,9 @@ section{scroll-margin-top:12px}
 .ara-kutu{width:100%;padding:11px 14px;border:1px solid var(--cizgi);border-radius:12px;background:var(--kart);color:var(--yazi);
   font:inherit;margin-bottom:12px}
 .kanal-kart[hidden]{display:none}
-.finans-video .rzs+.eylem{margin-top:12px}
+.alan{display:flex;flex-wrap:wrap;align-items:center;gap:6px 8px;margin:12px 14px 0;padding:10px 12px;border-radius:12px;
+  background:var(--zemin2);font-size:14px}
+.alan .fr{background:var(--kart)} .alan .kucuk{display:inline}
 .paylas{flex:none;width:46px;border:0;border-radius:12px;background:var(--zemin2);color:var(--yazi);font-size:18px;cursor:pointer}
 details.oneri,details.fikir{margin:12px 14px 0;padding:10px 12px;border-radius:12px;background:var(--zemin2);font-size:14px}
 details.fikir{margin:12px 0 0} details summary{cursor:pointer;font-weight:700;list-style-position:inside}
@@ -1720,7 +1723,7 @@ document.querySelectorAll("#finans-filtre .filtre").forEach(function (b) {
     document.querySelectorAll("#finans-filtre .filtre").forEach(function (x) { x.classList.toggle("secili", x === b); });
     document.querySelectorAll(".finans-video,.finans-kanal").forEach(function (k) {
       var d = k.dataset;
-      k.hidden = !(f === "hepsi" || (f === "yeni" ? d.yeni === "1" : f === "kisa" ? d.kisa === "1" : f === "uzun" ? d.kisa === "0" : d.konu === f));
+      k.hidden = !(f === "hepsi" || (f === "yeni" ? d.yeni === "1" : f === "kisa" ? d.kisa === "1" : f === "uzun" ? d.kisa === "0" : f === "bos" ? d.alan === "bos" : d.konu === f));
       if (!k.hidden) gorunen++;
     });
     document.getElementById("finans-bos").hidden = gorunen > 0;
@@ -2494,14 +2497,32 @@ def finans_guncelle(yt, a):
         if finans.bugun_tarandi(veri, simdi):
             print("Finans: bugün zaten tarandı, kota harcanmadı.")
             finans.cevir_eksik(sys.modules[__name__], veri.get("videolar", []))
-            json_yaz(yol, veri)
-            return veri
-        print("Finans taraması...")
-        veri = finans.tara(sys.modules[__name__], yt, veri, simdi)
+        else:
+            print("Finans taraması...")
+            veri = finans.tara(sys.modules[__name__], yt, veri, simdi)
+        json_yaz(yol, veri)
+        finans.alanlari_olc(sys.modules[__name__], yt, veri, simdi)
         json_yaz(yol, veri)
     except Exception as h:
         print(f"Finans taraması atlandı: {h}")
     return veri
+
+
+def sadece_finans(a, yt):
+    """--finans: genel tarama yapmadan finans verisini yeniler ve ana sayfada yalnız o bölümü (ve sayfa kodunu) değiştirir."""
+    yol = os.path.join(a.site, "index.html")
+    veri = finans_guncelle(yt, a)
+    with open(yol, encoding="utf-8") as f:
+        sayfa = f.read()
+    for desen, yeni in ((r'<section id="finans">.*?</section>', finans.bolum_html(sys.modules[__name__], veri)),
+                        (r"<style>.*?</style>", f"<style>{CSS}</style>"),
+                        (r"<script>\nvar KOK.*?</script>", f"<script>{JS}</script>")):
+        sayfa, n = re.subn(desen, lambda _: yeni, sayfa, count=1, flags=re.S)
+        if not n:
+            sys.exit("Ana sayfada finans bölümü bulunamadı; önce genel tarama gerekli.")
+    with open(yol, "w", encoding="utf-8") as f:
+        f.write(sayfa)
+    print(f"Sadece finans güncellendi, kota: {yt.harcanan}.")
 
 
 def calistir(a):
@@ -2516,6 +2537,8 @@ def calistir(a):
     try:
         if a.kanal:
             calistir_kanal(a, yt, durum_yol)
+        elif a.finans and not a.konular:
+            sadece_finans(a, yt)
         else:
             calistir_tarama(a, yt, durum_yol)
     finally:
@@ -2654,6 +2677,7 @@ def main():
     p.add_argument("--gun", type=int, default=14, help="Son kaç günde yayınlanan videolar")
     p.add_argument("--max-kanal-yasi", type=int, default=365, help="Bundan eski kanallar elenir (gün)")
     p.add_argument("--evergreen", action="store_true", help="Haftalık evergreen taramasını şimdi yap (normalde 6 günde bir otomatik)")
+    p.add_argument("--finans", action="store_true", help="Sadece 💰 Finans bölümünü güncelle (genel tarama yapılmaz)")
     p.add_argument("--max-abone", type=int, default=100_000)
     p.add_argument("--max-video", type=int, default=40, help="Kanalın en fazla video sayısı")
     p.add_argument("--min-izlenme", type=int, help="Varsayılan: genel taramada 50K, konulu taramada 20K")

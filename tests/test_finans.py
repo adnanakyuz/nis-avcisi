@@ -95,7 +95,7 @@ class Tarama(unittest.TestCase):
 
     def test_gunluk_arama_sayisi(self):
         _, yt = tara([video("a", "Money")])
-        self.assertEqual(yt.arama, 48)  # genel tarama (~27, haftada bir +12) ile birlikte 100'ün altında kalmalı
+        self.assertEqual(yt.arama, 40)  # genel tarama (~27, haftada bir +12) ile birlikte 100'ün altında kalmalı
 
     def test_kanal_finans_kanali_olmali(self):
         fin = [video(f"f{i}", f"Money Lesson {i}", kanal="FIN") for i in range(4)]
@@ -137,6 +137,68 @@ class Tarama(unittest.TestCase):
         self.assertTrue(F.bugun_tarandi(dict(ts="2026-12-24T08:30:00+00:00"), SIMDI))
         self.assertFalse(F.bugun_tarandi(dict(ts="2026-12-24T07:30:00+00:00"), SIMDI))  # kota 08:00 UTC'de yenilenir
         self.assertFalse(F.bugun_tarandi({}, SIMDI))
+
+
+class Alanlar(unittest.TestCase):
+    def test_alt_konu(self):
+        for b, ad in (("Social Security at 62 vs 70?", "Social Security (ABD emekli maaşı)"),
+                      ("The Exact IRA Balance Where RMDs Become a Problem", "Emeklilik hesapları (401k, IRA)"),
+                      ("Retire at 55 NOW If You Answer YES", "Erken emeklilik"),
+                      ("Anthropic Revealed Which Jobs AI Will Replace First", "Yapay zekâ ve işler"),
+                      ("Gold Will NEVER Make You Rich - Warren Buffett", "Altın ve gümüş")):
+            self.assertEqual(F.alt_konu(b, "Yatırım"), ad, b)
+        self.assertEqual(F.alt_konu("A Strange Day", "Ekonomi"), "Enflasyon ve faiz")
+        adlar = {ad for ad, _, _ in F.ALT_KONULAR}
+        self.assertTrue(set(F.YEDEK_ALT.values()) <= adlar)
+        self.assertEqual({k for k, _ in F.KONULAR} - set(F.YEDEK_ALT), set())
+
+    def olc(self, veri, videolar, kanallar):
+        yt = SahteYT(videolar, kanallar)
+        with contextlib.redirect_stdout(io.StringIO()):
+            F.alanlari_olc(NA, yt, veri, SIMDI)
+        return yt
+
+    def test_gunluk_sinir_ve_oncelik(self):
+        veri = dict(videolar=[dict(baslik="Best Dividend Stocks", konu="Yatırım")])
+        v, k = [video("a", "Money")], [kanal("K1")]
+        self.assertEqual(self.olc(veri, v, k).arama, 10)
+        self.assertIn("Hisse, fon ve temettü", veri["alanlar"])
+        self.assertEqual(self.olc(veri, v, k).arama, 0)  # aynı gün ikinci kez ölçmez
+
+    def test_kucuk_kanal_payi_ve_konu_disi(self):
+        kucuk, dev = kanal("K1"), kanal("DEV", 9_000_000)
+        veri = dict(videolar=[])
+        self.olc(veri, [video("a", "Money A", 900_000), video("b", "Money B", 100_000, kanal="DEV"),
+                        video("kedi", "Funny Cats", 90_000_000, kanal="DEV")], [kucuk, dev])
+        f = next(iter(veri["alanlar"].values()))
+        self.assertEqual((f["seviye"], f["pay"], f["toplam"]), ("bos", .9, 1_000_000))
+        veri = dict(videolar=[])
+        self.olc(veri, [video("a", "Money A", 100_000), video("b", "Money B", 900_000, kanal="DEV")], [kucuk, dev])
+        self.assertEqual(next(iter(veri["alanlar"].values()))["seviye"], "doymus")
+
+    def test_kartlarda_isaret(self):
+        veri = tara([video("a", "Social Security Money Rules"), video("b", "Best Dividend Stocks")])[0]
+        veri["alanlar"] = {"Social Security (ABD emekli maaşı)": dict(seviye="bos", pay=.7, buyuk=1, toplam=2e6, ts=SIMDI.isoformat())}
+        h = F.bolum_html(NA, veri, SIMDI)
+        self.assertIn("Boş ve dolu alanlar", h)
+        self.assertEqual(h.count('data-alan="bos"'), 1)
+        self.assertIn("Ölçüm sırada", h)
+
+    def test_sadece_finans_diger_bolumlere_dokunmaz(self):
+        with tempfile.TemporaryDirectory() as d:
+            a = argparse.Namespace(bolge="", konular=[], gun=14, max_kanal_yasi=365, max_abone=1, max_video=1, min_izlenme=1, site=d)
+            yol = os.path.join(d, "index.html")
+            NA.rapor([], [], a, yol, "test")
+            with open(yol, encoding="utf-8") as f:
+                once = f.read()
+            veri = tara([video("a", "How Banks Make Money")])[0]
+            with mock.patch.object(NA, "finans_guncelle", return_value=veri), contextlib.redirect_stdout(io.StringIO()):
+                NA.sadece_finans(a, mock.Mock(harcanan="0"))
+            with open(yol, encoding="utf-8") as f:
+                sonra = f.read()
+        self.assertIn("How Banks Make Money", sonra)
+        bol = lambda h: (h[:h.index('<section id="finans">')], h[h.index("</section>", h.index('<section id="finans">')):])
+        self.assertEqual(bol(once), bol(sonra))
 
 
 class Ceviri(unittest.TestCase):

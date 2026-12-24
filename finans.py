@@ -1,10 +1,12 @@
 """Finans bölümü: az abonesi olduğu halde patlamış İngilizce finans videoları ve kanalları → site/finans.json ve 💰 Finans sekmesi.
 
 Genel taramadan ayrıdır: kanal yaşı sınırı yoktur, konular finans kanalına göre seçilmiştir ve her sonuç "gerçekten finans mı"
-süzgecinden geçer. Günde bir kez çalışır (YouTube gününe göre): 8 konu × 6 arama = 48 arama + ~100 birim.
+süzgecinden geçer. Günde bir kez çalışır (YouTube gününe göre): 8 konu × 5 arama = 40 arama + ~100 birim,
+artı boş/dolu alan ölçümü için en çok 10 arama.
 Yapay zekânın paraya etkisi ayrı bir alandır: artılar ve eksiler başlıktaki kelimelere göre ayrılır.
 nis_avcisi.py doğrudan çalıştırıldığı için modülü (na) parametre olarak alır; içe aktarmak ikinci bir kopya oluştururdu.
 """
+import argparse
 import datetime as dt
 import html
 import math
@@ -25,7 +27,7 @@ KONULAR = [
 ]
 # (en eski gün, en yeni gün, YouTube süre süzgeci, sayfa): Shorts ağırlıklı. İlk sayfaları büyük kanallar
 # doldurduğu için yeni Shorts'larda ikinci sayfaya da bakılır (her sayfa 1 arama).
-PENCERELER = [(5, 0, "short", 2), (14, 5, "short", 2), (30, 14, "short", 1), (30, 0, "medium", 1)]
+PENCERELER = [(5, 0, "short", 2), (14, 5, "short", 1), (30, 14, "short", 1), (30, 0, "medium", 1)]
 
 MAX_ABONE = 100_000
 MIN_IZLENME = 30_000
@@ -34,6 +36,41 @@ SAKLA_GUN = 30         # YouTube kuralı: API verisi 30 günden uzun saklanmaz
 MIN_FINANS_PAYI = 0.5  # bir kanalın "finans kanalı" sayılması için son videolarının en az yarısı finans olmalı
 MIN_KANAL_NORMALI = 5_000  # "küçük ama çok izlenen" kanal: sıradan videosu da en az bu kadar izlenmeli
 INCELENECEK_KANAL = 40
+OLCUM_GUNLUK = 10      # günde en çok bu kadar alt konunun boş/dolu durumu ölçülür (her biri 1 arama)
+OLCUM_GECERLI = 7      # ölçüm kaç gün geçerli
+
+# Boş/dolu ölçülen alt konular: (Türkçe adı, YouTube sorgusu, başlıkta aranan kelimeler). İlk uyan geçerlidir, özelden genele.
+ALT_KONULAR = [(ad, q, re.compile(r"\b(?:" + k + r")\b", re.I)) for ad, q, k in [
+    ("Social Security (ABD emekli maaşı)", "social security benefits", r"social security|ssi|ssdi"),
+    ("Emeklilik hesapları (401k, IRA)", "401k ira retirement account", r"401\(?k\)?|ira|iras|roth|rmds?"),
+    ("Ömür boyu gelir (annuity)", "annuities retirement income", r"annuit(?:y|ies)|pensions?"),
+    ("Miras ve servet aktarımı", "estate planning inheritance trust", r"inherit\w*|estate planning|trusts?|trust funds?|generational|spouse|heirs?|wills|living will|last will"),
+    ("Erken emeklilik", "can i retire early", r"retire (?:now|early|at \d+)|early retire\w*|enough to retire|fire movement"),
+    ("Emeklilik planı", "retirement planning mistakes", r"retire\w*"),
+    ("Yapay zekâ ve işler", "ai replacing jobs", r"(?:ai|robots?|automation|chatgpt)\b.*\b(?:jobs?|work(?:ers?)?|careers?|layoffs?|laid off|fired)|(?:jobs?|workers?|careers?|layoffs?)\b.*\b(?:ai|robots?|automation)"),
+    ("Yapay zekâ balonu ve hisseleri", "ai bubble ai stocks", r"(?:ai|nvidia|openai)\b.*\b(?:bubble|crash|stocks?|invest\w*|billions?|trillions?)|bubble\b.*\bai"),
+    ("Yapay zekâyla para kazanma", "make money with ai business", r"ai|a\.i\.|artificial intelligence|chatgpt|openai|nvidia"),
+    ("Zenginlerin vergi yöntemleri", "how the rich avoid taxes", r"tax(?:es|ed)?|irs|loopholes?"),
+    ("Altın ve gümüş", "gold price investing", r"gold|silver"),
+    ("Warren Buffett", "warren buffett advice", r"buffett|munger|berkshire"),
+    ("Konut ve gayrimenkul", "real estate housing market explained", r"real estate|housing|home prices?|mortgages?|landlords?|rent"),
+    ("Dolar ve ekonomik çöküş", "dollar collapse national debt", r"dollar collapse|national debt|dollars? (?:is|will|could)|collapse\w*|brics|reserve currency"),
+    ("Enflasyon ve faiz", "inflation interest rates explained", r"inflation|interest rates?|fed|federal reserve|prices"),
+    ("Durgunluk ve borsa çöküşü", "recession stock market crash", r"recession|depression|crash\w*"),
+    ("Hisse, fon ve temettü", "index funds dividends stocks", r"stocks?|index funds?|etfs?|dividends?|s&p|portfolio|invest\w*|wall street"),
+    ("Bankalar ve kredi kartları", "how banks make money", r"banks?|banking|bankers?|credit|loans?|debt"),
+    ("Dolandırıcılık ve büyük iflaslar", "biggest financial fraud story", r"scams?|fraud\w*|ponzi|bankrupt\w*|heist"),
+    ("Şirket hikâyeleri", "how company makes money business story", r"company|companies|brands?|business(?:es)?|startup|ceo"),
+    ("Milyarder hikâyeleri", "billionaire story empire", r"billionaires?|empire|tycoon|richest|billion|billions"),
+    ("Milyoner alışkanlıkları", "millionaire habits wealth", r"millionaires?|wealthy|wealth|rich|net worth"),
+    ("Maaş, bütçe ve birikim", "budgeting saving money tips", r"salary|salaries|income|budget\w*|sav(?:e|ing|ings)|frugal|paycheck|wages?"),
+]]
+# Başlıktan alt konu çıkmazsa ana konunun en yakın alt konusu.
+YEDEK_ALT = {"Para hikâyeleri": "Milyarder hikâyeleri", "Zenginlerin yöntemi": "Milyoner alışkanlıkları",
+             "Para nasıl işler": "Bankalar ve kredi kartları", "Ekonomi": "Enflasyon ve faiz", YZ_KONU: "Yapay zekâyla para kazanma",
+             "Yatırım": "Hisse, fon ve temettü", "Emeklilik ve miras": "Emeklilik planı", "Diğer finans": "Milyoner alışkanlıkları"}
+ALAN = {"bos": ("bos", "🟢 Boş alan", "küçük kanala yer var"), "orta": ("orta", "🟡 Orta alan", "girilebilir, rakip var"),
+        "doymus": ("doymus", "🔴 Dolu alan", "büyük kanallar tutmuş"), "dusuk": ("dusuk", "⚪ Talep az", "pek izlenmiyor")}
 
 FINANS = re.compile(
     r"\b(?:money|cash|wealth(?:y)?|rich(?:est|er)?|millions?|billions?|trillions?|millionaires?|billionaires?|financ(?:e|es|ial|ially)|"
@@ -113,6 +150,32 @@ def taze(veri, simdi):
 
 def bugun_tarandi(veri, simdi):
     return bool(veri.get("ts")) and youtube_gunu(dt.datetime.fromisoformat(veri["ts"])) == youtube_gunu(simdi)
+
+
+def alt_konu(baslik, konu):
+    return next((ad for ad, _, k in ALT_KONULAR if k.search(baslik)), YEDEK_ALT.get(konu, "Milyoner alışkanlıkları"))
+
+
+def alanlari_olc(na, yt, veri, simdi):
+    """Alt konuların boş/dolu durumu: ABD'de son 30 günün en çok izlenen finans videolarında izlenmenin ne kadarı küçük
+    (en çok 100K abone) kanallara gidiyor? Önce listedeki videoların konuları, sonra en eski ölçülenler."""
+    gecerli = {ad: f for ad, f in veri.get("alanlar", {}).items()
+               if (simdi - dt.datetime.fromisoformat(f["ts"])).days < OLCUM_GECERLI}
+    veri["alanlar"] = gecerli
+    hak = OLCUM_GUNLUK - sum(youtube_gunu(dt.datetime.fromisoformat(f["ts"])) == youtube_gunu(simdi) for f in gecerli.values())
+    sayi = {}
+    for v in veri.get("videolar", []):
+        ad = alt_konu(v["baslik"], v["konu"])
+        sayi[ad] = sayi.get(ad, 0) + 1
+    sira = sorted((x for x in ALT_KONULAR if x[0] not in gecerli), key=lambda x: -sayi.get(x[0], 0))[:max(hak, 0)]
+    if not sira:
+        return
+    a = argparse.Namespace(bolge="US", dil="en", max_kanal_yasi=10 ** 6, max_abone=MAX_ABONE)
+    olcum = na.firsat_olc(yt, a, [q for _, q, _ in sira], uygun=finans_mi)
+    for ad, q, _ in sira:
+        if q in olcum:
+            gecerli[ad] = dict(olcum[q], ts=simdi.isoformat(timespec="seconds"))
+    print(f"Finans alanları: {len(olcum)} yeni ölçüm, toplam {len(gecerli)}/{len(ALT_KONULAR)}.")
 
 
 def _video(na, v, c, konu, simdi):
@@ -270,7 +333,7 @@ def tara(na, yt, eski=None, simdi=None):
         v["tr"] = onceki.get(v["id"], {}).get("tr", "")
     cevir_eksik(na, tekil)
     print(f"Finans: {arama} arama, {len(kaynak)} video bakıldı → {len(tekil)} patlayan video, {len(kanal_listesi)} kanal.")
-    return dict(surum=1, ts=ts, yarim=yarim, videolar=tekil, kanallar=kanal_listesi)
+    return dict(surum=1, ts=ts, yarim=yarim, videolar=tekil, kanallar=kanal_listesi, alanlar=eski.get("alanlar", {}))
 
 
 # ---------- sayfa ----------
@@ -298,9 +361,33 @@ def bolum_html(na, veri, simdi=None):
     konu_html = "".join(
         f'<li><b>{e(k)}</b> · {len(l)} patlayan video · toplam {kisa(sum(v["izlenme"] for v in l))} izlenme</li>' for k, l in sirali)
 
+    alanlar = veri.get("alanlar", {})
+
+    def alan_serit(ad):
+        """Video ve kanal kartının altındaki yuvarlak işaret: bu alanda yürünür mü?"""
+        f = alanlar.get(ad)
+        if not f:
+            return f'<div class="alan"><b>{e(ad)}</b><span class="fr">⏳ Ölçüm sırada</span></div>'
+        cls, etiket, not_ = ALAN[f["seviye"]]
+        return f'<div class="alan"><b>{e(ad)}</b><span class="fr {cls}">{etiket}</span><span class="kucuk">{not_}</span></div>'
+
+    def alan_seviye(ad):
+        return alanlar.get(ad, {}).get("seviye", "")
+
+    oncelik = {"bos": 0, "orta": 1, "doymus": 2, "dusuk": 3}
+    alan_satir = "".join(
+        f'<li><span class="fr {ALAN[f["seviye"]][0]}">{ALAN[f["seviye"]][1]}</span> <b>{e(ad)}</b>'
+        f'<span class="kucuk">İzlenmenin %{round(f["pay"] * 100)}\'i küçük kanallara gidiyor · {f["buyuk"]} büyük kanal · '
+        f'toplam {kisa(f["toplam"])} izlenme</span></li>'
+        for ad, f in sorted(alanlar.items(), key=lambda x: (oncelik[x[1]["seviye"]], -x[1]["pay"])))
+    alan_html = ('<h2>🗺️ Boş ve dolu alanlar</h2><p class="alt-baslik">🟢 Boş: küçük kanallar da çok izleniyor, girilebilir. '
+                 '🟡 Orta: rakip var ama yer var. 🔴 Dolu: izlenmeyi büyük kanallar alıyor. ⚪ Talep az: pek izlenmiyor.</p>'
+                 f'<div class="kart bolum"><ul class="satirlar">{alan_satir}</ul><p class="kucuk">{len(alanlar)}/{len(ALT_KONULAR)} alan '
+                 f'ölçüldü. Her gün en çok {OLCUM_GUNLUK} alan ölçülür, her ölçüm {OLCUM_GECERLI} gün geçerli.</p></div>') if alanlar else ""
+
     dugme = '<button class="filtre{}" type="button" data-ff="{}">{}</button>'
     filtreler = ('<div class="filtreler" id="finans-filtre">' + dugme.format(" secili", "hepsi", "Hepsi")
-                 + dugme.format("", "yeni", "🆕 Bugün bulunan") + dugme.format("", "kisa", "📱 Shorts")
+                 + dugme.format("", "bos", "🟢 Boş alanlar") + dugme.format("", "yeni", "🆕 Bugün bulunan") + dugme.format("", "kisa", "📱 Shorts")
                  + dugme.format("", "uzun", "🎬 Uzun video")
                  + "".join(dugme.format("", e(k), e(k)) for k, _ in sirali) + "</div>")
 
@@ -326,8 +413,9 @@ def bolum_html(na, veri, simdi=None):
         yeni = v["ilk"] == veri["ts"]
         normal_metni = f' · kanalın normali {kisa(normal)}' if normal else ""
         cumle = f'{kisa(v["abone"])} aboneyle {kisa(v["izlenme"])} izlenme'
+        alan = alt_konu(v["baslik"], v["konu"])
         return (
-            f'<article class="kart eg-kart finans-video" data-konu="{e(v["konu"])}" data-kisa="{int(kisa_mi)}" data-yeni="{int(yeni)}">'
+            f'<article class="kart eg-kart finans-video" data-konu="{e(v["konu"])}" data-alan="{alan_seviye(alan)}" data-kisa="{int(kisa_mi)}" data-yeni="{int(yeni)}">'
             f'<button class="yildiz" type="button" aria-label="Beğendiklerime ekle" data-id="{e(v["kanal_id"])}" '
             f'data-ad="{e(v["kanal"])}" data-konu="Finans: {e(v["konu"])}" data-ozet="{e(cumle)}" data-ulke="{na.bayrak(v["ulke"])}">☆</button>'
             f'<a class="video" href="{na.video_link(v["id"])}" target="_blank" rel="noopener" style="margin-top:0;border-top:0">'
@@ -339,7 +427,7 @@ def bolum_html(na, veri, simdi=None):
             f'<div class="rzs" style="margin-top:10px"><span class="rz">{e(v["konu"])}</span>'
             + {"arti": '<span class="rz yeni">🟢 Artısı</span>', "eksi": '<span class="rz hiz">🔴 Eksisi</span>'}.get(v["etki"], "") +
             f'<span class="rz">{"📱 Shorts" if kisa_mi else "🎬 Uzun video"}</span>'
-            + ('<span class="rz yeni">🆕 Bugün bulundu</span>' if yeni else "") + "</div>"
+            + ('<span class="rz yeni">🆕 Bugün bulundu</span>' if yeni else "") + "</div>" + alan_serit(alan) +
             f'<div class="eylem"><a class="gir" href="{na.video_link(v["id"])}" target="_blank" rel="noopener">Videoyu aç ›</a>'
             f'<button class="paylas" type="button" aria-label="Paylaş" data-url="{na.video_link(v["id"])}" '
             f'data-baslik="{e(v["kanal"])}: {e(cumle)}">↗</button></div></article>')
@@ -348,11 +436,12 @@ def bolum_html(na, veri, simdi=None):
 
     def kanal_kart(k):
         en = basliklar.get(k["en_iyi"])
+        alan = alt_konu(en["baslik"] if en else "", k["konu"])
         av = (f'<img class="av" src="{e(k["kapak"])}" alt="" loading="lazy">' if k["kapak"]
               else f'<span class="av bos">{e(k["ad"][:1].upper())}</span>')
         cumle = f'{kisa(k["abone"])} abone, videoları genelde {kisa(k["normal"])} izleniyor'
         return (
-            f'<article class="kart finans-kanal" data-konu="{e(k["konu"])}" data-kisa="{int(k["shorts"])}" data-yeni="0">'
+            f'<article class="kart finans-kanal" data-konu="{e(k["konu"])}" data-alan="{alan_seviye(alan)}" data-kisa="{int(k["shorts"])}" data-yeni="0">'
             f'<button class="yildiz" type="button" aria-label="Beğendiklerime ekle" data-id="{e(k["id"])}" data-ad="{e(k["ad"])}" '
             f'data-konu="Finans: {e(k["konu"])}" data-ozet="{e(cumle)}" data-ulke="{na.bayrak(k["ulke"])}">☆</button>'
             f'<a class="kanal" href="{na.kanal_link(k["id"])}" target="_blank" rel="noopener">{av}<span class="ic">'
@@ -363,11 +452,11 @@ def bolum_html(na, veri, simdi=None):
             + (f'<a class="video" href="{na.video_link(en["id"])}" target="_blank" rel="noopener"><img src="{e(en["kapak"])}" alt="" '
                f'loading="lazy"><span>' + na.baslik_html(en["baslik"], en.get("tr"))
                + f'<span class="kucuk">▶ Patlayan videosu: {kisa(en["izlenme"])} izlenme</span></span></a>' if en else "")
-            + f'<div class="eylem"><a class="gir" href="{na.kanal_link(k["id"])}" target="_blank" rel="noopener">Kanala gir ›</a>'
+            + alan_serit(alan) + f'<div class="eylem"><a class="gir" href="{na.kanal_link(k["id"])}" target="_blank" rel="noopener">Kanala gir ›</a>'
               f'{na.incele_dugmesi(k["id"])}</div></article>')
 
     return (bas + ('<p class="uyari">⚠️ Kota finans taraması sırasında bitti, liste eksik olabilir.</p>' if veri.get("yarim") else "")
-            + f'<div class="kart bolum"><h3>📊 Şu an hangi konu tutuyor?</h3><ul class="satirlar">{konu_html}</ul></div>' + yz_html
+            + f'<div class="kart bolum"><h3>📊 Şu an hangi konu tutuyor?</h3><ul class="satirlar">{konu_html}</ul></div>' + alan_html + yz_html
             + '<h2>🔎 Hepsine bak</h2><p class="alt-baslik">Konuya ya da türe göre süz.</p>' + filtreler
             + '<p class="bos-not" id="finans-bos" hidden>Bu filtreye uyan sonuç yok.</p>'
             + '<h2>🚀 Az aboneyle patlayan videolar</h2>' + "".join(video_kart(v) for v in videolar)
