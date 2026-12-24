@@ -2607,6 +2607,7 @@ def calistir_tarama(a, yt, durum_yol):
         if not a.konular:
             a.karne = karne_hesapla(db, yt)
             a.hafta = hafta_ozeti(db)
+            a.ceviri_tr.update(turkceye([x["terim"] for x in a.hafta] + [x["terim"] for x in (a.karne or {}).get("konular", [])]))
             evergreen_guncelle(yt, db, eg.get("liste", []))
         eski_sil(db)
     finally:
