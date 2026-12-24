@@ -331,8 +331,7 @@ def bolum_html(na, veri, simdi=None):
             f'<button class="yildiz" type="button" aria-label="Beğendiklerime ekle" data-id="{e(v["kanal_id"])}" '
             f'data-ad="{e(v["kanal"])}" data-konu="Finans: {e(v["konu"])}" data-ozet="{e(cumle)}" data-ulke="{na.bayrak(v["ulke"])}">☆</button>'
             f'<a class="video" href="{na.video_link(v["id"])}" target="_blank" rel="noopener" style="margin-top:0;border-top:0">'
-            f'<img src="{e(v["kapak"])}" alt="" loading="lazy"><span><span class="vb">{e(v["baslik"])}</span>'
-            + (f'<span class="kucuk ceviri">{e(v["tr"])}</span>' if v.get("tr") else "")
+            f'<img src="{e(v["kapak"])}" alt="" loading="lazy"><span>' + na.baslik_html(v["baslik"], v.get("tr"))
             + f'<span class="kucuk"><b class="kat">Abonesinin {kisa(v["kat"])} katı izlendi</b></span></span></a>'
             f'<p class="one-neden"><b>{cumle}</b>{normal_metni}</p>'
             f'<p class="one-neden kucuk">{na.bayrak(v["ulke"])} {e(v["kanal"])} · {_gun_once(na, v["yayin_ts"], simdi)} · '
@@ -362,8 +361,8 @@ def bolum_html(na, veri, simdi=None):
             f'<span class="kucuk">{na.sure_metni(k["yas_gun"])} {k["video_sayisi"]} video · son 30 günde {k["son30"]}{"+" if k["son30"] >= 30 else ""} video · '
             f'%{k["finans_payi"] * 100:.0f} finans</span></span></a>'
             + (f'<a class="video" href="{na.video_link(en["id"])}" target="_blank" rel="noopener"><img src="{e(en["kapak"])}" alt="" '
-               f'loading="lazy"><span><span class="vb">{e(en["baslik"])}</span>'
-               f'<span class="kucuk">▶ Patlayan videosu: {kisa(en["izlenme"])} izlenme</span></span></a>' if en else "")
+               f'loading="lazy"><span>' + na.baslik_html(en["baslik"], en.get("tr"))
+               + f'<span class="kucuk">▶ Patlayan videosu: {kisa(en["izlenme"])} izlenme</span></span></a>' if en else "")
             + f'<div class="eylem"><a class="gir" href="{na.kanal_link(k["id"])}" target="_blank" rel="noopener">Kanala gir ›</a>'
               f'{na.incele_dugmesi(k["id"])}</div></article>')
 

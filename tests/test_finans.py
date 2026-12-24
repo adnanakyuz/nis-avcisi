@@ -139,6 +139,39 @@ class Tarama(unittest.TestCase):
         self.assertFalse(F.bugun_tarandi({}, SIMDI))
 
 
+class Ceviri(unittest.TestCase):
+    def setUp(self):
+        NA.CEVIRI_HAFIZA.clear()
+        self.addCleanup(NA.CEVIRI_HAFIZA.clear)
+
+    def test_hafiza_ve_yedek(self):
+        with mock.patch.object(NA, "cevir", side_effect=lambda m, h: "Bir" if m == "One" else ""), \
+                mock.patch.object(NA, "CEVIRI_YEDEK", True), \
+                mock.patch.object(NA, "yedek_cevir", return_value={"Two": "İki"}) as y:
+            self.assertEqual(NA.turkceye(["One", "Two", "Three"]), {"One": "Bir", "Two": "İki"})
+            y.assert_called_once_with(["Two", "Three"])
+        with mock.patch.object(NA, "cevir") as c:
+            self.assertEqual(NA.turkceye(["One", "Two"]), {"One": "Bir", "Two": "İki"})
+            c.assert_not_called()
+
+    def test_yedek_ust_uste_hatada_durur(self):
+        with mock.patch.object(NA.urllib.request, "urlopen", side_effect=OSError) as u, mock.patch.object(NA, "YEDEK_SINIR", 4500):
+            self.assertEqual(NA.yedek_cevir([f"metin {i}" for i in range(10)]), {})
+            self.assertEqual(u.call_count, 3)
+
+    def test_30_gunden_eski_ceviri_silinir(self):
+        gun = lambda n: (dt.datetime.now(dt.timezone.utc) - dt.timedelta(days=n)).date().isoformat()
+        with tempfile.TemporaryDirectory() as d:
+            NA.json_yaz(os.path.join(d, "ceviri.json"), {"yeni": ["y", gun(29)], "eski": ["e", gun(30)]})
+            NA.ceviri_hafiza_yukle(d)
+        self.assertEqual(list(NA.CEVIRI_HAFIZA), ["yeni"])
+
+    def test_turkce_ustte_orijinal_altta(self):
+        h = NA.baslik_html("The <b>", "Türkçe")
+        self.assertLess(h.index("Türkçe"), h.index("The &lt;b&gt;"))
+        self.assertNotIn("ceviri", NA.baslik_html("The", ""))
+
+
 class Sayfa(unittest.TestCase):
     def test_bos(self):
         self.assertIn("İlk finans taraması", F.bolum_html(NA, {}, SIMDI))

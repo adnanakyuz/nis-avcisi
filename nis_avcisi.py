@@ -166,12 +166,59 @@ def ingilizce(metin):
     return cevir(metin, "en", "tr").lower()
 
 
+CEVIRI_HAFIZA = {}    # metin → [Türkçesi, çevrildiği gün]; site/ceviri.json'dan yüklenir, 30 günde silinir
+CEVIRI_YEDEK = False  # yedek servis sadece gerçek taramada açılır (calistir)
+YEDEK_API = "https://api.mymemory.translated.net/get"
+YEDEK_SINIR = 4500    # yedek servisin ücretsiz hakkı günde 5.000 karakter
+
+
+def yedek_cevir(metinler):
+    """Ana çeviri servisi yanıt vermediğinde ikinci ücretsiz servis (anahtar istemez, sadece herkese açık başlıklar gider)."""
+    global YEDEK_SINIR
+    sonuc, hata = {}, 0
+    for m in metinler:
+        if hata >= 3 or len(m) > min(YEDEK_SINIR, 480):
+            continue
+        YEDEK_SINIR -= len(m)
+        try:
+            with urllib.request.urlopen(YEDEK_API + "?" + urllib.parse.urlencode(dict(q=m, langpair="Autodetect|tr")),
+                                        timeout=10) as r:
+                d = json.load(r)
+            if str(d.get("responseStatus")) != "200" or d.get("quotaFinished"):
+                raise ValueError("yanıt yok")
+            sonuc[m], hata = html.unescape(d["responseData"]["translatedText"]).strip(), 0
+        except Exception:
+            hata += 1
+    return sonuc
+
+
 def turkceye(metinler):
-    """Yabancı metinleri toplu ve paralel olarak Türkçeye çevir. Zaten Türkçe olanlar boş döner."""
+    """Yabancı metinleri toplu ve paralel olarak Türkçeye çevir. Zaten Türkçe olanlar boş döner.
+    Daha önce çevrilenler hafızadan gelir; ana servis yanıt vermezse yedek servis denenir."""
     metinler = list(dict.fromkeys(m for m in metinler if m))
+    yeni = [m for m in metinler if m not in CEVIRI_HAFIZA]
     with concurrent.futures.ThreadPoolExecutor(8) as havuz:
-        sonuc = dict(zip(metinler, havuz.map(lambda m: cevir(m, "tr"), metinler)))
-    return {m: t for m, t in sonuc.items() if t and t.lower() != m.lower()}
+        bulunan = {m: t for m, t in zip(yeni, havuz.map(lambda m: cevir(m, "tr"), yeni)) if t}
+    if CEVIRI_YEDEK and len(bulunan) < len(yeni):
+        bulunan.update({m: t for m, t in yedek_cevir([m for m in yeni if m not in bulunan]).items() if t})
+    gun = dt.datetime.now(dt.timezone.utc).date().isoformat()
+    CEVIRI_HAFIZA.update({m: [t, gun] for m, t in bulunan.items()})
+    sonuc = {m: CEVIRI_HAFIZA[m][0] for m in metinler if m in CEVIRI_HAFIZA}
+    return {m: t for m, t in sonuc.items() if t.lower() != m.lower()}
+
+
+def ceviri_hafiza_yukle(site):
+    sinir = (dt.datetime.now(dt.timezone.utc) - dt.timedelta(days=30)).date().isoformat()
+    CEVIRI_HAFIZA.clear()
+    CEVIRI_HAFIZA.update({m: x for m, x in json_oku(os.path.join(site, "ceviri.json"), {}).items() if x[1] > sinir})
+
+
+def baslik_html(baslik, turkcesi):
+    """Türkçesi büyük, orijinali altında küçük; çeviri yoksa sadece orijinal."""
+    e = html.escape
+    if not turkcesi:
+        return f'<span class="vb">{e(baslik)}</span>'
+    return f'<span class="vb">{e(turkcesi)}</span><span class="kucuk ceviri">{e(baslik)}</span>'
 
 
 # Reklam gelirinin izleyici ülkesine göre kabaca seviyesi (1.000 izlenme başına kazanç).
@@ -1816,7 +1863,7 @@ def rapor(sonuc, nisler, a, yol, harcanan, kok=""):
 
     def cevirili(metin):
         t = tr.get(metin)
-        return f'{e(metin)} <span class="ceviri">({e(t)})</span>' if t else e(metin)
+        return f'{e(t)} <span class="ceviri">({e(metin)})</span>' if t else e(metin)
 
     def fikir_html(terim):
         return fikir_kutusu(getattr(a, "fikirler", {}).get(terim, []), tr)
@@ -1847,8 +1894,7 @@ def rapor(sonuc, nisler, a, yol, harcanan, kok=""):
                 f'<button class="yildiz" type="button" aria-label="Beğendiklerime ekle" data-id="{e(x["kanal_id"])}" '
                 f'data-ad="{e(x["kanal"])}" data-konu="{e(konusu)}" data-ozet="{e(ozet)}" data-ulke="{bayrak(x["ulke"])}">☆</button>'
                 f'<a class="video" href="{video_link(x["id"])}" target="_blank" rel="noopener" style="margin-top:0;border-top:0">'
-                f'<img src="{e(x["kapak"])}" alt="" loading="lazy"><span><span class="vb">{e(x["baslik"])}</span>'
-                + (f'<span class="kucuk ceviri">{e(tr[x["baslik"]])}</span>' if tr.get(x["baslik"]) else "")
+                f'<img src="{e(x["kapak"])}" alt="" loading="lazy"><span>' + baslik_html(x["baslik"], tr.get(x["baslik"]))
                 + f'<span class="kucuk">🌲 <b>{ay} ay önce</b> yüklendi · {kisa(x["izlenme"])} izlenme · '
                   f'ortalama günde {kisa(x["gunluk_ort"])}</span>{canli}</span></a>'
                 f'<p class="one-neden">{bayrak(x["ulke"])} <b>{e(x["kanal"])}</b> · {abone} · '
@@ -1917,7 +1963,6 @@ def rapor(sonuc, nisler, a, yol, harcanan, kok=""):
         oneri = (f'<details class="oneri"><summary>💡 Ne yapmalıyım? <span class="kucuk">({len(maddeler)} öneri)</span></summary><ul>'
                  + "".join(f"<li>{m}</li>" for m in maddeler) + "</ul></details>" if maddeler else "")
         kz = f'<span class="rz kz {kazanc}">{KAZANC_ETIKET[kazanc]}</span>' if kazanc else ""
-        baslik_tr = tr.get(v["baslik"])
         ozet = f'{sure_metni(k["kanal_yasi"])} {k["video_sayisi"]} videoyla {kisa(k["kanal_izlenme"])} izlenme'
         yildiz = (f'<button class="yildiz" type="button" aria-label="Beğendiklerime ekle" data-id="{e(k["kanal_id"])}" '
                   f'data-ad="{e(k["kanal"])}" data-konu="{e(konusu)}" data-ozet="{e(ozet)}" data-ulke="{bayrak(k["ulke"])}">☆</button>')
@@ -1939,8 +1984,7 @@ def rapor(sonuc, nisler, a, yol, harcanan, kok=""):
                 f'<div class="rzs">{kz}{rozetler(k)}</div>'
                 f'{oneri}'
                 f'<a class="video" href="{video_link(v["id"])}" target="_blank" rel="noopener">'
-                f'<img src="{e(v["kapak"])}" alt="" loading="lazy"><span><span class="vb">{e(v["baslik"])}</span>'
-                + (f'<span class="kucuk ceviri">{e(baslik_tr)}</span>' if baslik_tr else "")
+                f'<img src="{e(v["kapak"])}" alt="" loading="lazy"><span>' + baslik_html(v["baslik"], tr.get(v["baslik"]))
                 + f'<span class="kucuk">▶ En çok izlenen: {kisa(v["izlenme"])} · {v["yayin"]}</span></span></a>'
                 f'<div class="eylem"><a class="gir" href="{kanal_link(k["kanal_id"])}" target="_blank" rel="noopener">Kanala gir ›</a>'
                 f'{incele_dugmesi(k["kanal_id"])}{paylas}</div>'
@@ -1971,7 +2015,7 @@ def rapor(sonuc, nisler, a, yol, harcanan, kok=""):
                   f'{firsat_metni(f)}</dd>') if f else ""
         return (f'<article class="kart nis"><div class="nis-ust"><span class="nis-ad">{cevirili(n["terim"])}</span>{durum}</div>'
                 f'<dl class="bilgi">{firsat}'
-                f'<dt>Nereden çıktı</dt><dd><a href="{video_link(ilk["id"])}" target="_blank" rel="noopener">“{e(ilk["baslik"][:70])}”</a>'
+                f'<dt>Nereden çıktı</dt><dd><a href="{video_link(ilk["id"])}" target="_blank" rel="noopener">“{e((tr.get(ilk["baslik"]) or ilk["baslik"])[:90])}”</a>'
                 f' · {e(ilk["kanal"])} · {gun_once(ilk["yayin_ts"])}</dd>'
                 f'<dt>Kaç kanal yapıyor</dt><dd><b>{n["kanal_sayisi"]} küçük kanal</b> · {n["video_sayisi"]} video · toplam {kisa(n["toplam"])} izlenme</dd>'
                 f'<dt>En hızlısı</dt><dd>{e(hizli["kanal"])} · saatte {kisa(hizli["saatlik"])} izlenme</dd>'
@@ -2041,8 +2085,7 @@ def rapor(sonuc, nisler, a, yol, harcanan, kok=""):
         sd = sira_disi(sonuc)
         sd_html = "".join(
             f'<a class="video sd" href="{video_link(v["id"])}" target="_blank" rel="noopener">'
-            f'<img src="{e(v["kapak"])}" alt="" loading="lazy"><span><span class="vb">{e(v["baslik"])}</span>'
-            + (f'<span class="kucuk ceviri">{e(tr[v["baslik"]])}</span>' if tr.get(v["baslik"]) else "")
+            f'<img src="{e(v["kapak"])}" alt="" loading="lazy"><span>' + baslik_html(v["baslik"], tr.get(v["baslik"]))
             + f'<span class="kucuk"><b class="kat">{v["oran"]:.0f}× normal</b> · {kisa(v["izlenme"])} izlenme · '
               f'kanalın normali {kisa(v["normal"])} · {bayrak(v["ulke"])} {e(v["kanal"])}</span></span></a>'
             for v in sd)
@@ -2227,7 +2270,7 @@ def kanal_rapor(x, pazar, tr, yol, harcanan, kok="../"):
 
     def cevirili(metin):
         t = tr.get(metin)
-        return f'{e(metin)} <span class="ceviri">({e(t)})</span>' if t else e(metin)
+        return f'{e(t)} <span class="ceviri">({e(metin)})</span>' if t else e(metin)
 
     def dolar(ab):
         """Kesin rakam yerine büyüklük: tahmin kaba olduğu için "$213–$1.7K" yanıltıcı derecede kesin görünüyordu."""
@@ -2322,15 +2365,13 @@ def kanal_rapor(x, pazar, tr, yol, harcanan, kok="../"):
 
     en_iyiler = "".join(
         f'<a class="video" href="{video_link(v["id"])}" target="_blank" rel="noopener">'
-        f'<img src="{e(v["kapak"])}" alt="" loading="lazy"><span><span class="vb">{e(v["baslik"])}</span>'
-        + (f'<span class="kucuk ceviri">{e(tr[v["baslik"]])}</span>' if tr.get(v["baslik"]) else "")
+        f'<img src="{e(v["kapak"])}" alt="" loading="lazy"><span>' + baslik_html(v["baslik"], tr.get(v["baslik"]))
         + f'<span class="kucuk">▶ {kisa(v["izl"])} izlenme · {v["ts"].astimezone(TR_SAAT):%d.%m.%Y}</span></span></a>'
         for v in x["en_iyiler"])
     en_iyi = f'<article class="kart"><div class="bolum" style="padding-bottom:0"><h3>🏆 En çok izlenen videoları</h3></div>{en_iyiler}</article>'
     sd = "".join(
         f'<a class="video" href="{video_link(v["id"])}" target="_blank" rel="noopener">'
-        f'<img src="{e(v["kapak"])}" alt="" loading="lazy"><span><span class="vb">{e(v["baslik"])}</span>'
-        + (f'<span class="kucuk ceviri">{e(tr[v["baslik"]])}</span>' if tr.get(v["baslik"]) else "")
+        f'<img src="{e(v["kapak"])}" alt="" loading="lazy"><span>' + baslik_html(v["baslik"], tr.get(v["baslik"]))
         + f'<span class="kucuk"><b class="kat">{v["oran"]:.0f}× normal</b> · {kisa(v["izl"])} izlenme</span></span></a>'
         for v in x["sira_disi"])
     sira_disi_html = (f'<article class="kart"><div class="bolum" style="padding-bottom:0"><h3>🎯 Sıra dışı videoları</h3>'
@@ -2394,10 +2435,10 @@ def vidiq_ek_guncelle(yt, a, site, adet=3):
             break
     etiketler = list(dict.fromkeys([n["nis"] for n in nisler] + [x for n in nisler for x in n.get("alt", [])]))
     ceviri = {e: t for e, t in ek.get("ceviri", {}).items() if e in etiketler}
-    yeni = [e for e in etiketler if e not in ceviri]
+    yeni = [e for e in etiketler if not ceviri.get(e)]
     if yeni:
         tr = turkceye(yeni)
-        ceviri.update({e: tr.get(e, "") for e in yeni})  # çevrilmeyen de yazılır ki her gün yeniden sorulmasın
+        ceviri.update({e: tr.get(e, "") for e in yeni})  # boş kalan sonraki taramada yeniden denenir
     json_yaz(yol, dict(ts=simdi.isoformat(timespec="seconds"), firsat=firsat, ceviri=ceviri))
     print(f"vidIQ nişleri: {len(firsat)} ölçüm geçerli, {len(ceviri)} etiket çevrildi.")
 
@@ -2469,9 +2510,20 @@ def calistir(a):
         sys.exit("API anahtarı yok. YT_API_KEY ortam değişkenini ayarla.")
     durum_yol = os.path.join(a.site, "durum.json")
     yt = YT(key)
-    if a.kanal:
-        calistir_kanal(a, yt, durum_yol)
-        return
+    global CEVIRI_YEDEK
+    CEVIRI_YEDEK = True
+    ceviri_hafiza_yukle(a.site)
+    try:
+        if a.kanal:
+            calistir_kanal(a, yt, durum_yol)
+        else:
+            calistir_tarama(a, yt, durum_yol)
+    finally:
+        json_yaz(os.path.join(a.site, "ceviri.json"), CEVIRI_HAFIZA)
+        print(f"Çeviri: hafızada {len(CEVIRI_HAFIZA)} metin, yedek servisin kalan hakkı {YEDEK_SINIR} karakter.")
+
+
+def calistir_tarama(a, yt, durum_yol):
     a.ceviriler = {}
     if a.konular and not a.bolge:
         for k in a.konular:
@@ -2520,7 +2572,8 @@ def calistir(a):
             print(f"vidIQ eki atlandı: {h}")
     # Yabancı konu isimleri ve video başlıkları Türkçeye çevrilir (kota harcamaz).
     metinler = [kanal_konusu(k, th) for k in kanallar] + [k["en_iyi"]["baslik"] for k in kanallar]
-    metinler += [n["terim"] for n in nisler]
+    metinler += [n["terim"] for n in nisler] + [n["ilk"]["baslik"] for n in nisler if n.get("ilk")]
+    metinler += [v["baslik"] for v in sira_disi(sonuc)]
     metinler += [t for ana, altlar in getattr(a, "harita", {}).values() for t, _ in altlar]
     a.ceviri_tr = turkceye(metinler)
     # Video fikirleri: en güçlü trend konuları (genel) ya da boş/orta alt konular (konulu) için gerçek aramalar.
