@@ -1,84 +1,6 @@
 {
- "ts": "2026-12-24T15:42:31+00:00",
+ "ts": "2026-12-25T15:43:52+00:00",
  "firsat": {
-  "DIY Crafts": {
-   "seviye": "doymus",
-   "pay": 0.058698194292104065,
-   "toplam": 252331510,
-   "video": 25,
-   "buyuk": 2,
-   "yeniler": [
-    {
-     "kanal_id": "UCL4ABce3EuYh03qYc5JETnQ",
-     "kanal": "Pals Toons",
-     "izl": 6840622
-    },
-    {
-     "kanal_id": "UCkmJIqdx75-XO4b3h4cM68Q",
-     "kanal": "Kobi Land",
-     "izl": 6529616
-    },
-    {
-     "kanal_id": "UCzFrrLNK4wGveSZp0_vXkAQ",
-     "kanal": "Her Million Crafts Studio",
-     "izl": 1441166
-    }
-   ],
-   "sorgu": "Paper Crafts",
-   "tarih": "2026-12-18T15:00:29+00:00"
-  },
-  "Kids' Educational Content": {
-   "seviye": "doymus",
-   "pay": 0.10265525553573611,
-   "toplam": 363601238,
-   "video": 25,
-   "buyuk": 10,
-   "yeniler": [
-    {
-     "kanal_id": "UCyXBGvg31_jxrQFfceurZGw",
-     "kanal": "ToomiToons",
-     "izl": 29802817
-    },
-    {
-     "kanal_id": "UCxwneFP8mA_Gng2lvw4Bdiw",
-     "kanal": "Chiku Chums Rhymes",
-     "izl": 7522761
-    }
-   ],
-   "sorgu": "Nursery Rhymes & Kids' Songs",
-   "tarih": "2026-12-18T15:00:29+00:00"
-  },
-  "Home Decor & Indoor Plant Styling": {
-   "seviye": "orta",
-   "pay": 0.2717539981206814,
-   "toplam": 105720233,
-   "video": 25,
-   "buyuk": 2,
-   "yeniler": [
-    {
-     "kanal_id": "UCUQahWAmjk1I81mGbvPeZVA",
-     "kanal": "Sameer Khan",
-     "izl": 9269009
-    },
-    {
-     "kanal_id": "UCGdNH2nhDWFM07gttM6Sg7w",
-     "kanal": "Archimart",
-     "izl": 5701699
-    },
-    {
-     "kanal_id": "UCONXSKrc28lkYzu71xpv3Ug",
-     "kanal": "고부극장",
-     "izl": 4791792
-    },
-    {
-     "kanal_id": "UCkyd55Eib-57qJMDM16o5qQ",
-     "kanal": "Morandi Epoxy and Coating Manufacturer Director",
-     "izl": 2957331
-    }
-   ],
-   "sorgu": "Interior Design",
-   "tarih": "2026-12-18T15:00:29+00:00"
-  },
   "Funny Kids Content": {
    "seviye": "bos",
    "pay": 0.675158806128693,
@@ -724,6 +646,89 @@
    ],
    "sorgu": "ASMR",
    "tarih": "2026-12-24T15:42:31+00:00"
+  },
+  "DIY Crafts": {
+   "seviye": "doymus",
+   "pay": 0.175745521017419,
+   "toplam": 228123515,
+   "video": 25,
+   "buyuk": 2,
+   "yeniler": [
+    {
+     "kanal_id": "UCL4ABce3EuYh03qYc5JETnQ",
+     "kanal": "Pals Toons",
+     "izl": 9271469
+    },
+    {
+     "kanal_id": "UCkmJIqdx75-XO4b3h4cM68Q",
+     "kanal": "Kobi Land",
+     "izl": 8554529
+    },
+    {
+     "kanal_id": "UCfdXmgNz4_B3w1deZMuksBg",
+     "kanal": "Puzzio Creation",
+     "izl": 7967981
+    },
+    {
+     "kanal_id": "UCOncrxWIRZX15UVjRH2z3YA",
+     "kanal": "SJ art and crafts",
+     "izl": 7847259
+    }
+   ],
+   "sorgu": "Paper Crafts",
+   "tarih": "2026-12-25T15:43:52+00:00"
+  },
+  "Kids' Educational Content": {
+   "seviye": "doymus",
+   "pay": 0.028946582483782395,
+   "toplam": 363879985,
+   "video": 25,
+   "buyuk": 12,
+   "yeniler": [
+    {
+     "kanal_id": "UC6sXFaqlqJz_kLPBh0qt5Gg",
+     "kanal": "MaaseeTv 🌈🌜",
+     "izl": 6982721
+    },
+    {
+     "kanal_id": "UC1P--ErS5nt74vj_E8iHfFA",
+     "kanal": "Gogo Gaga - Learning Time",
+     "izl": 3550361
+    }
+   ],
+   "sorgu": "Nursery Rhymes & Kids' Songs",
+   "tarih": "2026-12-25T15:43:52+00:00"
+  },
+  "Home Decor & Indoor Plant Styling": {
+   "seviye": "orta",
+   "pay": 0.4504955919965476,
+   "toplam": 89374930,
+   "video": 25,
+   "buyuk": 4,
+   "yeniler": [
+    {
+     "kanal_id": "UCGdNH2nhDWFM07gttM6Sg7w",
+     "kanal": "Archimart",
+     "izl": 7011958
+    },
+    {
+     "kanal_id": "UCl0_Ei1Jq6rX-Qv1RcHj6Ag",
+     "kanal": "Har Rang Ki Duniya ",
+     "izl": 6372752
+    },
+    {
+     "kanal_id": "UCONXSKrc28lkYzu71xpv3Ug",
+     "kanal": "고부극장",
+     "izl": 4806185
+    },
+    {
+     "kanal_id": "UCkyd55Eib-57qJMDM16o5qQ",
+     "kanal": "Morandi Epoxy and Coating Manufacturer Director",
+     "izl": 4693980
+    }
+   ],
+   "sorgu": "Interior Design",
+   "tarih": "2026-12-25T15:43:52+00:00"
   }
  },
  "ceviri": {
