@@ -1,99 +1,6 @@
 {
- "ts": "2026-12-25T15:43:52+00:00",
+ "ts": "2026-12-26T14:54:47+00:00",
  "firsat": {
-  "Funny Kids Content": {
-   "seviye": "bos",
-   "pay": 0.675158806128693,
-   "toplam": 280391729,
-   "video": 25,
-   "buyuk": 2,
-   "yeniler": [
-    {
-     "kanal_id": "UCsoMDcqxzNlJvCHwfs_NVaw",
-     "kanal": "AI Curious ListsAI",
-     "izl": 53374642
-    },
-    {
-     "kanal_id": "UChSvW0ZPtjHzvH3CB36RQ6Q",
-     "kanal": "xuezhenzhu",
-     "izl": 30278786
-    },
-    {
-     "kanal_id": "UCa9B0WoiRy1Dru9xiAhcywQ",
-     "kanal": "𝗧𝗶𝗻𝘆 𝗙𝗮𝗺𝗶𝗹𝘆 𝗙𝘂𝗻",
-     "izl": 20880892
-    },
-    {
-     "kanal_id": "UC3Vz1cFnFQHGjkarDbRKHMw",
-     "kanal": "EVERLY MOMENTS USA",
-     "izl": 14514229
-    }
-   ],
-   "sorgu": "Parenting Humor",
-   "tarih": "2026-12-19T14:10:41+00:00"
-  },
-  "Plant Grafting": {
-   "seviye": "bos",
-   "pay": 0.6035932525719059,
-   "toplam": 34170768,
-   "video": 25,
-   "buyuk": 0,
-   "yeniler": [
-    {
-     "kanal_id": "UCzmswVZ_p9RtONiM8x0ce0w",
-     "kanal": "Siti Muyasaroh",
-     "izl": 11291970
-    },
-    {
-     "kanal_id": "UCXBsxl7MntSVWFCyaY3E62A",
-     "kanal": "Chhaya Vibes ",
-     "izl": 3217066
-    },
-    {
-     "kanal_id": "UCNfnb_wzTScBQVpS3PtXuNA",
-     "kanal": "TunasMuda🌳",
-     "izl": 2051544
-    },
-    {
-     "kanal_id": "UC-WYHtS14or44Vj1T8EQIMQ",
-     "kanal": "Aura Adnans",
-     "izl": 921377
-    }
-   ],
-   "sorgu": "Plant Propagation",
-   "tarih": "2026-12-19T14:10:41+00:00"
-  },
-  "Historical City Development Documentaries": {
-   "seviye": "bos",
-   "pay": 0.5204841738932277,
-   "toplam": 6880751,
-   "video": 25,
-   "buyuk": 2,
-   "yeniler": [
-    {
-     "kanal_id": "UCzElUZEK3zZjN2GQdxUqmMQ",
-     "kanal": "WhoMan-History",
-     "izl": 1163358
-    },
-    {
-     "kanal_id": "UCDdZIJ4NeHAHV7KBecsx-Og",
-     "kanal": "urban globe",
-     "izl": 276585
-    },
-    {
-     "kanal_id": "UC0_RvJaYbmilgYuax8Zbtxg",
-     "kanal": "Colorado Revealed",
-     "izl": 184297
-    },
-    {
-     "kanal_id": "UCRCY_kJZdZUAI4S9IGRAFRQ",
-     "kanal": "Rural Travel TV",
-     "izl": 77713
-    }
-   ],
-   "sorgu": "Urban History",
-   "tarih": "2026-12-19T14:10:41+00:00"
-  },
   "Educational Animation": {
    "seviye": "orta",
    "pay": 0.46404977395378977,
@@ -729,6 +636,99 @@
    ],
    "sorgu": "Interior Design",
    "tarih": "2026-12-25T15:43:52+00:00"
+  },
+  "Funny Kids Content": {
+   "seviye": "bos",
+   "pay": 0.7628496177677777,
+   "toplam": 279229337,
+   "video": 25,
+   "buyuk": 0,
+   "yeniler": [
+    {
+     "kanal_id": "UCoLENgpy7QpYVRDrcEsXJpA",
+     "kanal": "Paleaae Faster",
+     "izl": 140388752
+    },
+    {
+     "kanal_id": "UC3Vz1cFnFQHGjkarDbRKHMw",
+     "kanal": "EVERLY MOMENTS USA",
+     "izl": 14535234
+    },
+    {
+     "kanal_id": "UCmZiyick10xGtuKWwPzK4jA",
+     "kanal": "Rocha Dra.",
+     "izl": 12850046
+    },
+    {
+     "kanal_id": "UCfJXPm-9J-8LfkJqMWCShSA",
+     "kanal": "ads;,l;lm",
+     "izl": 11421843
+    }
+   ],
+   "sorgu": "Parenting Humor",
+   "tarih": "2026-12-26T14:54:47+00:00"
+  },
+  "Plant Grafting": {
+   "seviye": "bos",
+   "pay": 0.5230738799176246,
+   "toplam": 40549964,
+   "video": 25,
+   "buyuk": 3,
+   "yeniler": [
+    {
+     "kanal_id": "UCzmswVZ_p9RtONiM8x0ce0w",
+     "kanal": "Siti Muyasaroh",
+     "izl": 12081488
+    },
+    {
+     "kanal_id": "UCxWF45AvSrbyT-mLR9qziqQ",
+     "kanal": "Ly Siang",
+     "izl": 2012394
+    },
+    {
+     "kanal_id": "UCQ7xLJyqUPIpC7uq_IrBgww",
+     "kanal": "Blooming with Mukesh ",
+     "izl": 1695716
+    },
+    {
+     "kanal_id": "UCD1SmrXog9VJ52WqLaA5e7w",
+     "kanal": " FactoMasick",
+     "izl": 1679857
+    }
+   ],
+   "sorgu": "Plant Propagation",
+   "tarih": "2026-12-26T14:54:47+00:00"
+  },
+  "Historical City Development Documentaries": {
+   "seviye": "bos",
+   "pay": 0.5561386243153988,
+   "toplam": 22143186,
+   "video": 25,
+   "buyuk": 1,
+   "yeniler": [
+    {
+     "kanal_id": "UCzElUZEK3zZjN2GQdxUqmMQ",
+     "kanal": "WhoMan-History",
+     "izl": 3875538
+    },
+    {
+     "kanal_id": "UCbBhm1uJERD5gi_0Dp2tIgw",
+     "kanal": "THROUGH",
+     "izl": 143984
+    },
+    {
+     "kanal_id": "UCDdZIJ4NeHAHV7KBecsx-Og",
+     "kanal": "urban globe",
+     "izl": 130427
+    },
+    {
+     "kanal_id": "UCMQm4yqZmERDCBYCWIgmu1Q",
+     "kanal": "Liore Shaw",
+     "izl": 113296
+    }
+   ],
+   "sorgu": "Urban History",
+   "tarih": "2026-12-26T14:54:47+00:00"
   }
  },
  "ceviri": {
