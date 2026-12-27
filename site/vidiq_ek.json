@@ -1,94 +1,6 @@
 {
- "ts": "2026-12-26T14:54:47+00:00",
+ "ts": "2026-12-27T15:21:01+00:00",
  "firsat": {
-  "Educational Animation": {
-   "seviye": "orta",
-   "pay": 0.46404977395378977,
-   "toplam": 5366823,
-   "video": 25,
-   "buyuk": 5,
-   "yeniler": [
-    {
-     "kanal_id": "UCoqGlk44MjwcmF9P06WbQ7A",
-     "kanal": "Infinity Tales ",
-     "izl": 760928
-    },
-    {
-     "kanal_id": "UCUtgu3y0PqQAuvQNADsNszw",
-     "kanal": "Scholvin360",
-     "izl": 552922
-    },
-    {
-     "kanal_id": "UCTIH131_oD_HOD27c8_z8Gg",
-     "kanal": "Roki Explains",
-     "izl": 305796
-    },
-    {
-     "kanal_id": "UCoyomlMGeT2dQWVveaQ-f5Q",
-     "kanal": "Eeswar Insights",
-     "izl": 206237
-    }
-   ],
-   "sorgu": "Science Explanations",
-   "tarih": "2026-12-20T14:32:49+00:00"
-  },
-  "General Interest Fact Shorts": {
-   "seviye": "orta",
-   "pay": 0.2618803623961263,
-   "toplam": 159326979,
-   "video": 25,
-   "buyuk": 3,
-   "yeniler": [
-    {
-     "kanal_id": "UCUaCSdls1K2IYBx-SLMzWTA",
-     "kanal": "Meanwhilefact",
-     "izl": 13190963
-    },
-    {
-     "kanal_id": "UCTbW_SfiOHpvNyrAa-GYgNQ",
-     "kanal": "Zap Facts",
-     "izl": 5778543
-    },
-    {
-     "kanal_id": "UCNoDZ-MV1WWudJn_72oEhxw",
-     "kanal": "Bhajna Curious",
-     "izl": 4704898
-    },
-    {
-     "kanal_id": "UCb2LqGao3_aEOQ9kuMRqIZg",
-     "kanal": "Dharmendra Sir Shorts",
-     "izl": 4324859
-    }
-   ],
-   "sorgu": "Science Facts",
-   "tarih": "2026-12-20T14:32:49+00:00"
-  },
-  "Educational Facts": {
-   "seviye": "doymus",
-   "pay": 0.12292267858399107,
-   "toplam": 177953143,
-   "video": 25,
-   "buyuk": 8,
-   "yeniler": [
-    {
-     "kanal_id": "UCUaCSdls1K2IYBx-SLMzWTA",
-     "kanal": "Meanwhilefact",
-     "izl": 13190963
-    },
-    {
-     "kanal_id": "UCLGLO67bfhxME-CI29-3jrA",
-     "kanal": "Until It's Made",
-     "izl": 4494883
-    },
-    {
-     "kanal_id": "UCG_F_VQNjuzPwJP2ETmCgVg",
-     "kanal": "OddMath",
-     "izl": 4188631
-    }
-   ],
-   "sorgu": "Science",
-   "tarih": "2026-12-20T14:32:49+00:00"
-  },
   "Industrial Manufacturing": {
    "seviye": "doymus",
    "pay": 0.1933474835108313,
@@ -729,6 +641,94 @@
    ],
    "sorgu": "Urban History",
    "tarih": "2026-12-26T14:54:47+00:00"
+  },
+  "Educational Animation": {
+   "seviye": "orta",
+   "pay": 0.3672180464482239,
+   "toplam": 4504155,
+   "video": 25,
+   "buyuk": 9,
+   "yeniler": [
+    {
+     "kanal_id": "UCoqGlk44MjwcmF9P06WbQ7A",
+     "kanal": "Infinity Tales ",
+     "izl": 1087503
+    },
+    {
+     "kanal_id": "UCTIH131_oD_HOD27c8_z8Gg",
+     "kanal": "Roki Explains",
+     "izl": 370356
+    },
+    {
+     "kanal_id": "UCzVbZO0Vxy7a6RHpG691A_A",
+     "kanal": "Anatomica",
+     "izl": 196148
+    }
+   ],
+   "sorgu": "Science Explanations",
+   "tarih": "2026-12-27T15:21:01+00:00"
+  },
+  "General Interest Fact Shorts": {
+   "seviye": "doymus",
+   "pay": 0.21785078131975075,
+   "toplam": 137397717,
+   "video": 25,
+   "buyuk": 5,
+   "yeniler": [
+    {
+     "kanal_id": "UCUaCSdls1K2IYBx-SLMzWTA",
+     "kanal": "Meanwhilefact",
+     "izl": 16953531
+    },
+    {
+     "kanal_id": "UCb2LqGao3_aEOQ9kuMRqIZg",
+     "kanal": "Dharmendra Sir Shorts",
+     "izl": 4714114
+    },
+    {
+     "kanal_id": "UCbET9N1xO6WOjEA_uPb24yg",
+     "kanal": "FactoMine3D",
+     "izl": 3127019
+    },
+    {
+     "kanal_id": "UCydWOVC_AM9m_apsIC_L6Sg",
+     "kanal": "Fact Halcyon",
+     "izl": 3044563
+    }
+   ],
+   "sorgu": "Science Facts",
+   "tarih": "2026-12-27T15:21:01+00:00"
+  },
+  "Educational Facts": {
+   "seviye": "orta",
+   "pay": 0.2875117913567031,
+   "toplam": 158996759,
+   "video": 25,
+   "buyuk": 9,
+   "yeniler": [
+    {
+     "kanal_id": "UCUaCSdls1K2IYBx-SLMzWTA",
+     "kanal": "Meanwhilefact",
+     "izl": 16953531
+    },
+    {
+     "kanal_id": "UCtFcAxNvDaof3CbwDnLidxQ",
+     "kanal": "Rahul Experiment Lab 0.1",
+     "izl": 6606353
+    },
+    {
+     "kanal_id": "UCJLYS9bBy0dwECXMLEVdFLg",
+     "kanal": "Learn with Dev",
+     "izl": 6167301
+    },
+    {
+     "kanal_id": "UCs3fVekmZhQ9_yPhm7dLONQ",
+     "kanal": "তাহলে কি I TAHOLE Ki?",
+     "izl": 6098319
+    }
+   ],
+   "sorgu": "Science",
+   "tarih": "2026-12-27T15:21:01+00:00"
   }
  },
  "ceviri": {
