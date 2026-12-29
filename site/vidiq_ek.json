@@ -1,99 +1,6 @@
 {
- "ts": "2026-12-28T19:00:52+00:00",
+ "ts": "2026-12-29T16:32:10+00:00",
  "firsat": {
-  "Science Education": {
-   "seviye": "orta",
-   "pay": 0.290467135635304,
-   "toplam": 203085791,
-   "video": 25,
-   "buyuk": 6,
-   "yeniler": [
-    {
-     "kanal_id": "UCIMc0ZrKmQ5sl-xe4CAaZGg",
-     "kanal": "Mixed Informative Content",
-     "izl": 12913389
-    },
-    {
-     "kanal_id": "UC75NQIQK9DR6272I_3H7nlA",
-     "kanal": "GameCompare",
-     "izl": 12549366
-    },
-    {
-     "kanal_id": "UCFJRG_4FN61VvqDHHegg4TQ",
-     "kanal": "Half Modes",
-     "izl": 9870694
-    },
-    {
-     "kanal_id": "UCj4tUcMB81zX5EZ8W3gEFSQ",
-     "kanal": "Quantum Sigm",
-     "izl": 6838966
-    }
-   ],
-   "sorgu": "Physics",
-   "tarih": "2026-12-22T15:53:02+00:00"
-  },
-  "Science Education Shorts": {
-   "seviye": "orta",
-   "pay": 0.4781515536261491,
-   "toplam": 63050593,
-   "video": 25,
-   "buyuk": 6,
-   "yeniler": [
-    {
-     "kanal_id": "UC3efatI8kxybfYZWC_2pM6w",
-     "kanal": "Past the Blue",
-     "izl": 5922528
-    },
-    {
-     "kanal_id": "UCs3fVekmZhQ9_yPhm7dLONQ",
-     "kanal": "তাহলে কি I TAHOLE Ki?",
-     "izl": 3856776
-    },
-    {
-     "kanal_id": "UCRAdxooaH8FCoEWAOYwRj4g",
-     "kanal": "ExSULFUR",
-     "izl": 3334513
-    },
-    {
-     "kanal_id": "UC1hzgERWuGqZrLVE5LDvDKw",
-     "kanal": "Space And Beyond",
-     "izl": 2978921
-    }
-   ],
-   "sorgu": "Space Science",
-   "tarih": "2026-12-22T15:53:02+00:00"
-  },
-  "Science & Psychology Shorts": {
-   "seviye": "doymus",
-   "pay": 0.08457613086635017,
-   "toplam": 3368811,
-   "video": 25,
-   "buyuk": 4,
-   "yeniler": [
-    {
-     "kanal_id": "UCBax4odxlB_xsSw1OdPmHFA",
-     "kanal": "O Arquivo Sombrio",
-     "izl": 49308
-    },
-    {
-     "kanal_id": "UCizfOglvGgFeuu-RQsbOCiA",
-     "kanal": "Atlas Anomaly",
-     "izl": 37214
-    },
-    {
-     "kanal_id": "UCbYVs68QTJEvtix-Uvn5__w",
-     "kanal": "BhabnaLogic",
-     "izl": 33549
-    },
-    {
-     "kanal_id": "UCzh1BZaUP0xkhdMPDW2883Q",
-     "kanal": "EKSILOGILA",
-     "izl": 29726
-    }
-   ],
-   "sorgu": "Psychological Phenomena",
-   "tarih": "2026-12-22T15:53:02+00:00"
-  },
   "Commentary": {
    "seviye": "doymus",
    "pay": 0.13808482473264092,
@@ -729,6 +636,99 @@
    ],
    "sorgu": "Ancient History",
    "tarih": "2026-12-28T19:00:52+00:00"
+  },
+  "Science Education": {
+   "seviye": "orta",
+   "pay": 0.2836591475180613,
+   "toplam": 171069900,
+   "video": 25,
+   "buyuk": 6,
+   "yeniler": [
+    {
+     "kanal_id": "UCj4tUcMB81zX5EZ8W3gEFSQ",
+     "kanal": "Quantum Sigm",
+     "izl": 13552300
+    },
+    {
+     "kanal_id": "UC75NQIQK9DR6272I_3H7nlA",
+     "kanal": "GameCompare",
+     "izl": 12980659
+    },
+    {
+     "kanal_id": "UCHIJoASAO6jzuiAap6sl2uQ",
+     "kanal": "Technically Science",
+     "izl": 5728850
+    },
+    {
+     "kanal_id": "UCG_F_VQNjuzPwJP2ETmCgVg",
+     "kanal": "OddMath",
+     "izl": 5726469
+    }
+   ],
+   "sorgu": "Physics",
+   "tarih": "2026-12-29T16:32:10+00:00"
+  },
+  "Science Education Shorts": {
+   "seviye": "bos",
+   "pay": 0.5153829039567215,
+   "toplam": 68130244,
+   "video": 25,
+   "buyuk": 3,
+   "yeniler": [
+    {
+     "kanal_id": "UCs3fVekmZhQ9_yPhm7dLONQ",
+     "kanal": "তাহলে কি I TAHOLE Ki?",
+     "izl": 6245508
+    },
+    {
+     "kanal_id": "UClQ6TRukuoGho3WxpsF5xiA",
+     "kanal": "Flagoria",
+     "izl": 4912489
+    },
+    {
+     "kanal_id": "UCRAdxooaH8FCoEWAOYwRj4g",
+     "kanal": "ExSULFUR",
+     "izl": 3357171
+    },
+    {
+     "kanal_id": "UC1hzgERWuGqZrLVE5LDvDKw",
+     "kanal": "Space And Beyond",
+     "izl": 3134490
+    }
+   ],
+   "sorgu": "Space Science",
+   "tarih": "2026-12-29T16:32:10+00:00"
+  },
+  "Science & Psychology Shorts": {
+   "seviye": "doymus",
+   "pay": 0.17014452683020048,
+   "toplam": 3307206,
+   "video": 25,
+   "buyuk": 3,
+   "yeniler": [
+    {
+     "kanal_id": "UCsiBlhUi8Gis6OInv3Dg15Q",
+     "kanal": "1分でわかる雑学ラボ",
+     "izl": 201783
+    },
+    {
+     "kanal_id": "UCtpsgOO3PQ7_o54dQJVl3EA",
+     "kanal": "Unlearn",
+     "izl": 93522
+    },
+    {
+     "kanal_id": "UCGO0s0gCU1VkZD-abqpGOMA",
+     "kanal": "The True Self",
+     "izl": 91983
+    },
+    {
+     "kanal_id": "UCknMwULZ7O5L_y744EKQCEQ",
+     "kanal": "Cerebro en Turno",
+     "izl": 65168
+    }
+   ],
+   "sorgu": "Psychological Phenomena",
+   "tarih": "2026-12-29T16:32:10+00:00"
   }
  },
  "ceviri": {

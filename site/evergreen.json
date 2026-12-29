@@ -9,13 +9,13 @@
    "kanal_id": "UCh9WyX7YgT-FQkMBmUY1mDA",
    "ulke": "JP",
    "dil": "ja",
-   "izlenme": 196524142,
+   "izlenme": 196524284,
    "abone": 2580,
    "video_sayisi": 46,
    "kanal_izlenme": 273546868,
    "yayin_ts": "2025-06-20T00:02:28Z",
-   "yas_gun": 556,
-   "gunluk_ort": 353460.68705035973,
+   "yas_gun": 557,
+   "gunluk_ort": 352826.3626570916,
    "kaynak": "Bilim & Teknoloji",
    "etiketler": [],
    "yt_konular": [
@@ -26,7 +26,7 @@
    ],
    "sure": 31,
    "puan": 7.989243347887765,
-   "gunluk_son": 0.0,
+   "gunluk_son": 158.50857892073628,
    "olcum_gun": 1
   },
   {
@@ -37,13 +37,13 @@
    "kanal_id": "UCh81-OpVmbXf79HhdgTlcLw",
    "ulke": "US",
    "dil": "en",
-   "izlenme": 70360629,
+   "izlenme": 70524328,
    "abone": 112000,
    "video_sayisi": 389,
    "kanal_izlenme": 146382060,
    "yayin_ts": "2026-03-28T16:06:57Z",
-   "yas_gun": 275,
-   "gunluk_ort": 255856.83272727273,
+   "yas_gun": 276,
+   "gunluk_ort": 255522.92753623187,
    "kaynak": "Bilim & Teknoloji",
    "etiketler": [],
    "yt_konular": [
@@ -53,7 +53,7 @@
    ],
    "sure": 36,
    "puan": 6.807386885048549,
-   "gunluk_son": 337080.1520870548,
+   "gunluk_son": 182730.25254046204,
    "olcum_gun": 1
   },
   {
@@ -64,19 +64,19 @@
    "kanal_id": "UCEfq9EWOavkHC3x9Qwo9A9Q",
    "ulke": "JP",
    "dil": "ja",
-   "izlenme": 45359110,
+   "izlenme": 45483580,
    "abone": 5230,
    "video_sayisi": 214,
    "kanal_izlenme": 178535710,
    "yayin_ts": "2025-02-07T00:03:27Z",
-   "yas_gun": 689,
-   "gunluk_ort": 65833.2510885341,
+   "yas_gun": 690,
+   "gunluk_ort": 65918.23188405797,
    "kaynak": "Bilim & Teknoloji",
    "etiketler": [],
    "yt_konular": [],
    "sure": 121,
    "puan": 6.787572671401939,
-   "gunluk_son": 168356.66586828802,
+   "gunluk_son": 138940.5832272116,
    "olcum_gun": 1
   },
   {
@@ -87,13 +87,13 @@
    "kanal_id": "UCBjnrBlKZmmI5HGa7IqMPIQ",
    "ulke": "AE",
    "dil": "ar",
-   "izlenme": 64125746,
+   "izlenme": 64587704,
    "abone": 160000,
    "video_sayisi": 146,
    "kanal_izlenme": 124530423,
    "yayin_ts": "2025-09-29T16:56:11Z",
    "yas_gun": 455,
-   "gunluk_ort": 140935.7054945055,
+   "gunluk_ort": 141950.9978021978,
    "kaynak": "Eğitim",
    "etiketler": [
     "#Arabic_education",
@@ -121,8 +121,8 @@
    ],
    "sure": 169,
    "puan": 6.451021467985941,
-   "gunluk_son": 472166.60824935284,
-   "olcum_gun": 15
+   "gunluk_son": 515664.1274722922,
+   "olcum_gun": 1
   },
   {
    "id": "xVYxqUmeTig",
@@ -132,13 +132,13 @@
    "kanal_id": "UCtjBgvcbh3c0aBf_BB-3V3g",
    "ulke": "AU",
    "dil": "en",
-   "izlenme": 60381087,
+   "izlenme": 60381178,
    "abone": 177000,
    "video_sayisi": 13,
    "kanal_izlenme": 138161696,
    "yayin_ts": "2025-07-22T16:08:19Z",
-   "yas_gun": 524,
-   "gunluk_ort": 115231.08206106871,
+   "yas_gun": 525,
+   "gunluk_ort": 115011.76761904762,
    "kaynak": "Bilim & Teknoloji",
    "etiketler": [
     "how to make paper",
@@ -154,7 +154,9 @@
     "hobby"
    ],
    "sure": 78,
-   "puan": 6.328672849568186
+   "puan": 6.328672849568186,
+   "gunluk_son": 101.57944142103523,
+   "olcum_gun": 1
   }
  ]
 }
