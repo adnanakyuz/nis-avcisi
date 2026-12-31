@@ -1,6 +1,6 @@
 {
  "surum": 1,
- "ts": "2026-12-30T16:06:21+00:00",
+ "ts": "2026-12-31T16:25:15+00:00",
  "yarim": false,
  "videolar": [
   {
@@ -11,15 +11,15 @@
    "kanal_id": "UCUQIjr88_Zhn7HPNsCw5dOg",
    "ulke": "",
    "abone": 3860,
-   "izlenme": 3396029,
-   "kat": 879.8,
-   "saatlik": 24371,
+   "izlenme": 3395768,
+   "kat": 879.7,
+   "saatlik": 20749,
    "yayin_ts": "2026-12-24T20:45:31Z",
    "konu": "Yapay zekâ ve para",
    "etki": "karma",
    "sure": 30,
    "ilk": "2026-12-29T16:32:18+00:00",
-   "normal": 1230,
+   "normal": 1229,
    "tr": "Bankacıya gitmek için para biriktirdi #cinematic #ai #edit"
   },
   {
@@ -30,15 +30,15 @@
    "kanal_id": "UCVQR7ifVgxXieUWurSh96zw",
    "ulke": "US",
    "abone": 46300,
-   "izlenme": 7423975,
-   "kat": 160.3,
-   "saatlik": 61305,
+   "izlenme": 7431537,
+   "kat": 160.5,
+   "saatlik": 51106,
    "yayin_ts": "2026-12-25T15:00:22Z",
    "konu": "Emeklilik ve miras",
    "etki": "",
    "sure": 488,
    "ilk": "2026-12-26T14:55:17+00:00",
-   "normal": 72814,
+   "normal": 27424,
    "tr": "Kongre Yeni Emeklilik Yasa Tasarısını Kabul Etti - Bilmeniz Gereken 7 ÖNEMLİ Değişiklik"
   },
   {
@@ -48,16 +48,16 @@
    "kanal": "Innoventure",
    "kanal_id": "UCbW-i1mUDgpdLScaaw1ESiA",
    "ulke": "",
-   "abone": 599,
-   "izlenme": 1038999,
-   "kat": 1734.6,
-   "saatlik": 5433,
+   "abone": 626,
+   "izlenme": 1123603,
+   "kat": 1794.9,
+   "saatlik": 5213,
    "yayin_ts": "2026-12-22T16:52:02Z",
    "konu": "Diğer finans",
    "etki": "",
    "sure": 34,
    "ilk": "2026-12-24T08:30:14+00:00",
-   "normal": 4770,
+   "normal": 5720,
    "tr": "2027'de nasıl milyoner olunur?"
   },
   {
@@ -67,36 +67,17 @@
    "kanal": "ASD",
    "kanal_id": "UClaKOIdPxGXOQwi-aqiVJhg",
    "ulke": "",
-   "abone": 1330,
-   "izlenme": 526989,
-   "kat": 396.2,
-   "saatlik": 3676,
+   "abone": 1380,
+   "izlenme": 549792,
+   "kat": 398.4,
+   "saatlik": 3279,
    "yayin_ts": "2026-12-24T16:45:08Z",
    "konu": "Yapay zekâ ve para",
    "etki": "karma",
    "sure": 165,
    "ilk": "2026-12-29T16:32:18+00:00",
-   "normal": 2340,
+   "normal": 2434,
    "tr": "Gelecek yıla kadar bir ev satın almak! Yapay Zeka Gerçektir | İşler, Konut ve UBI"
-  },
-  {
-   "id": "UbZF-mE74mY",
-   "baslik": "New Social Security Letter on the Way - One Line Could be Worth $2,500 a Year!",
-   "kapak": "https://i.ytimg.com/vi/UbZF-mE74mY/mqdefault.jpg",
-   "kanal": "American Notice",
-   "kanal_id": "UCVQR7ifVgxXieUWurSh96zw",
-   "ulke": "US",
-   "abone": 46300,
-   "izlenme": 1796355,
-   "kat": 38.8,
-   "saatlik": 4689,
-   "yayin_ts": "2026-12-14T17:00:02Z",
-   "konu": "Emeklilik ve miras",
-   "etki": "",
-   "sure": 550,
-   "ilk": "2026-12-24T08:30:14+00:00",
-   "normal": 72814,
-   "tr": "Yeni Sosyal Güvenlik Mektubu Yolda - Bir Satır Yıllık 2.500 Dolar Değerinde Olabilir!"
   },
   {
    "id": "_T7eJBMSXfE",
@@ -105,10 +86,10 @@
    "kanal": "Rich Logic",
    "kanal_id": "UCbPYT3-rSGVuMt7RLyABUGg",
    "ulke": "AT",
-   "abone": 6060,
-   "izlenme": 1037010,
-   "kat": 171.1,
-   "saatlik": 1230,
+   "abone": 6110,
+   "izlenme": 1049844,
+   "kat": 171.8,
+   "saatlik": 1211,
    "yayin_ts": "2026-11-25T13:18:03Z",
    "konu": "Yapay zekâ ve para",
    "etki": "eksi",
@@ -118,22 +99,41 @@
    "tr": "Anthropic, 2027'de Yapay Zekanın İlk Olarak Hangi İşlerin Yerini Alacağını Açıkladı"
   },
   {
+   "id": "UbZF-mE74mY",
+   "baslik": "New Social Security Letter on the Way - One Line Could be Worth $2,500 a Year!",
+   "kapak": "https://i.ytimg.com/vi/UbZF-mE74mY/mqdefault.jpg",
+   "kanal": "American Notice",
+   "kanal_id": "UCVQR7ifVgxXieUWurSh96zw",
+   "ulke": "US",
+   "abone": 46300,
+   "izlenme": 1797021,
+   "kat": 38.8,
+   "saatlik": 4411,
+   "yayin_ts": "2026-12-14T17:00:02Z",
+   "konu": "Emeklilik ve miras",
+   "etki": "",
+   "sure": 550,
+   "ilk": "2026-12-24T08:30:14+00:00",
+   "normal": 27424,
+   "tr": "Yeni Sosyal Güvenlik Mektubu Yolda - Bir Satır Yıllık 2.500 Dolar Değerinde Olabilir!"
+  },
+  {
    "id": "zBZ17fySZSs",
    "baslik": "Social Security at 62 vs 70? I Ran the Numbers, Here’s Who Wins",
    "kapak": "https://i.ytimg.com/vi/zBZ17fySZSs/mqdefault.jpg",
    "kanal": "Lena Armuth, CFP®",
    "kanal_id": "UCFCjA_dBqYExGcTQGMjCK_Q",
    "ulke": "US",
-   "abone": 17600,
-   "izlenme": 1284870,
-   "kat": 73.0,
-   "saatlik": 2221,
+   "abone": 17900,
+   "izlenme": 1328639,
+   "kat": 74.2,
+   "saatlik": 2204,
    "yayin_ts": "2026-12-06T13:30:06Z",
    "konu": "Emeklilik ve miras",
    "etki": "",
    "sure": 716,
    "ilk": "2026-12-24T08:30:14+00:00",
-   "normal": 17170,
+   "normal": 17197,
    "tr": "62'ye karşı 70'te Sosyal Güvenlik mi? Rakamları Ben Araştırdım, İşte Kim Kazanıyor"
   },
   {
@@ -143,16 +143,16 @@
    "kanal": "Fair Value Calculator",
    "kanal_id": "UCeYTnIsGhRW5X7uDJ14vLHw",
    "ulke": "AT",
-   "abone": 5960,
-   "izlenme": 765129,
-   "kat": 128.4,
-   "saatlik": 1530,
+   "abone": 6220,
+   "izlenme": 799238,
+   "kat": 128.5,
+   "saatlik": 1524,
    "yayin_ts": "2026-12-09T20:06:58Z",
    "konu": "Yapay zekâ ve para",
    "etki": "karma",
    "sure": 73,
    "ilk": "2026-12-29T16:32:18+00:00",
-   "normal": 35,
+   "normal": 53,
    "tr": "Jeff Bezos: Yapay zeka üretimi dönüştürecek. Bu alanda 3 hisse senedi"
   },
   {
@@ -162,16 +162,16 @@
    "kanal": "Robert Campbell",
    "kanal_id": "UCloTETuHOOseBwtlEnZyeIg",
    "ulke": "US",
-   "abone": 7850,
-   "izlenme": 504254,
-   "kat": 64.2,
-   "saatlik": 5256,
+   "abone": 8020,
+   "izlenme": 520096,
+   "kat": 64.8,
+   "saatlik": 4325,
    "yayin_ts": "2026-12-26T16:09:45Z",
    "konu": "Yapay zekâ ve para",
    "etki": "arti",
    "sure": 92,
    "ilk": "2026-12-27T15:21:43+00:00",
-   "normal": 3816,
+   "normal": 3012,
    "tr": "27 Yaşında Yapay Zekâyı Kullanarak Nasıl Ayda 51 Bin $ Kazanıyor? 🤯💸"
   },
   {
@@ -181,16 +181,16 @@
    "kanal": "Atlas Napkin",
    "kanal_id": "UCO5J1tR5oRhw2SOOfsW1iNw",
    "ulke": "SG",
-   "abone": 5360,
-   "izlenme": 684763,
-   "kat": 127.8,
-   "saatlik": 1008,
+   "abone": 5410,
+   "izlenme": 684973,
+   "kat": 126.6,
+   "saatlik": 974,
    "yayin_ts": "2026-12-02T09:03:05Z",
    "konu": "Para hikâyeleri",
    "etki": "",
    "sure": 748,
    "ilk": "2026-12-28T19:01:29+00:00",
-   "normal": 3281,
+   "normal": 3949,
    "tr": "Warren Buffett: Dünyanın En Tutumlu Milyarderinin Tam Yaşam Öyküsü"
   },
   {
@@ -200,36 +200,17 @@
    "kanal": "Dubibubi",
    "kanal_id": "UC4SgqYQmdTCKXUoer2U-lcg",
    "ulke": "",
-   "abone": 61200,
-   "izlenme": 1298722,
-   "kat": 21.2,
-   "saatlik": 3759,
+   "abone": 61700,
+   "izlenme": 1311192,
+   "kat": 21.3,
+   "saatlik": 3545,
    "yayin_ts": "2026-12-16T06:34:01Z",
    "konu": "Diğer finans",
    "etki": "",
    "sure": 882,
    "ilk": "2026-12-25T15:43:58+00:00",
-   "normal": 6042,
+   "normal": 6062,
    "tr": "İnsanlar Artık GPT 6.3 Astra'yı Vahşi Şeyler İçin Kullanıyor"
-  },
-  {
-   "id": "bKewzO1IYwo",
-   "baslik": "Planning to retire? Don't miss this age",
-   "kapak": "https://i.ytimg.com/vi/bKewzO1IYwo/mqdefault.jpg",
-   "kanal": "AJ Medicare",
-   "kanal_id": "UC_guZVpOItMzLYtqsJU3KYA",
-   "ulke": "",
-   "abone": 457,
-   "izlenme": 103368,
-   "kat": 226.2,
-   "saatlik": 2269,
-   "yayin_ts": "2026-12-28T18:32:47Z",
-   "konu": "Emeklilik ve miras",
-   "etki": "",
-   "sure": 86,
-   "ilk": "2026-12-30T16:06:21+00:00",
-   "normal": 210,
-   "tr": ""
   },
   {
    "id": "DlbWCMvPc2Q",
@@ -238,17 +219,36 @@
    "kanal": "The American Ledger",
    "kanal_id": "UCCjcoABiqKvFqwHdYCFaiog",
    "ulke": "",
-   "abone": 11800,
-   "izlenme": 565939,
-   "kat": 48.0,
-   "saatlik": 1737,
+   "abone": 11900,
+   "izlenme": 566189,
+   "kat": 47.6,
+   "saatlik": 1617,
    "yayin_ts": "2026-12-17T02:12:42Z",
    "konu": "Emeklilik ve miras",
    "etki": "",
    "sure": 618,
    "ilk": "2026-12-24T08:30:14+00:00",
-   "normal": 7047,
+   "normal": 6720,
    "tr": "House Yeni Emeklilik Yasa Tasarısını Geçirdi – 2027'de 5 Büyük Değişiklik"
+  },
+  {
+   "id": "bKewzO1IYwo",
+   "baslik": "Planning to retire? Don't miss this age",
+   "kapak": "https://i.ytimg.com/vi/bKewzO1IYwo/mqdefault.jpg",
+   "kanal": "AJ Medicare",
+   "kanal_id": "UC_guZVpOItMzLYtqsJU3KYA",
+   "ulke": "",
+   "abone": 487,
+   "izlenme": 110318,
+   "kat": 226.5,
+   "saatlik": 1579,
+   "yayin_ts": "2026-12-28T18:32:47Z",
+   "konu": "Emeklilik ve miras",
+   "etki": "",
+   "sure": 86,
+   "ilk": "2026-12-30T16:06:21+00:00",
+   "normal": 216,
+   "tr": "Emekli olmayı mı planlıyorsunuz? Bu yaşı kaçırmayın"
   },
   {
    "id": "AS2qU8fvinQ",
@@ -257,16 +257,16 @@
    "kanal": "Nick Reid",
    "kanal_id": "UCRZG09IHk7Od0J8eOx6ojUA",
    "ulke": "US",
-   "abone": 58000,
-   "izlenme": 881043,
-   "kat": 15.2,
-   "saatlik": 3099,
+   "abone": 58700,
+   "izlenme": 903467,
+   "kat": 15.4,
+   "saatlik": 2928,
    "yayin_ts": "2026-12-18T19:49:59Z",
    "konu": "Yapay zekâ ve para",
    "etki": "karma",
    "sure": 725,
    "ilk": "2026-12-26T14:55:17+00:00",
-   "normal": 73780,
+   "normal": 67350,
    "tr": "Yapay Zekâ İş Görüşmecisi - Dr. Doom"
   },
   {
@@ -276,16 +276,16 @@
    "kanal": "Worth Hearing",
    "kanal_id": "UCGv6gZP5CRytPcA7uY7Y49w",
    "ulke": "US",
-   "abone": 578,
-   "izlenme": 129866,
-   "kat": 224.7,
-   "saatlik": 966,
+   "abone": 655,
+   "izlenme": 142591,
+   "kat": 217.7,
+   "saatlik": 898,
    "yayin_ts": "2026-12-25T01:43:05Z",
    "konu": "Yapay zekâ ve para",
    "etki": "karma",
    "sure": 73,
    "ilk": "2026-12-29T16:32:18+00:00",
-   "normal": 1311,
+   "normal": 1986,
    "tr": "Yapay Zeka Ona Bir İş Bulmuştur. Başlangıç ​​Maliyeti 17$"
   },
   {
@@ -295,16 +295,16 @@
    "kanal": "Jobhunter.ashu1",
    "kanal_id": "UCj-Zjye9OlbdTxipi85Qtmw",
    "ulke": "",
-   "abone": 278,
-   "izlenme": 103010,
-   "kat": 370.5,
-   "saatlik": 422,
+   "abone": 311,
+   "izlenme": 103184,
+   "kat": 331.8,
+   "saatlik": 385,
    "yayin_ts": "2026-12-20T12:13:01Z",
    "konu": "Yapay zekâ ve para",
    "etki": "karma",
    "sure": 25,
    "ilk": "2026-12-28T19:01:29+00:00",
-   "normal": 1283,
+   "normal": 1303,
    "tr": "Bu nesil bir üst seviyede☠️🚀#parakeetaipartner  #mülakat #yapayzeka  #viral #shorts #işler #iş #genz"
   },
   {
@@ -314,17 +314,17 @@
    "kanal": "Redhawk Media Group",
    "kanal_id": "UCf0K0ZCxQ14bECPzKtlBykw",
    "ulke": "US",
-   "abone": 7410,
-   "izlenme": 276930,
-   "kat": 37.4,
-   "saatlik": 2005,
+   "abone": 7430,
+   "izlenme": 278537,
+   "kat": 37.5,
+   "saatlik": 1715,
    "yayin_ts": "2026-12-24T22:00:18Z",
    "konu": "Yapay zekâ ve para",
    "etki": "karma",
    "sure": 580,
    "ilk": "2026-12-30T16:06:21+00:00",
-   "normal": 10812,
-   "tr": ""
+   "normal": 10816,
+   "tr": "OpenAI'de Neler Yanlış Gidiyor?"
   },
   {
    "id": "ntdALkf4NJo",
@@ -333,16 +333,16 @@
    "kanal": "Retirement Value",
    "kanal_id": "UC7DAkLu1nn5nxRYCGmTiScg",
    "ulke": "US",
-   "abone": 357,
-   "izlenme": 105225,
-   "kat": 294.7,
-   "saatlik": 310,
+   "abone": 373,
+   "izlenme": 109174,
+   "kat": 292.7,
+   "saatlik": 300,
    "yayin_ts": "2026-12-16T13:05:32Z",
    "konu": "Emeklilik ve miras",
    "etki": "",
    "sure": 714,
    "ilk": "2026-12-24T08:30:14+00:00",
-   "normal": 1120,
+   "normal": 837,
    "tr": "Çoğu Emekliden Daha İyi Durumda Olduğunuzun 7 İşareti"
   },
   {
@@ -352,36 +352,17 @@
    "kanal": "axora",
    "kanal_id": "UCuWOT-naaGaKee3VHktq3WA",
    "ulke": "",
-   "abone": 206,
-   "izlenme": 41611,
-   "kat": 202.0,
-   "saatlik": 1554,
+   "abone": 219,
+   "izlenme": 47674,
+   "kat": 217.7,
+   "saatlik": 933,
    "yayin_ts": "2026-12-29T13:19:31Z",
    "konu": "Yapay zekâ ve para",
    "etki": "arti",
    "sure": 28,
    "ilk": "2026-12-30T16:06:21+00:00",
-   "normal": 4572,
-   "tr": ""
-  },
-  {
-   "id": "S6Xhd64cTYg",
-   "baslik": "Trump Signed a New Social Security Law. Here's What Just Changed",
-   "kapak": "https://i.ytimg.com/vi/S6Xhd64cTYg/mqdefault.jpg",
-   "kanal": "Daily America",
-   "kanal_id": "UCp-cLs-bWRaSgAL6rz7QUaw",
-   "ulke": "",
-   "abone": 10500,
-   "izlenme": 293215,
-   "kat": 27.9,
-   "saatlik": 1054,
-   "yayin_ts": "2026-12-19T02:00:15Z",
-   "konu": "Emeklilik ve miras",
-   "etki": "",
-   "sure": 584,
-   "ilk": "2026-12-24T08:30:14+00:00",
-   "normal": 46530,
-   "tr": "Trump Yeni Sosyal Güvenlik Kanununu İmzaladı. İşte Değişen Şeyler"
+   "normal": 4574,
+   "tr": "Bu Basit Yapay Zeka Mikro Uygulaması Ayda 30.000 Dolar Kazandırıyor 🤯"
   },
   {
    "id": "8kuZmLS06JA",
@@ -390,55 +371,36 @@
    "kanal": "Afterhour Theory",
    "kanal_id": "UC8wGV7tnX68rxxXxstp6jhQ",
    "ulke": "",
-   "abone": 35600,
-   "izlenme": 578060,
+   "abone": 35700,
+   "izlenme": 579231,
    "kat": 16.2,
-   "saatlik": 800,
+   "saatlik": 775,
    "yayin_ts": "2026-11-30T13:30:12Z",
    "konu": "Yapay zekâ ve para",
    "etki": "eksi",
    "sure": 164,
    "ilk": "2026-12-28T19:01:29+00:00",
-   "normal": 26342,
+   "normal": 25866,
    "tr": "Yapay Zekâ Ütopyası 2040: Bedava Para, İş Yok ve Tek Büyük Sorun"
   },
   {
-   "id": "vTTQrKSN1sw",
-   "baslik": "He Let AI Build a Business With Zero Employees (Part 1)",
-   "kapak": "https://i.ytimg.com/vi/vTTQrKSN1sw/mqdefault.jpg",
-   "kanal": "Sidecast Snips",
-   "kanal_id": "UCrmyoZdffSKYVrm-kRtP3Bg",
+   "id": "S6Xhd64cTYg",
+   "baslik": "Trump Signed a New Social Security Law. Here's What Just Changed",
+   "kapak": "https://i.ytimg.com/vi/S6Xhd64cTYg/mqdefault.jpg",
+   "kanal": "Daily America",
+   "kanal_id": "UCp-cLs-bWRaSgAL6rz7QUaw",
    "ulke": "",
-   "abone": 65,
-   "izlenme": 35715,
-   "kat": 357.1,
-   "saatlik": 460,
-   "yayin_ts": "2026-12-27T10:23:03Z",
-   "konu": "Yapay zekâ ve para",
-   "etki": "karma",
-   "sure": 86,
-   "ilk": "2026-12-28T19:01:29+00:00",
-   "normal": 1133,
-   "tr": "Yapay Zekânın Sıfır Çalışanla Bir İş Kurmasına İzin Verdi (1. Bölüm)"
-  },
-  {
-   "id": "A-sUeVOmFpA",
-   "baslik": "Dave Ramsey's Retirement Strategy for 2027",
-   "kapak": "https://i.ytimg.com/vi/A-sUeVOmFpA/mqdefault.jpg",
-   "kanal": "RetireWizard",
-   "kanal_id": "UC1jX4CQhmY2Px_mp5ksT2AQ",
-   "ulke": "",
-   "abone": 444,
-   "izlenme": 89327,
-   "kat": 201.2,
-   "saatlik": 232,
-   "yayin_ts": "2026-12-14T15:53:17Z",
+   "abone": 11200,
+   "izlenme": 293346,
+   "kat": 26.2,
+   "saatlik": 970,
+   "yayin_ts": "2026-12-19T02:00:15Z",
    "konu": "Emeklilik ve miras",
    "etki": "",
-   "sure": 517,
+   "sure": 584,
    "ilk": "2026-12-24T08:30:14+00:00",
-   "normal": 771,
-   "tr": "Dave Ramsey'in 2027 Emeklilik Stratejisi"
+   "normal": 52062,
+   "tr": "Trump Yeni Sosyal Güvenlik Kanununu İmzaladı. İşte Değişen Şeyler"
   },
   {
    "id": "0C-N-srLC4Q",
@@ -447,36 +409,36 @@
    "kanal": "Ryan Rinehart",
    "kanal_id": "UCIw-a-mUtuzo4Fy7g1L9Irg",
    "ulke": "",
-   "abone": 3180,
-   "izlenme": 128509,
-   "kat": 40.4,
-   "saatlik": 1303,
+   "abone": 3210,
+   "izlenme": 140727,
+   "kat": 43.8,
+   "saatlik": 1145,
    "yayin_ts": "2026-12-26T13:30:16Z",
    "konu": "Emeklilik ve miras",
    "etki": "",
    "sure": 793,
    "ilk": "2026-12-28T19:01:29+00:00",
-   "normal": 15826,
+   "normal": 15902,
    "tr": "Emekli Maaşıyla Emekliliğin Her Şeyi Değiştirmesinin 5 Nedeni"
   },
   {
-   "id": "Dd45EpHkjQs",
-   "baslik": "Mark Zuckerberg Is Paying $1.5 Billion for ONE AI Researcher?! 😱 20x Messi! #AI #Tech #Shorts",
-   "kapak": "https://i.ytimg.com/vi/Dd45EpHkjQs/mqdefault.jpg",
-   "kanal": "Cognix",
-   "kanal_id": "UCtuiQT82OFxpIyVefioocRg",
-   "ulke": "",
-   "abone": 85,
-   "izlenme": 39328,
-   "kat": 393.3,
-   "saatlik": 237,
-   "yayin_ts": "2026-12-23T18:07:16Z",
+   "id": "vTTQrKSN1sw",
+   "baslik": "He Let AI Build a Business With Zero Employees (Part 1)",
+   "kapak": "https://i.ytimg.com/vi/vTTQrKSN1sw/mqdefault.jpg",
+   "kanal": "Sidecast Snips",
+   "kanal_id": "UCrmyoZdffSKYVrm-kRtP3Bg",
+   "ulke": "ZA",
+   "abone": 65,
+   "izlenme": 35753,
+   "kat": 357.5,
+   "saatlik": 350,
+   "yayin_ts": "2026-12-27T10:23:03Z",
    "konu": "Yapay zekâ ve para",
    "etki": "karma",
-   "sure": 20,
-   "ilk": "2026-12-25T15:43:58+00:00",
-   "normal": 2799,
-   "tr": "Mark Zuckerberg BİR Yapay Zeka Araştırmacısı İçin 1,5 Milyar Dolar mı Ödüyor?! 😱 20x Messi! #AI #Teknoloji #Şort"
+   "sure": 86,
+   "ilk": "2026-12-28T19:01:29+00:00",
+   "normal": 594,
+   "tr": "Yapay Zekânın Sıfır Çalışanla Bir İş Kurmasına İzin Verdi (1. Bölüm)"
   },
   {
    "id": "BNPXGc9cm6k",
@@ -485,36 +447,17 @@
    "kanal": "Lena Armuth, CFP®",
    "kanal_id": "UCFCjA_dBqYExGcTQGMjCK_Q",
    "ulke": "US",
-   "abone": 17600,
-   "izlenme": 326766,
-   "kat": 18.6,
-   "saatlik": 796,
+   "abone": 17900,
+   "izlenme": 343493,
+   "kat": 19.2,
+   "saatlik": 790,
    "yayin_ts": "2026-12-13T13:30:09Z",
    "konu": "Emeklilik ve miras",
    "etki": "",
    "sure": 779,
    "ilk": "2026-12-24T08:30:14+00:00",
-   "normal": 17170,
+   "normal": 17197,
    "tr": "6 Soruya “EVET” Cevabını Veriyorsanız ŞİMDİ Emekli Olun"
-  },
-  {
-   "id": "d-4oe-HSSPU",
-   "baslik": "AI Hits Office Jobs First. Blue-Collar Jobs Are Next! BILL GATES #ai #science #billgates",
-   "kapak": "https://i.ytimg.com/vi/d-4oe-HSSPU/mqdefault.jpg",
-   "kanal": "The Blue-Eyed Cat",
-   "kanal_id": "UCvXHS7izKq2BwycblILaO4w",
-   "ulke": "US",
-   "abone": 1070,
-   "izlenme": 87074,
-   "kat": 81.4,
-   "saatlik": 674,
-   "yayin_ts": "2026-12-25T06:49:17Z",
-   "konu": "Yapay zekâ ve para",
-   "etki": "karma",
-   "sure": 60,
-   "ilk": "2026-12-29T16:32:18+00:00",
-   "normal": 2002,
-   "tr": "Yapay Zeka İlk Önce Ofis İşlerini Etkiliyor. Sırada Mavi Yakalı İşler Var! BILL GATES #ai #bilim #billgates"
   },
   {
    "id": "pb3R9DAn7v8",
@@ -523,17 +466,93 @@
    "kanal": "Wealth Mind",
    "kanal_id": "UCbAJdOx5803CD5Jca5Rw8VQ",
    "ulke": "US",
-   "abone": 1110,
-   "izlenme": 76785,
-   "kat": 69.2,
-   "saatlik": 813,
+   "abone": 1130,
+   "izlenme": 87094,
+   "kat": 77.1,
+   "saatlik": 733,
    "yayin_ts": "2026-12-26T17:37:10Z",
    "konu": "Emeklilik ve miras",
    "etki": "",
    "sure": 9,
    "ilk": "2026-12-28T19:01:29+00:00",
-   "normal": 2368,
+   "normal": 2920,
    "tr": "🚨 Çocuklarınıza Her Şeye Mal Olabilecek 5 Tereke Planlama Hatası!"
+  },
+  {
+   "id": "d-4oe-HSSPU",
+   "baslik": "AI Hits Office Jobs First. Blue-Collar Jobs Are Next! BILL GATES #ai #science #billgates",
+   "kapak": "https://i.ytimg.com/vi/d-4oe-HSSPU/mqdefault.jpg",
+   "kanal": "The Blue-Eyed Cat",
+   "kanal_id": "UCvXHS7izKq2BwycblILaO4w",
+   "ulke": "US",
+   "abone": 1100,
+   "izlenme": 92119,
+   "kat": 83.7,
+   "saatlik": 600,
+   "yayin_ts": "2026-12-25T06:49:17Z",
+   "konu": "Yapay zekâ ve para",
+   "etki": "karma",
+   "sure": 60,
+   "ilk": "2026-12-29T16:32:18+00:00",
+   "normal": 2024,
+   "tr": "Yapay Zeka İlk Önce Ofis İşlerini Etkiliyor. Sırada Mavi Yakalı İşler Var! BILL GATES #ai #bilim #billgates"
+  },
+  {
+   "id": "A-sUeVOmFpA",
+   "baslik": "Dave Ramsey's Retirement Strategy for 2027",
+   "kapak": "https://i.ytimg.com/vi/A-sUeVOmFpA/mqdefault.jpg",
+   "kanal": "RetireWizard",
+   "kanal_id": "UC1jX4CQhmY2Px_mp5ksT2AQ",
+   "ulke": "",
+   "abone": 557,
+   "izlenme": 91834,
+   "kat": 164.9,
+   "saatlik": 225,
+   "yayin_ts": "2026-12-14T15:53:17Z",
+   "konu": "Emeklilik ve miras",
+   "etki": "",
+   "sure": 517,
+   "ilk": "2026-12-24T08:30:14+00:00",
+   "normal": 789,
+   "tr": "Dave Ramsey'in 2027 Emeklilik Stratejisi"
+  },
+  {
+   "id": "Dd45EpHkjQs",
+   "baslik": "Mark Zuckerberg Is Paying $1.5 Billion for ONE AI Researcher?! 😱 20x Messi! #AI #Tech #Shorts",
+   "kapak": "https://i.ytimg.com/vi/Dd45EpHkjQs/mqdefault.jpg",
+   "kanal": "Cognix",
+   "kanal_id": "UCtuiQT82OFxpIyVefioocRg",
+   "ulke": "",
+   "abone": 90,
+   "izlenme": 39443,
+   "kat": 394.4,
+   "saatlik": 207,
+   "yayin_ts": "2026-12-23T18:07:16Z",
+   "konu": "Yapay zekâ ve para",
+   "etki": "karma",
+   "sure": 20,
+   "ilk": "2026-12-25T15:43:58+00:00",
+   "normal": 3348,
+   "tr": "Mark Zuckerberg BİR Yapay Zeka Araştırmacısı İçin 1,5 Milyar Dolar mı Ödüyor?! 😱 20x Messi! #AI #Teknoloji #Şort"
+  },
+  {
+   "id": "_47z9FAq-jw",
+   "baslik": "Take Social Security at 62 or 67? Break-Even Age 79 | Dec 27",
+   "kapak": "https://i.ytimg.com/vi/_47z9FAq-jw/mqdefault.jpg",
+   "kanal": "Christhemortgagewiz",
+   "kanal_id": "UCwZBabhZKHo6qLqWUWo33OA",
+   "ulke": "",
+   "abone": 61,
+   "izlenme": 31706,
+   "kat": 317.1,
+   "saatlik": 321,
+   "yayin_ts": "2026-12-27T13:46:37Z",
+   "konu": "Emeklilik ve miras",
+   "etki": "",
+   "sure": 5,
+   "ilk": "2026-12-31T16:25:15+00:00",
+   "normal": 542,
+   "tr": "Sosyal Güvenlik'i 62'de mi yoksa 67'de mi alacaksınız? Başabaş Yaşı 79 | 27 Aralık"
   },
   {
    "id": "AoCNQGE_GE0",
@@ -543,16 +562,35 @@
    "kanal_id": "UCrr1Jg30iYl4OTwQ5qxrUvw",
    "ulke": "US",
    "abone": 14600,
-   "izlenme": 302105,
-   "kat": 20.7,
-   "saatlik": 582,
+   "izlenme": 305777,
+   "kat": 20.9,
+   "saatlik": 563,
    "yayin_ts": "2026-12-09T01:15:22Z",
    "konu": "Emeklilik ve miras",
    "etki": "",
    "sure": 630,
    "ilk": "2026-12-29T16:32:18+00:00",
-   "normal": 8307,
+   "normal": 8310,
    "tr": "Fidelity Mali Müşaviriydim. İşte Ücretsiz Tavsiyenin Kapsadığı (ve Kapsamadığı)"
+  },
+  {
+   "id": "k6ZD1z2_e8E",
+   "baslik": "10 Money Changes Starting Jan 2027 💵",
+   "kapak": "https://i.ytimg.com/vi/k6ZD1z2_e8E/mqdefault.jpg",
+   "kanal": "Trend Check 60",
+   "kanal_id": "UCi02L8_kBe20TI5YOdcc6LA",
+   "ulke": "",
+   "abone": 8,
+   "izlenme": 34050,
+   "kat": 340.5,
+   "saatlik": 227,
+   "yayin_ts": "2026-12-25T10:17:06Z",
+   "konu": "Emeklilik ve miras",
+   "etki": "",
+   "sure": 10,
+   "ilk": "2026-12-31T16:25:15+00:00",
+   "normal": 115,
+   "tr": "Ocak 2027'den Başlayan 10 Para Değişikliği 💵"
   },
   {
    "id": "VK6erhzeoT8",
@@ -561,10 +599,10 @@
    "kanal": "Data Driven Retirement",
    "kanal_id": "UCyZSAL2QDs21rEihCYov2_w",
    "ulke": "US",
-   "abone": 434,
-   "izlenme": 70490,
-   "kat": 162.4,
-   "saatlik": 226,
+   "abone": 437,
+   "izlenme": 70588,
+   "kat": 161.5,
+   "saatlik": 210,
    "yayin_ts": "2026-12-17T15:30:50Z",
    "konu": "Emeklilik ve miras",
    "etki": "",
@@ -573,16 +611,35 @@
    "tr": "47 Yaşında Emekli Oldum - İşte İlk Yaptığım Hesaplama"
   },
   {
+   "id": "Uc_zfSkYsj0",
+   "baslik": "Have a Pension? How Much You Really Need to Save for Retirement (It's Not $1 Million)",
+   "kapak": "https://i.ytimg.com/vi/Uc_zfSkYsj0/mqdefault.jpg",
+   "kanal": "United Retirement Services",
+   "kanal_id": "UCw2BsiQZQk1BEoXBJX0BKhQ",
+   "ulke": "",
+   "abone": 730,
+   "izlenme": 94389,
+   "kat": 129.3,
+   "saatlik": 166,
+   "yayin_ts": "2026-12-07T23:30:36Z",
+   "konu": "Emeklilik ve miras",
+   "etki": "",
+   "sure": 824,
+   "ilk": "2026-12-31T16:25:15+00:00",
+   "normal": 88,
+   "tr": "Emekli Maaşınız Var mı? Emeklilik için Gerçekten Ne Kadar Tasarruf Etmeniz Gerekiyor (1 Milyon Dolar Değil)"
+  },
+  {
    "id": "S_rGvs7dK2U",
    "baslik": "I Compared 4 Ways to Live Off $1.2M in Retirement - Here's What Won",
    "kapak": "https://i.ytimg.com/vi/S_rGvs7dK2U/mqdefault.jpg",
    "kanal": "John A. Rojas, CFP®",
    "kanal_id": "UCTLBY1x_LkdbJrwk_SSB_Mg",
    "ulke": "US",
-   "abone": 1820,
-   "izlenme": 126627,
-   "kat": 69.6,
-   "saatlik": 251,
+   "abone": 1830,
+   "izlenme": 128297,
+   "kat": 70.1,
+   "saatlik": 242,
    "yayin_ts": "2026-12-09T15:00:04Z",
    "konu": "Emeklilik ve miras",
    "etki": "",
@@ -598,36 +655,17 @@
    "kanal": "Finance talks with Aman",
    "kanal_id": "UCBn2eEX3djK0JmX9lxmfkZQ",
    "ulke": "",
-   "abone": 5150,
-   "izlenme": 123161,
-   "kat": 23.9,
-   "saatlik": 1032,
+   "abone": 5410,
+   "izlenme": 124399,
+   "kat": 23.0,
+   "saatlik": 866,
    "yayin_ts": "2026-12-25T16:47:00Z",
    "konu": "Diğer finans",
    "etki": "",
    "sure": 60,
    "ilk": "2026-12-29T16:32:18+00:00",
-   "normal": 1778,
+   "normal": 1952,
    "tr": "NSE MCP yayında ve artık onu Claude'a bağlayabilirsiniz 🤝 #finance #trading"
-  },
-  {
-   "id": "184EeUFTuKM",
-   "baslik": "Social Security Confirms New Benefits - Who Gets $1,400 More in 2027?",
-   "kapak": "https://i.ytimg.com/vi/184EeUFTuKM/mqdefault.jpg",
-   "kanal": "Civic Notice",
-   "kanal_id": "UCHq74L7i1oYPlS95tbVc6AQ",
-   "ulke": "US",
-   "abone": 495,
-   "izlenme": 50781,
-   "kat": 102.6,
-   "saatlik": 428,
-   "yayin_ts": "2026-12-25T17:30:32Z",
-   "konu": "Emeklilik ve miras",
-   "etki": "",
-   "sure": 443,
-   "ilk": "2026-12-27T15:21:43+00:00",
-   "normal": 4742,
-   "tr": "Sosyal Güvenlik Yeni Yardımları Onayladı - 2027'de 1.400 $ Daha Fazla Kim Alacak?"
   },
   {
    "id": "qmvm4rigK3Q",
@@ -637,16 +675,35 @@
    "kanal_id": "UCi-nV74s7pqdpKef_xl8NDw",
    "ulke": "",
    "abone": 22,
-   "izlenme": 32899,
-   "kat": 329.0,
-   "saatlik": 142,
+   "izlenme": 33004,
+   "kat": 330.0,
+   "saatlik": 129,
    "yayin_ts": "2026-12-20T23:43:03Z",
    "konu": "Yapay zekâ ve para",
    "etki": "karma",
    "sure": 22,
    "ilk": "2026-12-25T15:43:58+00:00",
-   "normal": 2300,
+   "normal": 2313,
    "tr": "xQc Yapay Zekaya 50.000 Dolardan Fazla Harcadı ve Hala 0 Oyunu Çıktı 💀"
+  },
+  {
+   "id": "184EeUFTuKM",
+   "baslik": "Social Security Confirms New Benefits - Who Gets $1,400 More in 2027?",
+   "kapak": "https://i.ytimg.com/vi/184EeUFTuKM/mqdefault.jpg",
+   "kanal": "Civic Notice",
+   "kanal_id": "UCHq74L7i1oYPlS95tbVc6AQ",
+   "ulke": "US",
+   "abone": 508,
+   "izlenme": 51491,
+   "kat": 101.4,
+   "saatlik": 360,
+   "yayin_ts": "2026-12-25T17:30:32Z",
+   "konu": "Emeklilik ve miras",
+   "etki": "",
+   "sure": 443,
+   "ilk": "2026-12-27T15:21:43+00:00",
+   "normal": 3189,
+   "tr": "Sosyal Güvenlik Yeni Yardımları Onayladı - 2027'de 1.400 $ Daha Fazla Kim Alacak?"
   },
   {
    "id": "woOdVYV5g8s",
@@ -655,16 +712,16 @@
    "kanal": "Rates and Coffee",
    "kanal_id": "UCcww_A5nan3lQfmzPxZcdyw",
    "ulke": "US",
-   "abone": 196,
-   "izlenme": 30670,
-   "kat": 156.5,
-   "saatlik": 278,
+   "abone": 219,
+   "izlenme": 30864,
+   "kat": 140.9,
+   "saatlik": 230,
    "yayin_ts": "2026-12-26T01:56:57Z",
    "konu": "Diğer finans",
    "etki": "",
    "sure": 43,
    "ilk": "2026-12-29T16:32:18+00:00",
-   "normal": 1540,
+   "normal": 1528,
    "tr": "Elon'un Dünyanın Çok Yavaş Olduğuna Dair 4 Trilyon Dolarlık Bahsi"
   },
   {
@@ -674,16 +731,16 @@
    "kanal": "Retirement Income for Geniuses",
    "kanal_id": "UC0vc_5dF6RVDBb1PDiC4-Ow",
    "ulke": "",
-   "abone": 195,
-   "izlenme": 39338,
-   "kat": 201.7,
-   "saatlik": 91,
+   "abone": 205,
+   "izlenme": 40390,
+   "kat": 197.0,
+   "saatlik": 89,
    "yayin_ts": "2026-12-12T17:24:33Z",
    "konu": "Emeklilik ve miras",
    "etki": "",
    "sure": 427,
    "ilk": "2026-12-24T08:30:14+00:00",
-   "normal": 516,
+   "normal": 542,
    "tr": "BlackRock, Fidelity ve Vanguard Neden Yıllık Gelirlerden Bahsediyor? | Emeklilik Geliri Açıklaması"
   },
   {
@@ -693,17 +750,55 @@
    "kanal": "Tale by ifeanyi ",
    "kanal_id": "UCM3tZ8qgSR7IADGJP1ozV2Q",
    "ulke": "",
-   "abone": 484,
-   "izlenme": 53521,
-   "kat": 110.6,
-   "saatlik": 130,
+   "abone": 489,
+   "izlenme": 54238,
+   "kat": 110.9,
+   "saatlik": 125,
    "yayin_ts": "2026-12-13T12:58:45Z",
    "konu": "Para hikâyeleri",
    "etki": "",
    "sure": 807,
    "ilk": "2026-12-28T19:01:29+00:00",
-   "normal": 9008,
+   "normal": 9168,
    "tr": "Milyarder Olduğunu Bilmeden Hamile Karısını Terk Etti! | Uzun Metrajlı Film"
+  },
+  {
+   "id": "N-enINvn7lc",
+   "baslik": "5 Money Moves You Might Regret Not Making Before December 31",
+   "kapak": "https://i.ytimg.com/vi/N-enINvn7lc/mqdefault.jpg",
+   "kanal": "Popular Planning",
+   "kanal_id": "UCRqa2R-x5E7KmI_FO0NUqBg",
+   "ulke": "US",
+   "abone": 236,
+   "izlenme": 32640,
+   "kat": 138.3,
+   "saatlik": 171,
+   "yayin_ts": "2026-12-23T17:23:19Z",
+   "konu": "Emeklilik ve miras",
+   "etki": "",
+   "sure": 797,
+   "ilk": "2026-12-31T16:25:15+00:00",
+   "normal": 252,
+   "tr": "31 Aralık'tan Önce Yapmadığınıza Pişman Olabileceğiniz 5 Para Hareketi"
+  },
+  {
+   "id": "XisAZQi5QGc",
+   "baslik": "Anthropic Pays $18K/Month for AI Research, No PhD Needed #shorts",
+   "kapak": "https://i.ytimg.com/vi/XisAZQi5QGc/mqdefault.jpg",
+   "kanal": "Gary Knows AI",
+   "kanal_id": "UCo1CoVPjuhfRKo7T_stfSjQ",
+   "ulke": "US",
+   "abone": 2950,
+   "izlenme": 55819,
+   "kat": 18.9,
+   "saatlik": 1243,
+   "yayin_ts": "2026-12-29T19:30:37Z",
+   "konu": "Yapay zekâ ve para",
+   "etki": "karma",
+   "sure": 22,
+   "ilk": "2026-12-31T16:25:15+00:00",
+   "normal": 2263,
+   "tr": "Anthropic Yapay Zeka Araştırmaları İçin Ayda 18 Bin Dolar Ödüyor, Doktoraya Gerek Yok #shorts"
   },
   {
    "id": "dpPjjR9RvMk",
@@ -712,16 +807,16 @@
    "kanal": "Retirement Value",
    "kanal_id": "UC7DAkLu1nn5nxRYCGmTiScg",
    "ulke": "US",
-   "abone": 357,
-   "izlenme": 34413,
-   "kat": 96.4,
-   "saatlik": 181,
+   "abone": 373,
+   "izlenme": 35541,
+   "kat": 95.3,
+   "saatlik": 166,
    "yayin_ts": "2026-12-22T18:03:23Z",
    "konu": "Emeklilik ve miras",
    "etki": "",
    "sure": 692,
    "ilk": "2026-12-28T19:01:29+00:00",
-   "normal": 1120,
+   "normal": 837,
    "tr": "Paranızın Hayatınızın Geri Kalanında Yeteceğine Dair 7 İşaret"
   },
   {
@@ -732,15 +827,14 @@
    "kanal_id": "UCl3YZhorfAih_JzO_dWLGqg",
    "ulke": "US",
    "abone": 85800,
-   "izlenme": 305027,
+   "izlenme": 305551,
    "kat": 3.6,
-   "saatlik": 526,
+   "saatlik": 506,
    "yayin_ts": "2026-12-06T12:00:36Z",
    "konu": "Para hikâyeleri",
    "etki": "",
    "sure": 173,
    "ilk": "2026-12-24T08:30:14+00:00",
-   "normal": 27766,
    "tr": "Milyar Dolarlık Bir İmparatorluk Kurdu, Sonra Zenginliğin Gerçek Anlamını Öğrendi #aile #dostluk"
   },
   {
@@ -750,16 +844,15 @@
    "kanal": "Coach Pete",
    "kanal_id": "UCb51N0iB3VT9K88pEN8RA7Q",
    "ulke": "US",
-   "abone": 210,
-   "izlenme": 34927,
-   "kat": 166.3,
-   "saatlik": 56,
+   "abone": 211,
+   "izlenme": 34935,
+   "kat": 165.6,
+   "saatlik": 54,
    "yayin_ts": "2026-12-04T18:00:36Z",
    "konu": "Emeklilik ve miras",
    "etki": "",
    "sure": 915,
    "ilk": "2026-12-25T15:43:58+00:00",
-   "normal": 64,
    "tr": "62 Yaşımda 1 Milyon Dolarla Emekli Oldum, Şimdi Pişmanım. İşte Nedeni.."
   },
   {
@@ -769,16 +862,15 @@
    "kanal": "Smart Money Steps",
    "kanal_id": "UCYuuX6C4xL_NlgmdUcEwKBw",
    "ulke": "",
-   "abone": 395,
-   "izlenme": 31171,
-   "kat": 78.9,
-   "saatlik": 190,
+   "abone": 404,
+   "izlenme": 31632,
+   "kat": 78.3,
+   "saatlik": 168,
    "yayin_ts": "2026-12-23T20:02:22Z",
    "konu": "Emeklilik ve miras",
    "etki": "",
    "sure": 96,
    "ilk": "2026-12-29T16:32:18+00:00",
-   "normal": 1334,
    "tr": "📋2027 için bilmeniz gereken 8 emeklilik kuralı."
   },
   {
@@ -789,15 +881,14 @@
    "kanal_id": "UC0ycS914YHMJ8ixBR_degBA",
    "ulke": "US",
    "abone": 268,
-   "izlenme": 32712,
+   "izlenme": 32736,
    "kat": 122.1,
-   "saatlik": 52,
+   "saatlik": 50,
    "yayin_ts": "2026-12-04T13:53:42Z",
    "konu": "Emeklilik ve miras",
    "etki": "",
    "sure": 706,
    "ilk": "2026-12-24T08:30:14+00:00",
-   "normal": 131,
    "tr": "Sosyal Güvenlik Tahminimi Kontrol Ederken Bayılmak üzereyim"
   },
   {
@@ -807,16 +898,15 @@
    "kanal": "Compound Interest",
    "kanal_id": "UCRhGyTIK7mAW8_ioeNBKXEQ",
    "ulke": "",
-   "abone": 4410,
-   "izlenme": 93694,
+   "abone": 4420,
+   "izlenme": 93702,
    "kat": 21.2,
-   "saatlik": 114,
+   "saatlik": 110,
    "yayin_ts": "2026-11-26T08:00:29Z",
    "konu": "Yatırım",
    "etki": "",
    "sure": 39,
    "ilk": "2026-12-24T08:30:14+00:00",
-   "normal": 408,
    "tr": "\"Altın Sizi ASLA Zengin Etmeyecek\" - Warren Buffett #yatırım #zenginlik"
   },
   {
@@ -827,9 +917,9 @@
    "kanal_id": "UCuo7iQC6soA3ExG4IMMZC8g",
    "ulke": "US",
    "abone": 23600,
-   "izlenme": 128385,
+   "izlenme": 128422,
    "kat": 5.4,
-   "saatlik": 297,
+   "saatlik": 281,
    "yayin_ts": "2026-12-12T15:39:26Z",
    "konu": "Emeklilik ve miras",
    "etki": "",
@@ -844,16 +934,52 @@
    "kanal": "Due on the First",
    "kanal_id": "UClMHtRPoWlnEGrRjzNfskyg",
    "ulke": "US",
-   "abone": 893,
-   "izlenme": 34471,
+   "abone": 894,
+   "izlenme": 34500,
    "kat": 38.6,
-   "saatlik": 132,
+   "saatlik": 121,
    "yayin_ts": "2026-12-19T18:30:16Z",
    "konu": "Emeklilik ve miras",
    "etki": "",
    "sure": 1181,
    "ilk": "2026-12-24T08:30:14+00:00",
    "tr": "62'ye Karşı 70'de Sosyal Güvenlik: İkiz Kardeşler Zor Yolu Buldu | Hayatınız Her Düzeyde"
+  },
+  {
+   "id": "4jROZSHg2sg",
+   "baslik": "4 KEY RETIREMENT AGES: 62, 65, 67, 70",
+   "kapak": "https://i.ytimg.com/vi/4jROZSHg2sg/mqdefault.jpg",
+   "kanal": "Financial Province",
+   "kanal_id": "UCar2klsLRGW036E7swg-s4A",
+   "ulke": "CA",
+   "abone": 3610,
+   "izlenme": 39003,
+   "kat": 10.8,
+   "saatlik": 531,
+   "yayin_ts": "2026-12-28T15:00:45Z",
+   "konu": "Emeklilik ve miras",
+   "etki": "",
+   "sure": 10,
+   "ilk": "2026-12-31T16:25:15+00:00",
+   "tr": "4 ÖNEMLİ EMEKLİLİK YAŞI: 62, 65, 67, 70"
+  },
+  {
+   "id": "DMnnLZaYpTc",
+   "baslik": "Stop Asking AI Questions. Give It a Job. #Shorts",
+   "kapak": "https://i.ytimg.com/vi/DMnnLZaYpTc/mqdefault.jpg",
+   "kanal": "The AI Business Ledger",
+   "kanal_id": "UC8ZDtdqbDZBjq0n9Ygkg4Eg",
+   "ulke": "SE",
+   "abone": 8300,
+   "izlenme": 55315,
+   "kat": 6.7,
+   "saatlik": 466,
+   "yayin_ts": "2026-12-26T17:48:07Z",
+   "konu": "Yapay zekâ ve para",
+   "etki": "karma",
+   "sure": 44,
+   "ilk": "2026-12-31T16:25:15+00:00",
+   "tr": "Yapay Zeka Soruları Sormayı Durdurun. Ona bir iş ver. #Şort"
   },
   {
    "id": "Do7A_SDiQxM",
@@ -863,9 +989,9 @@
    "kanal_id": "UCUM-YejemJE8bsFy6kyofOA",
    "ulke": "US",
    "abone": 2940,
-   "izlenme": 58663,
+   "izlenme": 58675,
    "kat": 20.0,
-   "saatlik": 103,
+   "saatlik": 99,
    "yayin_ts": "2026-12-06T23:00:21Z",
    "konu": "Emeklilik ve miras",
    "etki": "",
@@ -874,16 +1000,34 @@
    "tr": "53 Yaşımda Yaşadığım Olay Emeklilik Planlarımı Tamamen Değiştirdi"
   },
   {
+   "id": "vKfGfwykqBg",
+   "baslik": "🚨 Move These 4 Assets Before Your Spouse Passes (Or the CRA Can Take 44%)",
+   "kapak": "https://i.ytimg.com/vi/vKfGfwykqBg/mqdefault.jpg",
+   "kanal": "Retirement with Mike",
+   "kanal_id": "UCs05CVPO4vmAoEnFZMgUL7g",
+   "ulke": "CA",
+   "abone": 11200,
+   "izlenme": 94118,
+   "kat": 8.4,
+   "saatlik": 140,
+   "yayin_ts": "2026-12-03T18:01:03Z",
+   "konu": "Emeklilik ve miras",
+   "etki": "",
+   "sure": 770,
+   "ilk": "2026-12-24T08:30:14+00:00",
+   "tr": "🚨 Eşiniz Vefat Etmeden Bu 4 Varlığı Taşıyın (Ya Da CRA %44 Alabilir)"
+  },
+  {
    "id": "LtKgMo5qjC8",
    "baslik": "The Exact IRA Balance Where RMDs Become a Problem",
    "kapak": "https://i.ytimg.com/vi/LtKgMo5qjC8/mqdefault.jpg",
    "kanal": "John A. Rojas, CFP®",
    "kanal_id": "UCTLBY1x_LkdbJrwk_SSB_Mg",
    "ulke": "US",
-   "abone": 1820,
-   "izlenme": 40765,
-   "kat": 22.4,
-   "saatlik": 121,
+   "abone": 1830,
+   "izlenme": 41249,
+   "kat": 22.5,
+   "saatlik": 114,
    "yayin_ts": "2026-12-16T15:00:19Z",
    "konu": "Emeklilik ve miras",
    "etki": "",
@@ -899,53 +1043,17 @@
    "kanal": "Lena Armuth, CFP®",
    "kanal_id": "UCFCjA_dBqYExGcTQGMjCK_Q",
    "ulke": "US",
-   "abone": 17600,
-   "izlenme": 79932,
-   "kat": 4.5,
-   "saatlik": 329,
+   "abone": 17900,
+   "izlenme": 82378,
+   "kat": 4.6,
+   "saatlik": 309,
    "yayin_ts": "2026-12-20T13:30:33Z",
    "konu": "Emeklilik ve miras",
    "etki": "",
    "sure": 769,
    "ilk": "2026-12-24T08:30:14+00:00",
-   "normal": 17170,
+   "normal": 17197,
    "tr": "61 Yaşında 1,4 Milyon Dolar Tasarruf Edildi. Şimdi Emekli Olmak Yeterli mi?"
-  },
-  {
-   "id": "vKfGfwykqBg",
-   "baslik": "🚨 Move These 4 Assets Before Your Spouse Passes (Or the CRA Can Take 44%)",
-   "kapak": "https://i.ytimg.com/vi/vKfGfwykqBg/mqdefault.jpg",
-   "kanal": "Retirement with Mike",
-   "kanal_id": "UCs05CVPO4vmAoEnFZMgUL7g",
-   "ulke": "CA",
-   "abone": 10900,
-   "izlenme": 84141,
-   "kat": 7.7,
-   "saatlik": 130,
-   "yayin_ts": "2026-12-03T18:01:03Z",
-   "konu": "Emeklilik ve miras",
-   "etki": "",
-   "sure": 770,
-   "ilk": "2026-12-24T08:30:14+00:00",
-   "tr": "🚨 Eşiniz Vefat Etmeden Bu 4 Varlığı Taşıyın (Ya Da CRA %44 Alabilir)"
-  },
-  {
-   "id": "LBmYcfS4fC0",
-   "baslik": "TURN CLAUDE INTO A $2K/MONTH AI BUSINESS #ai #sidehustle",
-   "kapak": "https://i.ytimg.com/vi/LBmYcfS4fC0/mqdefault.jpg",
-   "kanal": "Bruno Souza",
-   "kanal_id": "UCwrOSDW1Rt41sUqCGh85caw",
-   "ulke": "US",
-   "abone": 11900,
-   "izlenme": 42638,
-   "kat": 3.6,
-   "saatlik": 635,
-   "yayin_ts": "2026-12-27T21:00:35Z",
-   "konu": "Yapay zekâ ve para",
-   "etki": "karma",
-   "sure": 112,
-   "ilk": "2026-12-30T16:06:21+00:00",
-   "tr": ""
   },
   {
    "id": "G-CfERYC93E",
@@ -954,16 +1062,34 @@
    "kanal": "Kathryn Anne Edwards",
    "kanal_id": "UC-L8bPaJ_aJznCLLtUHxnLA",
    "ulke": "",
-   "abone": 10400,
-   "izlenme": 36907,
-   "kat": 3.5,
-   "saatlik": 708,
+   "abone": 10500,
+   "izlenme": 48743,
+   "kat": 4.6,
+   "saatlik": 638,
    "yayin_ts": "2026-12-28T12:00:04Z",
    "konu": "Emeklilik ve miras",
    "etki": "",
    "sure": 183,
    "ilk": "2026-12-30T16:06:21+00:00",
-   "tr": ""
+   "tr": "Sosyal Güvenlik Bitmeyecek. İşte Nedeni."
+  },
+  {
+   "id": "LBmYcfS4fC0",
+   "baslik": "TURN CLAUDE INTO A $2K/MONTH AI BUSINESS #ai #sidehustle",
+   "kapak": "https://i.ytimg.com/vi/LBmYcfS4fC0/mqdefault.jpg",
+   "kanal": "Bruno Souza",
+   "kanal_id": "UCwrOSDW1Rt41sUqCGh85caw",
+   "ulke": "US",
+   "abone": 12400,
+   "izlenme": 52067,
+   "kat": 4.2,
+   "saatlik": 570,
+   "yayin_ts": "2026-12-27T21:00:35Z",
+   "konu": "Yapay zekâ ve para",
+   "etki": "karma",
+   "sure": 112,
+   "ilk": "2026-12-30T16:06:21+00:00",
+   "tr": "CLAUDE'U AYDA 2 BİN DOLARLIK BİR AI İŞİNE DÖNÜŞTÜRÜN #ai #sidehustle"
   },
   {
    "id": "L5swiI-mrjw",
@@ -972,10 +1098,10 @@
    "kanal": "40 North Finances",
    "kanal_id": "UCW9KwvlJNvaVV7GxEb9MTjw",
    "ulke": "US",
-   "abone": 28900,
-   "izlenme": 87280,
+   "abone": 29000,
+   "izlenme": 87661,
    "kat": 3.0,
-   "saatlik": 201,
+   "saatlik": 191,
    "yayin_ts": "2026-12-12T13:57:25Z",
    "konu": "Emeklilik ve miras",
    "etki": "",
@@ -991,9 +1117,9 @@
    "kanal_id": "UCctC9AoIMyRmXylrC9fyIDA",
    "ulke": "US",
    "abone": 10300,
-   "izlenme": 66413,
-   "kat": 6.4,
-   "saatlik": 86,
+   "izlenme": 66487,
+   "kat": 6.5,
+   "saatlik": 84,
    "yayin_ts": "2026-11-28T14:00:26Z",
    "konu": "Emeklilik ve miras",
    "etki": "",
@@ -1009,9 +1135,9 @@
    "kanal_id": "UCfxjndmxWEiUqj9I2Y8UODw",
    "ulke": "",
    "abone": 17300,
-   "izlenme": 62576,
+   "izlenme": 62634,
    "kat": 3.6,
-   "saatlik": 79,
+   "saatlik": 77,
    "yayin_ts": "2026-11-27T15:54:00Z",
    "konu": "Para hikâyeleri",
    "etki": "",
@@ -1025,11 +1151,11 @@
    "id": "UCM3tZ8qgSR7IADGJP1ozV2Q",
    "ad": "Tale by ifeanyi ",
    "ulke": "",
-   "abone": 484,
+   "abone": 489,
    "kapak": "https://yt3.ggpht.com/XymhWq8UDuttBL__KE-FWNbvBYwpUDYWxP3FESEWAIJ2bwOFrWRXboUtDOD3Ysmp4BiPH_whLZo=s88-c-k-c0x00ffffff-no-rj",
-   "yas_gun": 1690,
+   "yas_gun": 1691,
    "video_sayisi": 6,
-   "normal": 9008,
+   "normal": 9168,
    "finans_payi": 1.0,
    "son30": 5,
    "shorts": false,
@@ -1040,11 +1166,11 @@
    "id": "UCIw-a-mUtuzo4Fy7g1L9Irg",
    "ad": "Ryan Rinehart",
    "ulke": "",
-   "abone": 3180,
+   "abone": 3210,
    "kapak": "https://yt3.ggpht.com/3X__VNbgQG_D8V_PPnk67xOBZsi7B4Dh0XwYTE9cHPrdkKGnBRwTR_b5Qt_Jluw0kGZVY1qR=s88-c-k-c0x00ffffff-no-rj",
-   "yas_gun": 1736,
+   "yas_gun": 1737,
    "video_sayisi": 64,
-   "normal": 15826,
+   "normal": 15902,
    "finans_payi": 1.0,
    "son30": 5,
    "shorts": false,
@@ -1055,11 +1181,11 @@
    "id": "UCf0K0ZCxQ14bECPzKtlBykw",
    "ad": "Redhawk Media Group",
    "ulke": "US",
-   "abone": 7410,
+   "abone": 7430,
    "kapak": "https://yt3.ggpht.com/GLRpDFc-gqPm8Beeie6Zul--VzW1XHIgEjwGW_0LZrshwLQXHD92H2a7Nx7ajLoiwHxFd4Rxuw=s88-c-k-c0x00ffffff-no-rj",
-   "yas_gun": 3466,
+   "yas_gun": 3467,
    "video_sayisi": 547,
-   "normal": 10812,
+   "normal": 10816,
    "finans_payi": 0.77,
    "son30": 4,
    "shorts": false,
@@ -1070,11 +1196,11 @@
    "id": "UCFCjA_dBqYExGcTQGMjCK_Q",
    "ad": "Lena Armuth, CFP®",
    "ulke": "US",
-   "abone": 17600,
+   "abone": 17900,
    "kapak": "https://yt3.ggpht.com/CC1k6AgwO4zASV1bNA6swOby2G6Tzptl1Jz9dle0WuzRM_j_xsqmLOpJ-IHykFtGKL_3ps4jwA=s88-c-k-c0x00ffffff-no-rj",
-   "yas_gun": 5291,
+   "yas_gun": 5292,
    "video_sayisi": 51,
-   "normal": 17170,
+   "normal": 17197,
    "finans_payi": 0.97,
    "son30": 3,
    "shorts": false,
@@ -1087,9 +1213,9 @@
    "ulke": "US",
    "abone": 14600,
    "kapak": "https://yt3.ggpht.com/wlvqIi__jRVBiaEs_y2pnx34rHhAKkWKmKyO-LHu1r0EpEBRY9bYQyOOzTrDecRQekjWUfuZrg=s88-c-k-c0x00ffffff-no-rj",
-   "yas_gun": 1072,
+   "yas_gun": 1073,
    "video_sayisi": 237,
-   "normal": 8307,
+   "normal": 8310,
    "finans_payi": 0.87,
    "son30": 7,
    "shorts": false,
@@ -1098,296 +1224,6 @@
   }
  ],
  "alanlar": {
-  "Social Security (ABD emekli maaşı)": {
-   "seviye": "bos",
-   "pay": 0.6263301212488827,
-   "toplam": 8464078,
-   "video": 25,
-   "buyuk": 2,
-   "yeniler": [
-    {
-     "kanal_id": "UCVQR7ifVgxXieUWurSh96zw",
-     "kanal": "American Notice",
-     "izl": 1773647
-    },
-    {
-     "kanal_id": "UC4tSL00Wf8w-_LTU_NLklfA",
-     "kanal": "SilverLedger",
-     "izl": 1443510
-    },
-    {
-     "kanal_id": "UCP2crHArSBy_I91Pz4TBQjw",
-     "kanal": "The Wealthy Stick",
-     "izl": 727385
-    },
-    {
-     "kanal_id": "UCFCjA_dBqYExGcTQGMjCK_Q",
-     "kanal": "Lena Armuth, CFP®",
-     "izl": 631511
-    }
-   ],
-   "ts": "2026-12-24T08:46:09+00:00"
-  },
-  "Emeklilik planı": {
-   "seviye": "bos",
-   "pay": 0.5809439425256929,
-   "toplam": 729091,
-   "video": 25,
-   "buyuk": 0,
-   "yeniler": [
-    {
-     "kanal_id": "UCo1RMomzQl5EogHKm2JgT3g",
-     "kanal": "Wealth With Dippak",
-     "izl": 136551
-    },
-    {
-     "kanal_id": "UCy5k9Vwoug-45UZqlcYb1Sg",
-     "kanal": "Making Money Podcast",
-     "izl": 101905
-    },
-    {
-     "kanal_id": "UCFCjA_dBqYExGcTQGMjCK_Q",
-     "kanal": "Lena Armuth, CFP®",
-     "izl": 32392
-    },
-    {
-     "kanal_id": "UCjPRA3ok3_7rPsq0e0t-qcQ",
-     "kanal": "Money with Aicorp",
-     "izl": 24748
-    }
-   ],
-   "ts": "2026-12-24T08:46:09+00:00"
-  },
-  "Erken emeklilik": {
-   "seviye": "doymus",
-   "pay": 0.1393265717816115,
-   "toplam": 5874687,
-   "video": 25,
-   "buyuk": 3,
-   "yeniler": [
-    {
-     "kanal_id": "UCFCjA_dBqYExGcTQGMjCK_Q",
-     "kanal": "Lena Armuth, CFP®",
-     "izl": 239839
-    },
-    {
-     "kanal_id": "UCNLunbmcS0cZ_KTq-kt5zGQ",
-     "kanal": "AugSauce",
-     "izl": 152454
-    },
-    {
-     "kanal_id": "UCcvhqMR89xTuRw_xrZuUQxQ",
-     "kanal": "Think It Plan It Do It Now",
-     "izl": 121753
-    },
-    {
-     "kanal_id": "UCVxVd_khqBldHAR0i02Rnjg",
-     "kanal": "Retire Early with Mark, CFP®, MSFP",
-     "izl": 97387
-    }
-   ],
-   "ts": "2026-12-24T08:46:09+00:00"
-  },
-  "Milyarder hikâyeleri": {
-   "seviye": "bos",
-   "pay": 0.79736790703593,
-   "toplam": 8872331,
-   "video": 25,
-   "buyuk": 3,
-   "yeniler": [
-    {
-     "kanal_id": "UC3Oki1TuorOJuXXM8bgmpGg",
-     "kanal": "Behind The Empire",
-     "izl": 2019073
-    },
-    {
-     "kanal_id": "UCwTW1lSnUxW6HqRIXHbf5Vw",
-     "kanal": "We Storytellers ",
-     "izl": 1029943
-    },
-    {
-     "kanal_id": "UCwBQ9mQY8lVMZln2f4q6cJg",
-     "kanal": "StarKiss Drama",
-     "izl": 799022
-    },
-    {
-     "kanal_id": "UCaI2H7uN90bmQ1RN3WMbzww",
-     "kanal": "Teens maze ",
-     "izl": 756798
-    }
-   ],
-   "ts": "2026-12-24T08:46:09+00:00"
-  },
-  "Emeklilik hesapları (401k, IRA)": {
-   "seviye": "orta",
-   "pay": 0.3404018068806724,
-   "toplam": 2847338,
-   "video": 25,
-   "buyuk": 4,
-   "yeniler": [
-    {
-     "kanal_id": "UCCjcoABiqKvFqwHdYCFaiog",
-     "kanal": "The American Ledger",
-     "izl": 540027
-    },
-    {
-     "kanal_id": "UC9i26XUfeM2eUQ8vD3qXM_w",
-     "kanal": "Ox Talks",
-     "izl": 289773
-    },
-    {
-     "kanal_id": "UC7xl2NDiJbEtUCUm39IZKqg",
-     "kanal": "Stars & Stripes Politics",
-     "izl": 46450
-    },
-    {
-     "kanal_id": "UCmy4IPCDMvnukyPdjIDlnwA",
-     "kanal": "Cole Krilich",
-     "izl": 23721
-    }
-   ],
-   "ts": "2026-12-24T08:46:09+00:00"
-  },
-  "Ömür boyu gelir (annuity)": {
-   "seviye": "bos",
-   "pay": 0.5528555401052503,
-   "toplam": 483989,
-   "video": 25,
-   "buyuk": 0,
-   "yeniler": [
-    {
-     "kanal_id": "UC1jX4CQhmY2Px_mp5ksT2AQ",
-     "kanal": "RetireWizard",
-     "izl": 80292
-    },
-    {
-     "kanal_id": "UCAWrQ4njUx8iK5YtZHtT03g",
-     "kanal": "Wisdom of Wealth India",
-     "izl": 42099
-    },
-    {
-     "kanal_id": "UCLMx1eZWY-LDeyIWCwYu15Q",
-     "kanal": "PFRDA",
-     "izl": 41342
-    },
-    {
-     "kanal_id": "UC0vc_5dF6RVDBb1PDiC4-Ow",
-     "kanal": "Retirement Income for Geniuses",
-     "izl": 33450
-    }
-   ],
-   "ts": "2026-12-24T08:46:09+00:00"
-  },
-  "Miras ve servet aktarımı": {
-   "seviye": "orta",
-   "pay": 0.49495832425445363,
-   "toplam": 2372723,
-   "video": 25,
-   "buyuk": 0,
-   "yeniler": [
-    {
-     "kanal_id": "UCkLSgSnRfZ1I5-yLeu4OCNw",
-     "kanal": "Ray Fong",
-     "izl": 729252
-    },
-    {
-     "kanal_id": "UCH64VjPgnBJ2_Qiee5bJSgQ",
-     "kanal": "Health Fact Doctor",
-     "izl": 162156
-    },
-    {
-     "kanal_id": "UCW70v0xi2xtsjH_40tiO7Pw",
-     "kanal": "Chen Wey",
-     "izl": 96606
-    },
-    {
-     "kanal_id": "UC7W9iYzksxVgW9S46n-LTHQ",
-     "kanal": "Law Mother | Asset Protection & Wealth",
-     "izl": 36052
-    }
-   ],
-   "ts": "2026-12-24T08:46:09+00:00"
-  },
-  "Yapay zekâ ve işler": {
-   "seviye": "bos",
-   "pay": 0.6413741840649833,
-   "toplam": 6709174,
-   "video": 25,
-   "buyuk": 3,
-   "yeniler": [
-    {
-     "kanal_id": "UCLepk6Fs8qpz00Vzqz1J64A",
-     "kanal": "informo",
-     "izl": 941483
-    },
-    {
-     "kanal_id": "UCbPYT3-rSGVuMt7RLyABUGg",
-     "kanal": "Rich Logic",
-     "izl": 936070
-    },
-    {
-     "kanal_id": "UCnG1BiJzms0Sp544P9qNwVg",
-     "kanal": "Ai news guy",
-     "izl": 573649
-    },
-    {
-     "kanal_id": "UCUeOHz532yoiWKcfH7gDlvg",
-     "kanal": "The Beyond Tomorrow Podcast with Julian Issa",
-     "izl": 425753
-    }
-   ],
-   "ts": "2026-12-24T08:46:09+00:00"
-  },
-  "Altın ve gümüş": {
-   "seviye": "orta",
-   "pay": 0.3802631527862437,
-   "toplam": 3863535,
-   "video": 25,
-   "buyuk": 0,
-   "yeniler": [
-    {
-     "kanal_id": "UCwR8KKJh6eSy9ePbJSoBZqA",
-     "kanal": "Nirav Panchmatia ",
-     "izl": 914900
-    },
-    {
-     "kanal_id": "UC3KDrHPz9ZI0xqI7EX20ubA",
-     "kanal": "Finance by Divya",
-     "izl": 554260
-    }
-   ],
-   "ts": "2026-12-24T08:46:09+00:00"
-  },
-  "Milyoner alışkanlıkları": {
-   "seviye": "bos",
-   "pay": 0.6551784366498761,
-   "toplam": 2209972,
-   "video": 25,
-   "buyuk": 1,
-   "yeniler": [
-    {
-     "kanal_id": "UChWHjja3dWpvEhqv-o40Vkg",
-     "kanal": "Kaylee Wonder",
-     "izl": 474764
-    },
-    {
-     "kanal_id": "UCLYazJHKeB2S6mcoXivDQ6g",
-     "kanal": "VishalFinEdge",
-     "izl": 210075
-    },
-    {
-     "kanal_id": "UCQ2FXX2BAGWmoYeg3T1rawQ",
-     "kanal": "YOUR TUTOR CORNER",
-     "izl": 169410
-    },
-    {
-     "kanal_id": "UCBVEbR7ZeqathxgavkCtkOg",
-     "kanal": "xressle30",
-     "izl": 132466
-    }
-   ],
-   "ts": "2026-12-24T08:46:09+00:00"
-  },
   "Yapay zekâyla para kazanma": {
    "seviye": "doymus",
    "pay": 0.11571681567321875,
@@ -1684,6 +1520,285 @@
     }
    ],
    "ts": "2026-12-26T14:55:17+00:00"
+  },
+  "Emeklilik planı": {
+   "seviye": "bos",
+   "pay": 0.6659947133820884,
+   "toplam": 1670255,
+   "video": 25,
+   "buyuk": 2,
+   "yeniler": [
+    {
+     "kanal_id": "UCIh9LZ2IRh2gZe7Rps3sw6g",
+     "kanal": "RiseOrRegret",
+     "izl": 531981
+    },
+    {
+     "kanal_id": "UCo1RMomzQl5EogHKm2JgT3g",
+     "kanal": "Wealth With Dippak",
+     "izl": 268105
+    },
+    {
+     "kanal_id": "UCy5k9Vwoug-45UZqlcYb1Sg",
+     "kanal": "Making Money Podcast",
+     "izl": 116216
+    },
+    {
+     "kanal_id": "UCaYh3o2CrQOv5aMP-Pny8mA",
+     "kanal": "Wattle Partners",
+     "izl": 40891
+    }
+   ],
+   "ts": "2026-12-31T16:25:15+00:00"
+  },
+  "Social Security (ABD emekli maaşı)": {
+   "seviye": "bos",
+   "pay": 0.7409764028642009,
+   "toplam": 10319388,
+   "video": 25,
+   "buyuk": 1,
+   "yeniler": [
+    {
+     "kanal_id": "UCVQR7ifVgxXieUWurSh96zw",
+     "kanal": "American Notice",
+     "izl": 1797021
+    },
+    {
+     "kanal_id": "UC4tSL00Wf8w-_LTU_NLklfA",
+     "kanal": "SilverLedger",
+     "izl": 1453295
+    },
+    {
+     "kanal_id": "UCFCjA_dBqYExGcTQGMjCK_Q",
+     "kanal": "Lena Armuth, CFP®",
+     "izl": 1328639
+    },
+    {
+     "kanal_id": "UCUM-YejemJE8bsFy6kyofOA",
+     "kanal": "W Marc Watts",
+     "izl": 843139
+    }
+   ],
+   "ts": "2026-12-31T16:25:15+00:00"
+  },
+  "Yapay zekâ ve işler": {
+   "seviye": "orta",
+   "pay": 0.47573792083653166,
+   "toplam": 9628709,
+   "video": 25,
+   "buyuk": 5,
+   "yeniler": [
+    {
+     "kanal_id": "UCLepk6Fs8qpz00Vzqz1J64A",
+     "kanal": "informo",
+     "izl": 1103771
+    },
+    {
+     "kanal_id": "UCnG1BiJzms0Sp544P9qNwVg",
+     "kanal": "Ai news guy",
+     "izl": 635808
+    },
+    {
+     "kanal_id": "UCtKGsrmH0TbM_1xrvaqyfrg",
+     "kanal": "Clear Tomorrow",
+     "izl": 622374
+    },
+    {
+     "kanal_id": "UCUeOHz532yoiWKcfH7gDlvg",
+     "kanal": "The Beyond Tomorrow Podcast with Julian Issa",
+     "izl": 503560
+    }
+   ],
+   "ts": "2026-12-31T16:25:15+00:00"
+  },
+  "Milyoner alışkanlıkları": {
+   "seviye": "bos",
+   "pay": 0.5827061437108108,
+   "toplam": 4331226,
+   "video": 25,
+   "buyuk": 2,
+   "yeniler": [
+    {
+     "kanal_id": "UChWHjja3dWpvEhqv-o40Vkg",
+     "kanal": "Kaylee Wonder",
+     "izl": 597751
+    },
+    {
+     "kanal_id": "UCLYazJHKeB2S6mcoXivDQ6g",
+     "kanal": "VishalFinEdge",
+     "izl": 428416
+    },
+    {
+     "kanal_id": "UCL8kCRPq0j4wZAHOGk8lWIg",
+     "kanal": "MotivationalGyaan ",
+     "izl": 302887
+    },
+    {
+     "kanal_id": "UCa2tqFlRQ6hx4GBPBI_WWvg",
+     "kanal": "Pod Dope",
+     "izl": 201679
+    }
+   ],
+   "ts": "2026-12-31T16:25:15+00:00"
+  },
+  "Ömür boyu gelir (annuity)": {
+   "seviye": "bos",
+   "pay": 0.9642906595797173,
+   "toplam": 8536254,
+   "video": 25,
+   "buyuk": 1,
+   "yeniler": [
+    {
+     "kanal_id": "UCVQR7ifVgxXieUWurSh96zw",
+     "kanal": "American Notice",
+     "izl": 7431543
+    },
+    {
+     "kanal_id": "UCLMx1eZWY-LDeyIWCwYu15Q",
+     "kanal": "PFRDA",
+     "izl": 419700
+    },
+    {
+     "kanal_id": "UC1jX4CQhmY2Px_mp5ksT2AQ",
+     "kanal": "RetireWizard",
+     "izl": 91834
+    },
+    {
+     "kanal_id": "UCMPoIkyXLUaya6CntuYYQHA",
+     "kanal": "CA Niraj Dugar | Holistic Prime Wealth",
+     "izl": 66485
+    }
+   ],
+   "ts": "2026-12-31T16:25:15+00:00"
+  },
+  "Erken emeklilik": {
+   "seviye": "orta",
+   "pay": 0.3807161629517836,
+   "toplam": 3963651,
+   "video": 25,
+   "buyuk": 3,
+   "yeniler": [
+    {
+     "kanal_id": "UCFCjA_dBqYExGcTQGMjCK_Q",
+     "kanal": "Lena Armuth, CFP®",
+     "izl": 343493
+    },
+    {
+     "kanal_id": "UCNOWw8aSICsAnigrWlIj4yA",
+     "kanal": "Eric at The PeakFP",
+     "izl": 306897
+    },
+    {
+     "kanal_id": "UC3JSfV8-K_ns4XI3uqfbrCQ",
+     "kanal": "ThisOrThat with Bhartendra",
+     "izl": 192382
+    },
+    {
+     "kanal_id": "UCNLunbmcS0cZ_KTq-kt5zGQ",
+     "kanal": "AugSauce",
+     "izl": 176031
+    }
+   ],
+   "ts": "2026-12-31T16:25:15+00:00"
+  },
+  "Milyarder hikâyeleri": {
+   "seviye": "bos",
+   "pay": 0.7417191584861664,
+   "toplam": 7539270,
+   "video": 25,
+   "buyuk": 3,
+   "yeniler": [
+    {
+     "kanal_id": "UC3Oki1TuorOJuXXM8bgmpGg",
+     "kanal": "Behind The Empire",
+     "izl": 2071864
+    },
+    {
+     "kanal_id": "UCwTW1lSnUxW6HqRIXHbf5Vw",
+     "kanal": "We Storytellers ",
+     "izl": 1344980
+    },
+    {
+     "kanal_id": "UCaI2H7uN90bmQ1RN3WMbzww",
+     "kanal": "Teens maze ",
+     "izl": 923888
+    },
+    {
+     "kanal_id": "UCdL3adiy6VzQhZ4fUi5SeUg",
+     "kanal": "FutureFrame STUDIO ",
+     "izl": 342179
+    }
+   ],
+   "ts": "2026-12-31T16:25:15+00:00"
+  },
+  "Miras ve servet aktarımı": {
+   "seviye": "orta",
+   "pay": 0.40478492626645174,
+   "toplam": 1044572,
+   "video": 25,
+   "buyuk": 0,
+   "yeniler": [
+    {
+     "kanal_id": "UCH64VjPgnBJ2_Qiee5bJSgQ",
+     "kanal": "Health Fact Doctor",
+     "izl": 171435
+    },
+    {
+     "kanal_id": "UCbAJdOx5803CD5Jca5Rw8VQ",
+     "kanal": "Wealth Mind",
+     "izl": 87094
+    },
+    {
+     "kanal_id": "UCkLSgSnRfZ1I5-yLeu4OCNw",
+     "kanal": "Ray Fong",
+     "izl": 47621
+    },
+    {
+     "kanal_id": "UC9IQwKsgmpMbrh8ZBG5qoiw",
+     "kanal": "Sarah Charlton",
+     "izl": 39896
+    }
+   ],
+   "ts": "2026-12-31T16:25:15+00:00"
+  },
+  "Emeklilik hesapları (401k, IRA)": {
+   "seviye": "bos",
+   "pay": 0.8461996434496005,
+   "toplam": 10171914,
+   "video": 25,
+   "buyuk": 5,
+   "yeniler": [
+    {
+     "kanal_id": "UCVQR7ifVgxXieUWurSh96zw",
+     "kanal": "American Notice",
+     "izl": 7431543
+    },
+    {
+     "kanal_id": "UCCjcoABiqKvFqwHdYCFaiog",
+     "kanal": "The American Ledger",
+     "izl": 566189
+    },
+    {
+     "kanal_id": "UC9i26XUfeM2eUQ8vD3qXM_w",
+     "kanal": "Ox Talks",
+     "izl": 289950
+    },
+    {
+     "kanal_id": "UCRguKWv6y9c00vnkoHmgC9w",
+     "kanal": "America Upfront",
+     "izl": 59092
+    }
+   ],
+   "ts": "2026-12-31T16:25:15+00:00"
+  },
+  "Altın ve gümüş": {
+   "seviye": "doymus",
+   "pay": 0.0,
+   "toplam": 4462261,
+   "video": 25,
+   "buyuk": 2,
+   "yeniler": [],
+   "ts": "2026-12-31T16:25:15+00:00"
   }
  }
 }

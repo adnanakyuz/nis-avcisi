@@ -1,192 +1,6 @@
 {
- "ts": "2026-12-30T16:06:15+00:00",
+ "ts": "2026-12-31T16:25:07+00:00",
  "firsat": {
-  "Educational Explainer Videos": {
-   "seviye": "orta",
-   "pay": 0.3485992119929708,
-   "toplam": 32977117,
-   "video": 25,
-   "buyuk": 6,
-   "yeniler": [
-    {
-     "kanal_id": "UCq2s56wXWEUKikTZg6xPwzw",
-     "kanal": "Viral GK Club",
-     "izl": 6921996
-    },
-    {
-     "kanal_id": "UCFgB3LMzLt1sMXVbtQLn5BQ",
-     "kanal": "Priya GK Study ",
-     "izl": 1264621
-    },
-    {
-     "kanal_id": "UCynnHVdfM9x9KY94oLIAVZQ",
-     "kanal": "study education with Bhaskar ",
-     "izl": 1181897
-    },
-    {
-     "kanal_id": "UCHfjRkE0ORecnVUMH2ibvDw",
-     "kanal": "Hagwow",
-     "izl": 906305
-    }
-   ],
-   "sorgu": "General Knowledge",
-   "tarih": "2026-12-24T08:30:05+00:00"
-  },
-  "Cannabis Cultivation Tutorials": {
-   "seviye": "orta",
-   "pay": 0.39213257724084255,
-   "toplam": 1034265,
-   "video": 25,
-   "buyuk": 0,
-   "yeniler": [
-    {
-     "kanal_id": "UCkaQ6B4TTFjZAeIYZM6_GyQ",
-     "kanal": "MalluGrowmie",
-     "izl": 140937
-    },
-    {
-     "kanal_id": "UCuGoIyNP8LFNPJgOwumDZ1g",
-     "kanal": "Otis Grows",
-     "izl": 76393
-    },
-    {
-     "kanal_id": "UCmxbWMNKxnIMjk2DzYr7cPQ",
-     "kanal": "The Cannabis Guide",
-     "izl": 33800
-    },
-    {
-     "kanal_id": "UCVKgJnSn8MJeRRwhEZGDKMw",
-     "kanal": "Green Library",
-     "izl": 33582
-    }
-   ],
-   "sorgu": "Cannabis Grow Guides",
-   "tarih": "2026-12-24T08:30:05+00:00"
-  },
-  "Manufacturing": {
-   "seviye": "bos",
-   "pay": 0.711965658114766,
-   "toplam": 43281957,
-   "video": 25,
-   "buyuk": 1,
-   "yeniler": [
-    {
-     "kanal_id": "UCMZkVGlGueD560yLjOu2NoQ",
-     "kanal": "Manufacturing World",
-     "izl": 7117282
-    },
-    {
-     "kanal_id": "UCScoio0hvhRE9Z-yFYKyE7g",
-     "kanal": "Fact Rice",
-     "izl": 4171238
-    },
-    {
-     "kanal_id": "UCECN3uttMdyAX0qkq2a__4w",
-     "kanal": "Dato Flash Explica",
-     "izl": 2734367
-    },
-    {
-     "kanal_id": "UC2kh3iCmixgCzrNpFD-aFfQ",
-     "kanal": "AI Spark",
-     "izl": 2265961
-    }
-   ],
-   "sorgu": "Industrial Process",
-   "tarih": "2026-12-24T08:30:05+00:00"
-  },
-  "Animation": {
-   "seviye": "orta",
-   "pay": 0.4151380389623023,
-   "toplam": 374819791,
-   "video": 25,
-   "buyuk": 1,
-   "yeniler": [
-    {
-     "kanal_id": "UCpzBGCKMx7ZH1csLCg--4tA",
-     "kanal": "Fact Me? Fact You!",
-     "izl": 48555007
-    },
-    {
-     "kanal_id": "UC1GTPAEts7Rda3-O6PmcFTw",
-     "kanal": "Oddlume",
-     "izl": 41804745
-    },
-    {
-     "kanal_id": "UCfh5zXxSnXqoYeNjRT0JSLQ",
-     "kanal": "Who Built It?",
-     "izl": 23982514
-    },
-    {
-     "kanal_id": "UCPva8zGUXCT1C02zbfWpzmg",
-     "kanal": "Hefferan Kapke",
-     "izl": 15510115
-    }
-   ],
-   "sorgu": "3D Animation",
-   "tarih": "2026-12-24T15:42:31+00:00"
-  },
-  "Roblox Animation Shorts": {
-   "seviye": "doymus",
-   "pay": 0.12828523841579112,
-   "toplam": 134198137,
-   "video": 25,
-   "buyuk": 2,
-   "yeniler": [
-    {
-     "kanal_id": "UCwihoOV_NhSUq_L-ZxysJkg",
-     "kanal": "Hearthside Drama",
-     "izl": 6630542
-    },
-    {
-     "kanal_id": "UC5BrEbDWjAHRUdZ182CQRqg",
-     "kanal": "Fate Comes Back",
-     "izl": 3153881
-    },
-    {
-     "kanal_id": "UCrBLURqB-jYFEOtMXQFvv3A",
-     "kanal": "Explain K-drama ",
-     "izl": 3021103
-    },
-    {
-     "kanal_id": "UCkdeLL74gX8zOjD37FXGfWA",
-     "kanal": "saas bahu kahani",
-     "izl": 2233349
-    }
-   ],
-   "sorgu": "Drama Stories",
-   "tarih": "2026-12-24T15:42:31+00:00"
-  },
-  "3D Satisfying Animation": {
-   "seviye": "orta",
-   "pay": 0.29869472942288655,
-   "toplam": 328024325,
-   "video": 25,
-   "buyuk": 7,
-   "yeniler": [
-    {
-     "kanal_id": "UC8f_Ag0gc3QyJrPuaOzJXNg",
-     "kanal": "SparklePaws | ASMR",
-     "izl": 45048575
-    },
-    {
-     "kanal_id": "UCWXAsCShVUYUfPKJ3WbWlVg",
-     "kanal": "Oreo's Paws",
-     "izl": 21147848
-    },
-    {
-     "kanal_id": "UCYgiZCDBDcv5Zt4nMY4mkcA",
-     "kanal": "Tiaroo Studio",
-     "izl": 9211906
-    },
-    {
-     "kanal_id": "UC1HIVoI2lwaJJ3YbrpSoZag",
-     "kanal": "Soft Haven ASMR",
-     "izl": 6245494
-    }
-   ],
-   "sorgu": "ASMR",
-   "tarih": "2026-12-24T15:42:31+00:00"
-  },
   "DIY Crafts": {
    "seviye": "doymus",
    "pay": 0.175745521017419,
@@ -724,6 +538,99 @@
    ],
    "sorgu": "Educational Animal Content",
    "tarih": "2026-12-30T16:06:15+00:00"
+  },
+  "Animation": {
+   "seviye": "orta",
+   "pay": 0.39598496692630974,
+   "toplam": 240479364,
+   "video": 25,
+   "buyuk": 3,
+   "yeniler": [
+    {
+     "kanal_id": "UCPva8zGUXCT1C02zbfWpzmg",
+     "kanal": "Hefferan Kapke",
+     "izl": 17712831
+    },
+    {
+     "kanal_id": "UC8r51BE7W_1CYqhmLbtMVvQ",
+     "kanal": "Manoranjan Express",
+     "izl": 14605606
+    },
+    {
+     "kanal_id": "UCKowxVj-tVsPM_W8-yfV3qg",
+     "kanal": "Jawed Guns",
+     "izl": 12119044
+    },
+    {
+     "kanal_id": "UCq8PiLRaUgKDEwfQDufMgLA",
+     "kanal": "Ravexap",
+     "izl": 9843192
+    }
+   ],
+   "sorgu": "3D Animation",
+   "tarih": "2026-12-31T16:25:07+00:00"
+  },
+  "Educational Explainer Videos": {
+   "seviye": "orta",
+   "pay": 0.4230924282743595,
+   "toplam": 36327769,
+   "video": 25,
+   "buyuk": 4,
+   "yeniler": [
+    {
+     "kanal_id": "UCq2s56wXWEUKikTZg6xPwzw",
+     "kanal": "Viral GK Club",
+     "izl": 7039099
+    },
+    {
+     "kanal_id": "UClrJpoRdetMAg4Ou2b9c0Hw",
+     "kanal": "Manish GK boy ",
+     "izl": 2238259
+    },
+    {
+     "kanal_id": "UCFgB3LMzLt1sMXVbtQLn5BQ",
+     "kanal": "Priya GK Study ",
+     "izl": 1389894
+    },
+    {
+     "kanal_id": "UCezfZ4eCHpLPClL_pli9Bxg",
+     "kanal": "education 10k",
+     "izl": 1206476
+    }
+   ],
+   "sorgu": "General Knowledge",
+   "tarih": "2026-12-31T16:25:07+00:00"
+  },
+  "Cannabis Cultivation Tutorials": {
+   "seviye": "orta",
+   "pay": 0.4971254665473143,
+   "toplam": 1528248,
+   "video": 25,
+   "buyuk": 1,
+   "yeniler": [
+    {
+     "kanal_id": "UCHS_ZF09rQ6Uuw4Ho0dqE6w",
+     "kanal": "StrainShow2.0",
+     "izl": 420888
+    },
+    {
+     "kanal_id": "UCuGoIyNP8LFNPJgOwumDZ1g",
+     "kanal": "Otis Grows",
+     "izl": 99358
+    },
+    {
+     "kanal_id": "UCkaQ6B4TTFjZAeIYZM6_GyQ",
+     "kanal": "MalluGrowmie",
+     "izl": 82027
+    },
+    {
+     "kanal_id": "UCVKgJnSn8MJeRRwhEZGDKMw",
+     "kanal": "The Grow Logic",
+     "izl": 34223
+    }
+   ],
+   "sorgu": "Cannabis Grow Guides",
+   "tarih": "2026-12-31T16:25:07+00:00"
   }
  },
  "ceviri": {
