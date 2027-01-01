@@ -1,89 +1,6 @@
 {
- "ts": "2026-12-31T16:25:07+00:00",
+ "ts": "2027-01-01T16:42:16+00:00",
  "firsat": {
-  "DIY Crafts": {
-   "seviye": "doymus",
-   "pay": 0.175745521017419,
-   "toplam": 228123515,
-   "video": 25,
-   "buyuk": 2,
-   "yeniler": [
-    {
-     "kanal_id": "UCL4ABce3EuYh03qYc5JETnQ",
-     "kanal": "Pals Toons",
-     "izl": 9271469
-    },
-    {
-     "kanal_id": "UCkmJIqdx75-XO4b3h4cM68Q",
-     "kanal": "Kobi Land",
-     "izl": 8554529
-    },
-    {
-     "kanal_id": "UCfdXmgNz4_B3w1deZMuksBg",
-     "kanal": "Puzzio Creation",
-     "izl": 7967981
-    },
-    {
-     "kanal_id": "UCOncrxWIRZX15UVjRH2z3YA",
-     "kanal": "SJ art and crafts",
-     "izl": 7847259
-    }
-   ],
-   "sorgu": "Paper Crafts",
-   "tarih": "2026-12-25T15:43:52+00:00"
-  },
-  "Kids' Educational Content": {
-   "seviye": "doymus",
-   "pay": 0.028946582483782395,
-   "toplam": 363879985,
-   "video": 25,
-   "buyuk": 12,
-   "yeniler": [
-    {
-     "kanal_id": "UC6sXFaqlqJz_kLPBh0qt5Gg",
-     "kanal": "MaaseeTv 🌈🌜",
-     "izl": 6982721
-    },
-    {
-     "kanal_id": "UC1P--ErS5nt74vj_E8iHfFA",
-     "kanal": "Gogo Gaga - Learning Time",
-     "izl": 3550361
-    }
-   ],
-   "sorgu": "Nursery Rhymes & Kids' Songs",
-   "tarih": "2026-12-25T15:43:52+00:00"
-  },
-  "Home Decor & Indoor Plant Styling": {
-   "seviye": "orta",
-   "pay": 0.4504955919965476,
-   "toplam": 89374930,
-   "video": 25,
-   "buyuk": 4,
-   "yeniler": [
-    {
-     "kanal_id": "UCGdNH2nhDWFM07gttM6Sg7w",
-     "kanal": "Archimart",
-     "izl": 7011958
-    },
-    {
-     "kanal_id": "UCl0_Ei1Jq6rX-Qv1RcHj6Ag",
-     "kanal": "Har Rang Ki Duniya ",
-     "izl": 6372752
-    },
-    {
-     "kanal_id": "UCONXSKrc28lkYzu71xpv3Ug",
-     "kanal": "고부극장",
-     "izl": 4806185
-    },
-    {
-     "kanal_id": "UCkyd55Eib-57qJMDM16o5qQ",
-     "kanal": "Morandi Epoxy and Coating Manufacturer Director",
-     "izl": 4693980
-    }
-   ],
-   "sorgu": "Interior Design",
-   "tarih": "2026-12-25T15:43:52+00:00"
-  },
   "Funny Kids Content": {
    "seviye": "bos",
    "pay": 0.7628496177677777,
@@ -631,6 +548,84 @@
    ],
    "sorgu": "Cannabis Grow Guides",
    "tarih": "2026-12-31T16:25:07+00:00"
+  },
+  "DIY Crafts": {
+   "seviye": "doymus",
+   "pay": 0.22783395940452433,
+   "toplam": 244581344,
+   "video": 25,
+   "buyuk": 5,
+   "yeniler": [
+    {
+     "kanal_id": "UCfdXmgNz4_B3w1deZMuksBg",
+     "kanal": "Puzzio Creation",
+     "izl": 10411789
+    },
+    {
+     "kanal_id": "UCOncrxWIRZX15UVjRH2z3YA",
+     "kanal": "SJ art and crafts",
+     "izl": 10022237
+    },
+    {
+     "kanal_id": "UCL4ABce3EuYh03qYc5JETnQ",
+     "kanal": "Pals Toons",
+     "izl": 9581652
+    },
+    {
+     "kanal_id": "UC-9NhHAoEawAtAAsCZByj1A",
+     "kanal": "aura_vi",
+     "izl": 7325446
+    }
+   ],
+   "sorgu": "Paper Crafts",
+   "tarih": "2027-01-01T16:42:16+00:00"
+  },
+  "Kids' Educational Content": {
+   "seviye": "doymus",
+   "pay": 0.02153127077872013,
+   "toplam": 324377835,
+   "video": 25,
+   "buyuk": 12,
+   "yeniler": [
+    {
+     "kanal_id": "UC1dmKLa_u4iaf682YuYt_wQ",
+     "kanal": "Gurbani Kids TV",
+     "izl": 6984267
+    }
+   ],
+   "sorgu": "Nursery Rhymes & Kids' Songs",
+   "tarih": "2027-01-01T16:42:16+00:00"
+  },
+  "Manufacturing": {
+   "seviye": "orta",
+   "pay": 0.40006355272373123,
+   "toplam": 64044462,
+   "video": 25,
+   "buyuk": 2,
+   "yeniler": [
+    {
+     "kanal_id": "UCScoio0hvhRE9Z-yFYKyE7g",
+     "kanal": "Fact Rice",
+     "izl": 12682593
+    },
+    {
+     "kanal_id": "UCECN3uttMdyAX0qkq2a__4w",
+     "kanal": "Dato Flash Explica",
+     "izl": 2762244
+    },
+    {
+     "kanal_id": "UClm_h6zfmppbtD0OA5ZRFmw",
+     "kanal": "地球ザッピング",
+     "izl": 2259029
+    },
+    {
+     "kanal_id": "UCFAiJzRAe7Dp195KqP7VzpA",
+     "kanal": "FF MXC",
+     "izl": 1429889
+    }
+   ],
+   "sorgu": "Industrial Process",
+   "tarih": "2027-01-01T16:42:16+00:00"
   }
  },
  "ceviri": {
